@@ -9,66 +9,98 @@ const countryMap = {
   "au-my": "Âu Mỹ"
 };
 const genreMap = {
-  "tu-tien": "Tu Tiên",
-  "tay-huyen": "Tây huyễn",
-  "xuyen-nhanh": "Xuyên nhanh",
-  "xuyen-thu": "Xuyên thư",
-  "lam-ruong": "Làm ruộng",
-  "xay-dung": "Xây dựng",
-  "quyen-muu": "Quyền mưu",
-  "thuc-te-ao": "Thực tế ảo",
-  "dien-canh": "Điện cạnh",
-  "canh-ky": "Cạnh kỹ",
-  "the-thao": "Thể thao",
-  "khong-cp": "Không CP",
-  "dam-my": "Đam mỹ",
-  "chu-cong": "Chủ công",
-  "chu-thu": "Chủ thụ",
-  "tinh-te": "Tinh tế",
-  "linh-gac-dan-duong": "Lính gác dẫn đường",
-  "abo": "ABO",
-  "co-giap": "Cơ giáp",
-  "the-bai": "Thẻ bài",
-  "doc-tam": "Đọc tâm",
-  "doc-the": "Đọc thể",
-  "xem-anh-the": "Xem ảnh thể",
-  "ao-tuong": "Ảo tưởng",
-  "cung-dinh-hau-tuoc": "Cung đình hầu tước",
-  "duong-nhai-con": "Dưỡng nhãi con",
-  "vuon-truong": "Vườn trường",
-  "hoc-ba": "Học bá",
-  "hai-huoc": "Hài hước",
-  "am-ap": "Ấm áp",
-  "ngon-tinh": "Ngôn tình",
-  "nguyen-sang": "Nguyên sang",
-  "dong-nhan": "Đồng nhân",
-  "vo-han-luu": "Vô hạn lưu",
-  "kiem-hiep": "Kiếm hiệp",
-  "khoa-huyen": "Khoa huyễn",
-  "gioi-giai-tri": "Giới giải trí",
-  "tro-choi": "Trò chơi",
-  "trinh-tham": "Trinh thám",
-  "phat-song-truc-tiep": "Phát sóng trực tiếp",
+  "lang-man": "Lãng mạn",
+  "huyen-huyen": "Huyền huyễn",
+  "ky-ao": "Kỳ ảo",
+  "do-thi": "Đô thị",
+  "hien-dai": "Hiện đại",
+  "co-dai": "Cổ đại",
   "xuyen-khong": "Xuyên không",
-  "am-nhac": "Âm nhạc",
+  "trung-sinh": "Trùng sinh",
+  "tham-hiem": "Thám hiểm",
+  "hai-huoc": "Hài hước",
+  "nguyen-sang": "Nguyên sang",
+  "dam-my": "Đam mỹ",
+  "tuong-lai": "Tương lai",
+  "he": "HE",
+  "tinh-cam": "Tình cảm",
+  "khoa-hoc-vien-tuong": "Khoa học viễn tưởng",
+  "xuyen-viet": "Xuyên việt",
   "trong-sinh": "Trọng sinh",
-  "doi-thuong": "Đời thường",
+  "tinh-te": "Tinh tế",
+  "chu-thu": "Chủ thụ",
+  "cung-dinh-hau-tuoc": "Cung đình hầu tước",
+  "nhe-nhang": "Nhẹ nhàng",
+  "kiep-truoc-kiep-nay": "Kiếp trước kiếp này",
+  "am-ap": "Ấm áp",
+  "kim-bai-de-cu": "Kim bài đề cử 🥇",
+  "1v1": "1v1",
+  "thi-giac-nam-chu": "Thị giác nam chủ",
+  "duong-oa": "Dưỡng oa",
+  "doan-sung": "Đoàn sủng",
+  "chua-lanh": "Chữa lành",
+  "truong-thanh": "Trưởng thành",
+  "quan-giao": "Quân giáo",
+  "tieu-dang-thuong": "Tiểu đáng thương",
+  "card-captain-sakura": "Card Captain Sakura",
+  "tham-tu-conan": "Thám Tử Conan",
   "ky-si": "Kỵ sĩ",
   "ma-phap": "Ma pháp",
-  "co-dai": "Cổ đại",
-  "lang-man": "Lãng mạn",
-  "cc-sakura": "Card Captain Sakura",
-  "dien-sinh": "Diễn sinh",
-  "hien-dai": "Hiện đại",
-  "conan": "Thám Tử Conan",
+  "abo": "ABO",
+  "am-nhac": "Âm nhạc",
+  "ao-tuong": "Ảo tưởng",
+  "canh-ky": "Cạnh kỹ",
+  "co-giap": "Cơ giáp",
+  "chu-cong": "Chủ công",
+  "dien-canh": "Điện cạnh",
+  "doc-tam": "Đọc tâm",
+  "doc-the": "Đọc thể",
+  "doi-thuong": "Đời thường",
+  "dong-nhan": "Đồng nhân",
+  "duong-nhai-con": "Dưỡng nhãi con",
+  "gioi-giai-tri": "Giới giải trí",
+  "hoc-ba": "Học bá",
+  "kiem-hiep": "Kiếm hiệp",
+  "khoa-huyen": "Khoa huyễn",
+  "khong-cp": "Không CP",
+  "lam-ruong": "Làm ruộng",
+  "linh-gac-dan-duong": "Lính gác dẫn đường",
+  "ngon-tinh": "Ngôn tình",
+  "phat-song-truc-tiep": "Phát sóng trực tiếp",
+  "quyen-muu": "Quyền mưu",
+  "tay-huyen": "Tây huyễn",
+  "tu-tien": "Tu Tiên",
+  "the-bai": "Thẻ bài",
+  "the-thao": "Thể thao",
+  "thuc-te-ao": "Thực tế ảo",
+  "trinh-tham": "Trinh thám",
+  "tro-choi": "Trò chơi",
+  "vo-han-luu": "Vô hạn lưu",
+  "vuon-truong": "Vườn trường",
+  "xay-dung": "Xây dựng",
+  "xem-anh-the": "Xem ảnh thể",
+  "xuyen-nhanh": "Xuyên nhanh",
+  "xuyen-thu": "Xuyên thư",
   "hoa-hoat": "Hoa hoạt",
   "dien-kinh": "Điền kinh",
-  "tuong-lai": "Tương lai",
+  "dien-sinh": "Diễn sinh",
   "my-thuc": "Mỹ thực",
-  "truyen-tranh": "Truyện tranh",
   "linh-di-than-quai": "Linh dị thần quái"
-
 };
+const legacyGenreMap = {
+  "cc-sakura": "Card Captain Sakura",
+  conan: "Thám Tử Conan",
+  "truyen-tranh": "Truyện tranh"
+};
+const genreAliases = {
+  "cc-sakura": "card-captain-sakura",
+  conan: "tham-tu-conan"
+};
+
+const genreSelect = document.getElementById("filter-genre");
+Object.entries(genreMap).forEach(([value, label]) => {
+  genreSelect?.add(new Option(label, value));
+});
 /* =======================
 CONFIG
 ======================= */
@@ -140,7 +172,7 @@ function renderStories(list) {
     const maxGenres = 6;
     const genreText = story.genre
       .slice(0, maxGenres)
-      .map(g => `<span class="genre-tag">${genreMap[g] || g}</span>`)
+      .map(g => `<span class="genre-tag">${genreMap[g] || legacyGenreMap[g] || g}</span>`)
       .join("") + (story.genre.length > maxGenres ? `<span class="genre-more">…</span>` : "");
     
     li.innerHTML = `
@@ -243,7 +275,9 @@ function applyFilters() {
     const matchTitle = story.title.toLowerCase().includes(titleKeyword);
     const matchAuthor = story.author.toLowerCase().includes(authorKeyword);
     const matchCountry = country === "all" || story.country === country;
-    const matchGenre = genre === "all" || story.genre.includes(genre);
+    const matchGenre = genre === "all" || story.genre.some(
+      storyGenre => (genreAliases[storyGenre] || storyGenre) === genre
+    );
     return matchTitle && matchAuthor && matchCountry && matchGenre;
   });
   
