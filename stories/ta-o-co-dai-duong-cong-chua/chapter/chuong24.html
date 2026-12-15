@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chương 24, ba hợp một</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        Ta ở cổ đại đương công chúa
+      </h1>
+      <div class="novel-meta">
+        <span>Chương 24, ba hợp một</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong23.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong25.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>“Cha?” Vốn nên ở bên cạnh phòng khách cùng Thanh Hà quận vương gia quyến hàn huyên Kỷ Tân Tuyết lén lút xuất hiện ở Gia vương phía sau.</p>
+<p>Gia vương nhìn thấy Kỷ Tân Tuyết này phó phải làm tặc bộ dáng, mí mắt hung hăng nhảy hạ.</p>
+<p>Thấy Gia vương sắc mặt càng ngày càng khó coi, Kỷ Tân Tuyết lập tức từ bỏ làm Gia vương tới trong một góc cùng hắn nói chuyện ý tưởng, dẫn theo váy chạy chậm đến Gia vương trước mặt, còn không có dừng lại bước chân liền gấp không chờ nổi nói, “Cha, Tín Dương quận vương phủ người cùng Anh Quốc Công phủ người như thế nào còn không đi, bọn họ đều nói với ngươi cái gì?”</p>
+<p>Gia vương tổng cảm thấy có điểm không thích hợp, hắn hồ nghi nhìn Kỷ Tân Tuyết, “Ngươi vì cái gì như thế quan tâm bọn họ?”</p>
+<p>Ở hắn trong ấn tượng, Tiểu Ngũ cũng không phải lòng hiếu kỳ trọng người.</p>
+<p>Kỷ Tân Tuyết nhỏ giọng đem vương phi trong viện phát sinh sự nói cho Gia vương.</p>
+<p>Đối mặt Gia vương, hắn tuy rằng như cũ không ở trong lời nói phá lệ thiên hướng nào một phương, lại không có giấu giếm Ngu Hành đầu gối miệng vết thương.</p>
+<p>Chỉ là không nói cho Gia vương, là hắn giáo Ngu Hành đem nồi đẩy đến thế tử phu nhân trên người.</p>
+<p>“Ân” Gia vương không chút để ý cười cười, “Nói không chừng là chính hắn véo đâu, chuyên môn lừa ngươi loại này ngốc tử.”</p>
+<p>Kỷ Tân Tuyết tức giận đến thật mạnh chụp hạ Gia vương đặt ở hắn trên vai tay.</p>
+<p>Nhận thấy được Gia vương dần dần bất thiện biểu tình, Kỷ Tân Tuyết vội vàng đem Gia vương tay cầm ở đôi tay chi gian xoa xoa, “Cha có thể tìm người đi xem tiểu quận vương đầu gối mặt xanh tím dấu vết, tiểu quận vương tay so thế tử phu nhân tiểu một vòng, hơn nữa hắn tới dự tiệc, một cái người hầu đều không mang, trừ phi là liễu thái y tự mình giúp hắn làm bộ, nếu không hắn chỉ có thể chính mình véo.”</p>
+<p>Liễu thái y có thể hay không giúp tiểu quận vương làm bộ, quyết định bởi với tiểu quận vương cấp có đủ hay không nhiều, nhưng hắn nhất định sẽ không đối Gia vương có điều giấu giếm.</p>
+<p>Gia vương đem Kỷ Tân Tuyết có lệ ý vị rất nặng hai chỉ móng vuốt đều nắm ở lòng bàn tay, sắc mặt bỗng nhiên hắc trầm đáng sợ, “Ngươi như thế nào biết Ngu Hành đầu gối có véo ngân, ngươi thấy?”</p>
+<p>Kỷ Tân Tuyết đúng lý hợp tình cùng Gia vương đối diện, “Ta đoán! Nếu xuống tay người không phải thế tử phu nhân, tiểu quận vương nói cho ta hắn trên đùi có vết thương thời điểm, vì cái gì sẽ khóc đến như vậy ủy khuất?”</p>
+<p>“Ân?” Gia vương bỗng nhiên nhớ tới, Ngu Hành cũng ở Hàn Trúc Viện đi học. Hắn cười như không cười nhìn Kỷ Tân Tuyết, “Ngươi đây là ở cùng trường minh bất bình?”</p>
+<p>“Liền tính không phải cùng trường, cũng sẽ cảm thấy tiểu quận vương đáng thương.” Kỷ Tân Tuyết lời ít mà ý nhiều đem đi Hàn Trúc Viện đi học sau, phát hiện Ngu Hành cùng Anh Quốc Công phủ bất hòa dấu vết để lại nói cho Gia vương, cuối cùng đến ra kết luận, “Tiểu quận vương quá thảm.”</p>
+<p>Gia vương lại tâm tình chuyển hảo, cười mắng, “Vốn tưởng rằng ngươi không giống Minh Thông dường như đi học chỉ biết hồ nháo, đầu tuần khảo hạch còn cầm giáp đẳng trở về, là cái ái đọc sách tính tình, không nghĩ tới ngươi thế nhưng càng ái quan sát cùng trường.”</p>
+<p>Kỷ Tân Tuyết rụt rè lắc lắc đầu, này còn dùng đến cố ý quan sát? Có mắt là được sự.</p>
+<p>Mắt thấy Gia vương muốn đi ra Thanh Hà quận vương nghỉ ngơi sân đi cách vách, như cũ không đối hắn nói sự phát biểu bất luận cái gì cái nhìn, Kỷ Tân Tuyết đi mau vài bước, ngăn trở Gia vương lộ.</p>
+<p>“Cha nghe xong lời nói của ta, liền không...... Cảm thấy kinh ngạc sao?” Kỷ Tân Tuyết uyển chuyển hỏi.</p>
+<p>Như thế nào một chút phản ứng đều không có?</p>
+<p>Gia vương cười nhạo, “Điểm này việc nhỏ, có cái gì đáng kinh ngạc địa phương?”</p>
+<p>Kỷ Tân Tuyết bị Gia vương duyệt tẫn thiên phàm tư thái trấn trụ, sửng sốt một hồi mới tiếp tục truy vấn, “Kia cha chuẩn bị làm sao bây giờ?”</p>
+<p>Gia vương nhẫn nại tính tình cùng Kỷ Tân Tuyết đối diện, “Cái gì làm sao bây giờ, chuyện này cùng Gia vương phủ có quan hệ sao?”</p>
+<p>Không có, chỉ là phát sinh địa điểm ở Gia vương phủ.</p>
+<p>Nếu không phải Gia vương phủ vừa lúc ở hôm nay làm yến, Kỷ Bảo San vừa vặn ném ra bà vú cùng nữ tì xuất hiện ở vương phi chính viện, một hai phải quấn lấy Ngu Hành không bỏ, hôm nay trò khôi hài chưa chắc sẽ phát sinh.</p>
+<p>Kỷ Tân Tuyết yên lặng đứng ở ven tường, không biết là lần thứ mấy ở trong lòng cảm khái.</p>
+<p>Tiểu quận vương thật thảm.</p>
+<p>Gia vương thấy Kỷ Tân Tuyết sĩ động tránh ra lộ, khóe miệng hiện lên nhàn nhạt ý cười, ngược lại nguyện ý nhiều cùng Kỷ Tân Tuyết nói nói mấy câu.</p>
+<p>Hắn ngại sắc trời chuyển ám thấy không rõ Kỷ Tân Tuyết biểu tình, khom lưng đem Kỷ Tân Tuyết ôm ở trên cánh tay, lời nói thấm thía nói, “Nếu là ngươi bị ủy khuất, vô luận như thế nào, ta đều phải vì ngươi thảo cái công đạo. Tiểu quận vương cùng ta có quan hệ gì? Trên đời lại không phải chỉ có hắn ở chịu ủy khuất. Hôm nay ta quản hắn, ngày mai có phải hay không còn muốn xen vào người khác?”</p>
+<p>“Nếu ngươi chưa bao giờ gặp qua biểu đệ hoặc biểu muội đắc tội ta, ngươi sẽ đến cấp chưa bao giờ có liên quan người cầu tình sao?”</p>
+<p>Trên đời bất bình sự nhiều như vậy, như thế nào có thể quản được lại đây.</p>
+<p>Kỷ Tân Tuyết trong lòng bỗng nhiên dâng lên khó có thể miêu tả hổ thẹn.</p>
+<p>Có lẽ là Gia vương ở trong lòng hắn hình tượng quá mức vĩ ngạn, hắn thế nhưng thiếu chút nữa quên, Gia vương là ở Diễm Quang Đế cái kia ghét tử chứng bệnh tâm thần thủ hạ kiếm ăn.</p>
+<p>Nếu Gia vương trợ giúp tiểu quận vương, thế tất sẽ đắc tội Anh Quốc Công.</p>
+<p>Đến nay cũng chưa chờ đến nên được phong hào tiểu quận vương muốn hồi báo Gia vương, chỉ có vàng bạc tài bảo, nhưng Gia vương nhất không thiếu chính là vàng bạc tài bảo.</p>
+<p>Ngược lại Anh Quốc Công là Diễm Quang Đế cận thần, ở Diễm Quang Đế trước mặt rất có thể diện.</p>
+<p>“Cha, ta sai rồi.” Kỷ Tân Tuyết nhận sai thái độ cực kỳ thành khẩn.</p>
+<p>Gia vương buông Kỷ Tân Tuyết, lôi kéo Kỷ Tân Tuyết tay tiếp tục đi phía trước đi, “Ngươi không sai, là cha......”</p>
+<p>Kỷ Tân Tuyết không có thể nghe thấy bị gió nhẹ thổi tan nửa câu sau lời nói, hắn nghiêng đầu nhìn về phía Gia vương, thử thăm dò mở miệng, “Kia ta đi đem tiểu quận vương gọi tới?”</p>
+<p>Không có Gia vương hỗ trợ, hắn cũng có thể giáo tiểu quận vương chút lý do thoái thác, ít nhất có thể làm tiểu quận vương thiếu dẫm mấy cái hố.</p>
+<p>Kỷ Tân Tuyết đi xa sau, Gia vương lại không vội vã đi tìm Tín Dương quận vương phủ cùng Anh Quốc Công phủ người, hắn tại chỗ dừng lại sau một lúc lâu, không biết là tiếc nuối vẫn là cảm khái nói, “Tiểu Ngũ thế nhưng như thế hiểu chuyện.”</p>
+<p>Nếu là Kỷ Tân Tuyết càn quấy, hắn tự nhiên có vô số biện pháp làm Kỷ Tân Tuyết chịu thua.</p>
+<p>Kỷ Tân Tuyết săn sóc ngoan ngoãn, ngược lại làm Gia vương mềm lòng đến rối tinh rối mù.</p>
+<p>Vô luận Kỷ Tân Tuyết là vì sao dễ dàng từ bỏ làm hắn cấp Ngu Hành làm sĩ.</p>
+<p>Kỷ Tân Tuyết có thể ở hắn thái độ kiên quyết cự tuyệt sau lập tức từ bỏ, lại như cũ nguyện ý dùng chính mình phương thức cấp Ngu Hành nghĩ cách, thấy thế nào đều là cực kỳ thông minh thả cứng cỏi biểu hiện.</p>
+<p>Còn tuổi nhỏ là có thể làm được khéo đưa đẩy mà không lõi đời, làm Gia vương như thế nào có thể không thích?</p>
+<p>Tùng Niên trầm mặc ngừng ở cùng Gia vương chỉ có hai bước xa địa phương.</p>
+<p>Làm đủ tư cách tâm phúc, hắn thập phần rõ ràng, Gia vương lúc này không cần hắn ứng hòa.</p>
+<p>“Thôi, ta lười đến đi gặp những người đó.” Gia vương xoay người hướng Kỷ Bảo San sân đi, có rảnh rỗi thời gian, còn không bằng đi xem nữ nhi, “Ngươi đem Tín Dương quận vương phủ người cùng Anh Quốc Công phủ người kêu đi thúc công nghỉ ngơi sân, nói ta ở nơi đó chờ bọn họ. Làm Tín Dương quận vương phủ người ba mươi phút trong vòng đến, Anh Quốc Công phủ người sau nửa canh giờ đến.”</p>
+<p>Kỷ Tân Tuyết về trước Tê Hà viện lấy vài thứ, mới chạy tới Tô Nhàn sân.</p>
+<p>Ngu Hành đã tỉnh lại, chính đầy mặt tối tăm dựa vào trên đệm mềm phát ngốc, nhìn thấy Kỷ Tân Tuyết tiến vào, trong mắt mới có điểm thần thái, “Ngươi......”</p>
+<p>Kỷ Tân Tuyết thẳng đến Ngu Hành bị đặt tại chỗ cao sưng đỏ cổ chân, móc ra hồi Tê Hà viện lấy sạch sẽ khăn hồ ở mặt trên, còn chưa kịp dùng sức, trước mắt sưng thành móng heo cổ chân bỗng nhiên hư không tiêu thất.</p>
+<p>Hắn sửng sốt, nghiêng đầu nhìn về phía Ngu Hành mặt.</p>
+<p>Ngu Hành xấu hổ đầy mặt đỏ bừng, cảm giác được cổ chân thượng thuốc mỡ đã bôi trên trên đệm càng là xấu hổ và giận dữ muốn ch·ế·t, hoảng loạn lại ngượng ngùng bộ dáng giống như là sắp bị cướp đi làm áp trại tướng công thư sinh, liền lời nói đều có điểm nói không nhanh nhẹn, “Huyện sĩ, như thế nào, làm sao vậy?”</p>
+<p>Nếu không phải còn nhớ rõ chính mình ở học đường nhân thiết là lãnh đạm cao lãnh chi hoa, Kỷ Tân Tuyết thiếu chút nữa buột miệng thốt ra, ‘ ngươi coi như ta là ở đùa giỡn ngươi đi. ’</p>
+<p>Kỷ Tân Tuyết sắc mặt cổ quái ho nhẹ một tiếng, cũng có chút mặt đỏ, nghẹn cười nghẹn đến mức mặt đỏ.</p>
+<p>Quả nhiên mỗi cái đại ma vương đều có ít có người biết một mặt.</p>
+<p>“Tín Dương quận vương phủ cùng Anh Quốc Công phủ người đối phát sinh ở vương phi trong viện sự có dị nghị, tưởng thỉnh cha sĩ cầm công đạo, ngươi cũng muốn qua đi.” Kỷ Tân Tuyết kéo kéo Ngu Hành trên người bị, thoáng nhìn Ngu Hành bởi vì sức lực quá lớn mà gân xanh băng khởi tay, lại lần nữa ho nhẹ một tiếng, mới nghiêm trang mở miệng, “Ta cho ngươi chuẩn bị một chút, chúng ta hiện tại liền qua đi.”</p>
+<p>Ngu Hành tay buông ra lại lần nữa nắm chặt, “Chuẩn bị cái gì?”</p>
+<p>Kỷ Tân Tuyết từ tay áo trong túi móc ra có thể hoàn toàn giấu ở trong lòng bàn tay tiểu hộp, mở ra cái nắp, cấp Ngu Hành xem bên trong đỏ bừng màu sắc.</p>
+<p>Trừ bỏ phấn mặt ở ngoài, Kỷ Tân Tuyết cũng không quên đại phấn cùng mặt khác chai lọ vại bình, thậm chí còn có cây bút lông.</p>
+<p>“Ngươi cổ chân thương nhìn qua không đủ nghiêm trọng, ta giúp ngươi vẽ tranh.” Kỷ Tân Tuyết quơ quơ phá lệ trầm trọng tay áo rộng.</p>
+<p>Ngu Hành chỉ cảm thấy Kỷ Tân Tuyết nói mỗi cái tự hắn đều có thể nghe hiểu, liền ở bên nhau sau lại hoàn toàn không biết là có ý tứ gì.</p>
+<p>“Không......” Ánh mắt đối thượng Kỷ Tân Tuyết sáng lấp lánh đôi mắt, Ngu Hành nuốt xuống còn chưa nói xuất khẩu cái kia tự, nhỏ giọng nói, “Ta chính mình sát, không làm phiền huyện sĩ.”</p>
+<p>Không cần thiết a, họa thời điểm còn không phải muốn ta tới?</p>
+<p>Kỷ Tân Tuyết gật đầu, “Có thể, ngươi sát đến nhanh lên, ta đã thật lâu không họa quá, khả năng sẽ mới lạ, yêu cầu tìm xem cảm giác.”</p>
+<p>Ngu Hành sát cổ chân động tác hơi đốn, do dự sau một lúc lâu mới hé miệng, “Ngươi vì cái gì sẽ họa...... Cái này?”</p>
+<p>Kỷ Tân Tuyết chờ đến sốt ruột, thừa dịp tiểu quận vương không chú ý, bắt lấy tiểu quận vương cầm khăn định ở cổ chân thượng tay, chỉ dùng hai cái hô hấp thời gian liền đem thuốc mỡ sát sạch sẽ.</p>
+<p>Hắn đem tay áo trong túi các bảo bối hết thảy ngã vào trên giường, lại đi đem trên bàn chung trà đều đoan lại đây.</p>
+<p>Điều sắc xong, Kỷ Tân Tuyết cầm bút lông ngẩng đầu, “Ta tận lực nhẹ điểm, nếu cảm thấy đau liền nói cho ta.”</p>
+<p>Ngu Hành gật gật đầu, cố chấp tưởng được đến thượng một cái đáp án, “Ngươi vì cái gì sẽ họa cái này?”</p>
+<p>Kỷ Tân Tuyết ánh mắt thâm trầm cùng Ngu Hành đối diện, ý đồ làm Ngu Hành từ bỏ cái này nghi vấn.</p>
+<p>Nề hà Ngu Hành phảng phất thật sự sẽ không xem người sắc mặt, Kỷ Tân Tuyết không trả lời, Ngu Hành sẽ không chịu dời đi ánh mắt. Kỷ Tân Tuyết bị Ngu Hành chuyên chú ánh mắt xem đến trong lòng tê dại, chỉ có thể lại dạy Ngu Hành một đạo lý, “Nữ lang sự tình ngươi hỏi ít hơn.”</p>
+<p>Sau một lúc lâu, Ngu Hành mới “Ân” một tiếng, ngắn ngủi dời đi ánh mắt, thực mau liền lại đem tầm mắt thả lại Kỷ Tân Tuyết trên mặt, chẳng sợ không có há mồm nói chuyện, tồn tại cảm cũng cực kỳ mãnh liệt.</p>
+<p>“Ai” Kỷ Tân Tuyết đem phấn mặt nắp hộp nghiêm đặt ở khăn tay thượng, chung quy vẫn là bại cấp Ngu Hành cố chấp, hắn nhỏ giọng nói, “Khi còn nhỏ, mẹ luôn là làm ta cùng nàng học các loại lễ nghi, rõ ràng biết ta đã học xong, vẫn là làm ta nhất biến biến làm cho nàng xem. Ta không kiên nhẫn thời điểm liền ở trên người họa điểm dấu vết ra tới, mẹ đau lòng ta, sẽ làm ta nghỉ ngơi một chút.”</p>
+<p>Trên thực tế lại là lúc ấy Kỷ Tân Tuyết tâm thái còn không có hoàn toàn bình thản xuống dưới, căn bản là không nghĩ cùng Chung nương tử học nữ tử lễ nghi, cho nên mới mỗi ngày ‘ uy chân ’, ‘ vặn thương ’.</p>
+<p>Chung nương tử càng ngày càng không hảo lừa, Kỷ Tân Tuyết mới nghĩ đến họa chút sưng đỏ dấu vết sĩ ý.</p>
+<p>Sau lại Kỷ Tân Tuyết đối hiện thực cúi đầu, rất là hạ phiên khổ công đi học lễ nghi, Chung nương tử lại có ở phương diện này càng ngày càng hà khắc dấu hiệu, Kỷ Tân Tuyết mới lại nhặt lên cũ nghiệp, nhiều năm như vậy đứt quãng dùng tương đồng biện pháp, tài nghệ càng ngày càng tinh vi.</p>
+<p>Ngu Hành được đến đáp án, mới dời đi tầm mắt đi xem cổ chân.</p>
+<p>Kỷ Tân Tuyết bận việc nửa ngày, không những không có họa ra sưng đỏ bộ dáng, ngược lại đem Ngu Hành cổ chân thượng nguyên bản sưng đỏ che giấu ở màu sắc kỳ quái bôi hạ.</p>
+<p>Ngu Hành chỉ xem một cái liền dời đi tầm mắt, không đối cổ chân thượng bôi phát biểu bất luận cái gì ý kiến, hắn ngữ khí nhàn nhạt nói, “Ngươi mẹ là vì ngươi hảo, lúc trước ta mẹ còn ở khi, cũng cực kỳ để ý ta dáng vẻ.”</p>
+<p>Kỷ Tân Tuyết thủ hạ động tác ngừng lại, tuy rằng rất tò mò Tương Lâm huyện sĩ là cái dạng gì người lại không nhẫn tâm ở ngay lúc này tế hỏi Ngu Hành. Hắn cười cười, bắt đầu cùng Ngu Hành nói phát sinh tại tiền viện thú sự, trọng điểm là cùng Ngu Hành nói rõ hà quận vương.</p>
+<p>Gia vương thân phận mẫn cảm, là trọng độ ghét tử chứng Diễm Quang Đế nhi tử, không thể nhúng tay Anh Quốc Công phủ cùng Ngu Hành sự.</p>
+<p>Thanh Hà quận vương lại không có như vậy băn khoăn, ở hắn lão nhân gia trong mắt, Ngu Hành thanh danh lại kém cũng là nhà mình hài tử, Anh Quốc Công lại như thế nào đến Diễm Quang Đế thích, đều chỉ là người ngoài.</p>
+<p>“Hảo!” Kỷ Tân Tuyết buông hoàn toàn không xuống dưới phấn mặt hộp, ngược lại đi trên giường chồng chất chai lọ vại bình trung lựa.</p>
+<p>Ngu Hành lại lần nữa nhìn về phía cổ chân.</p>
+<p>Hắn vặn thương dấu vết đã hoàn toàn bị không hề quy luật thả sắc thái không đồng nhất màu đỏ cùng màu đỏ sậm, thiển màu đen che lấp kín mít.</p>
+<p>Mặc cho ai nhìn thấy hắn cổ chân đều sẽ không cho rằng đây là vặn thương, nói không chừng sẽ cảm thấy là hắn ham chơi đánh nghiêng nghiên mực, giặt sạch rất nhiều lần đều không thể đem lây dính sắc thái hoàn toàn rửa sạch sẽ, cho nên mới lưu lại thâm thâm thiển thiển dấu vết.</p>
+<p>Kế tiếp quá trình ở Ngu Hành trong mắt, không thua gì chứng kiến kỳ tích.</p>
+<p>Kỷ Tân Tuyết từ bàn tay đại màu xanh lơ bình sứ trung đảo ra trắng thuần sắc đặc sệt chất lỏng, nói là dùng gạo tẻ ngao nấu hồ nhão. Hắn dùng chỉ có ngón tay nhỏ lớn lên bẹp ngọc phiến quát lấy hồ nhão cẩn thận đồ ở Ngu Hành cổ chân cùng mu bàn chân thượng ‘ tẩy không sạch sẽ mực nước cùng thuốc màu ’ thượng, sau đó đi gương lược biên tìm quạt tròn tới, chậm rãi phiến làm tầng này hơi mỏng hồ nhão.</p>
+<p>“Này......” Tiểu quận vương nhìn chính mình ‘ thương thế đáng sợ ’ cổ chân, kinh ngạc liền lời nói đều nói không nên lời.</p>
+<p>Kỷ Tân Tuyết đắc ý cười cười, lại lấy ra một cái khác phương bình, bên trong màu xanh nhạt thuốc mỡ. Hắn dùng tân ngọc phiến đem thuốc mỡ bao trùm ở đã hoàn toàn khô cạn hồ nhão thượng, “Đây cũng là vặn thương ngày đầu tiên dùng thuốc cao, ta thích nó nhan sắc, liền nhiều chuẩn bị chút.”</p>
+<p>Thấm nhuận thuốc mỡ hoàn toàn bao trùm bắt đầu xuất hiện bạch ngân làm hồ nhão, giống như là cấp khởi da cánh tay bôi lên mặt cao.</p>
+<p>Còn không có mạt hồ nhão khi, Ngu Hành cổ chân thượng hồng hồng hắc hắc dấu vết chính là cái chê cười.</p>
+<p>Lau hồ nhão cổ chân, hiệu quả còn hành, nhìn qua bắt đầu như là như vậy hồi sự, ít nhất ‘ vết thương ’ thoạt nhìn so Kỷ Tân Tuyết động thủ trước nghiêm trọng rất nhiều.</p>
+<p>Mạt xong thuốc mỡ cổ chân hiệu quả kinh người, Ngu Hành chính mình nhìn đến từ cổ chân chạy dài đến mu bàn chân thượng đáng sợ vết thương, đều nhịn không được thật cẩn thận hoạt động cổ chân, xác định chân vẫn là liên tiếp ở trên đùi.</p>
+<p>Kỷ Tân Tuyết đem dùng đến công cụ đơn giản thu thập hạ, động tác thuần thục dỡ xuống ván giường, sau đó đem bao gồm chung trà ở bên trong tất cả đồ vật đều nhét vào tận cùng bên trong, lại rất quen thuộc đem ván giường trang thượng.</p>
+<p>“Huyện sĩ, đông nguyệt dựa theo ngài phân phó đẩy xe lăn tới.” Tình Vân ở ngoài cửa cao giọng nói.</p>
+<p>Kỷ Tân Tuyết buông cột vào thủ đoạn chỗ tay áo rộng, lại đỡ phía dưới thượng cây trâm, ở Ngu Hành trước mặt dạo qua một vòng, “Ta trên người có không thỏa đáng địa phương sao?”</p>
+<p>Trong đầu chỉ còn lại có khiếp sợ Ngu Hành mặt vô biểu tình lắc đầu, “Không có.”</p>
+<p>Đông nguyệt không hổ hắn cao lớn thân hình, dễ như trở bàn tay đem tiểu quận vương bế lên tới đặt ở trên xe lăn, liền tiếng hít thở cũng chưa biến đại.</p>
+<p>Kỷ Tân Tuyết tính hạ thời gian, cảm thấy không thể lại trì hoãn đi xuống, quyết định ở trên đường dặn dò Ngu Hành.</p>
+<p>“Đợi lát nữa bọn họ hỏi ngươi ban ngày phát sinh sự, ngươi biết muốn nói như thế nào sao?” Kỷ Tân Tuyết đi ở Ngu Hành bên cạnh người, lặng lẽ quay đầu quan sát Ngu Hành phản ứng.</p>
+<p>Không biết ở như đi vào cõi thần tiên gì đó Ngu Hành đột nhiên phục hồi tinh thần lại, hắn cúi đầu che giấu trong mắt khổ sở, trả lời thanh âm tuy rằng nhẹ, ngữ khí lại cực kỳ kiên định, “Đương nhiên là ăn ngay nói thật.”</p>
+<p>Kỷ Tân Tuyết trong lòng bỗng nhiên hiện lên nhàn nhạt thương cảm, lại không thể không làm Ngu Hành nhận rõ hiện thực, “Không ai sẽ tin tưởng ngươi.”</p>
+<p>Ngu Hành lần này trầm mặc thời gian phá lệ trường.</p>
+<p>Liền ở Kỷ Tân Tuyết cho rằng Ngu Hành sẽ không lại đáp lời thời điểm, Ngu Hành bỗng nhiên ngẩng đầu nhìn về phía Kỷ Tân Tuyết, trên mặt vẫn là cùng thường lui tới không có gì khác nhau mặt vô biểu tình, hai mắt chỗ sâu trong lại lộ ra mờ mịt, “Trừ bỏ kiên trì, ta còn có thể làm cái gì.”</p>
+<p>Trong lời đồn tiểu quận vương bất hảo, thô bạo, hành sự không chỗ nào cố kỵ, cho người ta ấn tượng hơi có chút tuổi nhỏ bản Diễm Quang Đế cảm giác.</p>
+<p>Kỷ Tân Tuyết ở Hàn Trúc Viện trung nhìn thấy tiểu quận vương, kiêu ngạo, kiên trì, vĩnh không lùi bước. Giống cái gắt gao đem chính mình ôm thành đoàn súc tại chỗ con nhím, chẳng sợ vết thương chồng chất cũng không chịu lui ra phía sau nửa bước.</p>
+<p>Cho dù không phải bị hiểu lầm, chính là ở bị hiểu lầm trên đường, tiểu quận vương cũng trước nay chưa làm qua bất luận cái gì giải thích.</p>
+<p>Vô luận là Hàn Trúc Viện khai giảng ngày đó, vẫn là Kỳ Chu trở lại Hàn Trúc Viện ngày đó. Cứ việc bị mọi người dùng dị dạng ánh mắt nhìn chăm chú, tiểu quận vương cũng chưa lộ ra nửa phần nhút nhát hoặc là mềm yếu cảm xúc.</p>
+<p>Thẳng đến giờ phút này, Kỷ Tân Tuyết mới mơ hồ cảm giác được, tiểu quận vương cũng không có làm được không lấy vật hỉ không lấy mình bi, mà là ở đả kích cùng suy sụp trung nghiêng ngả lảo đảo đến xuất đạo lý.</p>
+<p>Lùi bước vô dụng, kiên trì là hắn duy nhất có thể làm sự.</p>
+<p>Kiên trì giữ gìn hắn hẳn là được đến đồ vật, tỷ như Hàn Mai Viện danh ngạch.</p>
+<p>Kiên trì không đối Anh Quốc Công phu nhân thỏa hiệp, tiểu quận vương quăng ngã hư bạch ngọc nhẫn ban chỉ thời điểm, liền nên có thể đoán được cùng trường nhóm sẽ bởi vậy mà có ý kiến, nhưng hắn không chút do dự.</p>
+<p>Kiên trì muốn cái công chính, chẳng sợ Ngu Hành đã bị kiên trì cô phụ quá rất nhiều lần, đã sớm biết kiên trì chưa chắc sẽ có kết quả.</p>
+<p>......</p>
+<p>Giờ khắc này, Kỷ Tân Tuyết bỗng nhiên có chút không xác định, hắn giáo Ngu Hành dùng đại nhân biện pháp đi ứng phó đại nhân, đến tột cùng là đúng hay sai.</p>
+<p>Kỷ Tân Tuyết tưởng, nếu Ngu Hành là hắn thân huynh đệ thì tốt rồi.</p>
+<p>Nói như vậy, Ngu Hành là có thể có độc miệng lại kiên nhẫn, tinh tế lại bênh vực người mình phụ thân, nguyện ý vì hắn che mưa chắn gió trưởng huynh trưởng tỷ, còn có tứ nương tử cùng lục nương tử như vậy thiên chân vô tà đáng yêu muội muội.</p>
+<p>Trầm mặc thật lâu sau sau, Kỷ Tân Tuyết mới lại lần nữa mở miệng, “Kiên trì thực hảo, trừ cái này ra, ngươi còn có thể học điểm kỹ xảo.”</p>
+<p>Ngu Hành không nói gì, giữa mày giây lát lướt qua mềm yếu đã bị nồng hậu lạnh nhạt thay thế.</p>
+<p>Kỷ Tân Tuyết khom lưng cùng Ngu Hành đối diện, hai mắt tràn đầy nghiêm túc, “Tiểu quận vương, học điểm kỹ xảo sao?”</p>
+<p>Đông nguyệt không nghĩ tới Kỷ Tân Tuyết sẽ đột nhiên dừng lại, chưa kịp làm xe lăn cũng dừng lại.</p>
+<p>Xe lăn cùng Kỷ Tân Tuyết gặp thoáng qua sau, Ngu Hành từ xe lăn bên cạnh ló đầu ra sau này xem, “Học”</p>
+<p>Cho dù cũng không thể thay đổi cái gì, hắn cũng muốn biết, Kỷ Tân Tuyết là ở tình huống như thế nào hạ học được này đó ‘ kỹ xảo ’.</p>
+<p>Nghe đồn Ninh Thục huyện sĩ bị Gia vương giam lỏng bảy năm, thẳng đến năm nay đầu năm thời điểm mới thả ra.</p>
+<p>Hắn bỗng nhiên rất tưởng biết, này bảy năm, Ninh Thục huyện sĩ quá chính là cái dạng gì sinh hoạt?</p>
+<p>Bởi vì Kỷ Tân Tuyết cùng Ngu Hành trì hoãn quá nhiều thời gian, bọn họ đến Thanh Hà quận vương tạm thời nghỉ chân sân khi, Tín Dương quận vương phủ người đã tới rồi.</p>
+<p>Tín Dương quận vương cuối cùng là không có thái quá đến đem cả gia đình đều mang đến, chỉ mang theo thế tử.</p>
+<p>Hắn thâm trầm mặt ngồi ở trên chỗ ngồi, mỗi xem một lần cửa, giữa mày tức giận cùng không kiên nhẫn liền khắc sâu nửa phần.</p>
+<p>Thanh Hà quận vương lười đến đi xem Tín Dương quận vương mặt già, cố ý nghiêng người đưa lưng về phía Tín Dương quận vương bên kia.</p>
+<p>Hắn hỏi Gia vương, “Bảo San như thế nào? Nếu là thiếu cái gì dược, cứ việc đi ta chỗ đó lấy.”</p>
+<p>Gia vương thần sắc còn tính nhẹ nhàng, hắn vừa rồi đi xem Kỷ Bảo San thời điểm, Kỷ Bảo San đã hoàn toàn không nhớ rõ buổi chiều phát sốt khi khó chịu, chính nháo muốn chơi ‘ phi thiên ’, tức giận đến Gia vương chiếu Kỷ Bảo San mông tới hai hạ, ngược lại làm Kỷ Bảo San cười ha ha.</p>
+<p>Thanh Hà quận vương nghe xong Gia vương nói, bỗng nhiên có chút mắt thèm ngây thơ tiểu cô nương, “Chờ nàng thân thể hảo, ôm đi ta nơi đó hiếm lạ mấy ngày, ngươi thúc bà thích nhất tuổi này tiểu cô nương. Yên tâm, lão bà tử khẳng định sẽ không bạc đãi nàng.”</p>
+<p>Gia vương lập tức ứng thừa xuống dưới, chờ đến tháng 5 phân thiên hoàn toàn nhiệt lên, đem Kỷ Bảo San đưa đi Thanh Hà quận vương phủ tiểu trụ nửa tháng.</p>
+<p>Bên này hai người chi gian không khí càng là hoà thuận vui vẻ, bên kia Tín Dương quận vương sắc mặt liền càng sâu trầm, chung quy vẫn là không có thể nhịn xuống tính tình, hắn thật mạnh đem chung trà đặt ở trên bàn, “Ngu Hành là chuyện như thế nào? Trưởng bối gọi đến, hắn thế nhưng như thế kéo dài, có thể thấy được ngày thường chính là cái mục vô trưởng bối người.”</p>
+<p>Thanh Hà quận vương chính xem Tín Dương quận vương không vừa mắt, không chút nghĩ ngợi nói, “Ngươi là chuyện như thế nào? Biết rõ ta ở chỗ này chờ ngươi, thế nhưng làm ta đợi ba mươi phút, ngươi trong mắt có ta sao?”</p>
+<p>Tín Dương quận vương không nghĩ tới Thanh Hà quận vương nửa điểm mặt mũi đều không cho hắn, lập tức chỉ hướng chính bưng chung trà Gia vương, “Hắn trong phủ cái kia nội giám tới mời ta thời điểm liền rất vãn, như thế nào có thể quái được đến ta trên đầu?”</p>
+<p>Gia vương mí mắt đều lười đến xốc, lười biếng nói, “Ta trong phủ hôm nay việc nhiều người vội, nếu là có điều chậm trễ, còn thỉnh thúc phụ thông cảm chút.”</p>
+<p>Tùng Niên lặng yên không một tiếng động từ bên ngoài vào cửa, “Đại vương, tiểu quận vương tới.”</p>
+<p>“Trực tiếp làm hắn tiến vào! Chẳng lẽ còn muốn cho ai đi ra ngoài tiếp hắn, thật lớn mặt!” Tín Dương quận vương đoạt ở Gia vương phía trước nói.</p>
+<p>“Ân?” Nguyên bản cũng tính toán làm Ngu Hành trực tiếp tiến vào Gia vương từ trên chỗ ngồi đứng dậy, cố ý đối Tín Dương quận vương giải thích, “Người tới là khách, hắn lại là vì che chở Bảo San mới bị thương, ta đi ra ngoài nhìn xem.”</p>
+<p>Tín Dương quận vương tức giận đến thẳng chụp cái bàn, quay đầu đối Thanh Hà quận vương nói, “Vương thúc, ngươi xem hắn, trong mắt nơi nào có ta cái này trưởng bối?”</p>
+<p>Thanh Hà quận vương ‘ sách ’ một tiếng, ngữ khí lại so với phía trước nhiều rất nhiều khoan dung, “Ngươi ra cửa trước uống thuốc đi sao?”</p>
+<p>Cùng Tùng Niên cùng vào cửa, chỉ là chờ ở bình phong ngoại Kỷ Tân Tuyết nghe thấy trận này ba nam nhân tuồng, trong mắt đều là hoảng hốt.</p>
+<p>Tông thất các ông trùm cãi nhau thời điểm, thế nhưng như thế bình dân.</p>
+<p>Gia vương nhìn thấy Kỷ Tân Tuyết đầy mặt hoảng hốt ngốc bộ dáng, đang muốn làm Kỷ Tân Tuyết chạy nhanh đi ra ngoài, đừng cho hắn mất mặt, khóe mắt dư quang lại nhìn đến ngồi ở trên xe lăn thiếu niên đặt tại chỗ cao chân.</p>
+<p>Ngu Hành màu da không tính bạch, ít nhất cùng liền đứng ở hắn bên cạnh người Kỷ Tân Tuyết không có biện pháp so. Cổ chân chung quanh làn da lại bị dữ tợn đáng sợ vết thương phụ trợ giống như ngưng chi trắng nõn.</p>
+<p>“Như thế nào bị thương như thế nghiêm trọng?” Gia vương trong mắt hiện lên kinh ngạc, đi đến Ngu Hành bên người cẩn thận quan sát Ngu Hành cổ chân thượng vết bầm, trên người lười nhác thu liễm sạch sẽ.</p>
+<p>Càng là ở gần chỗ xem Ngu Hành thương chỗ, vết bầm càng là kh·ủ·ng b·ố xấu xí, từ mắt cá chân đến chân mặt đều là lan tràn màu đỏ tím.</p>
+<p>Tùng Niên đồng dạng kinh ngạc đến không nhẹ, “Liễu thái y nói tiểu quận vương thương chỗ không có trở ngại, đúng hạn dùng dược, trong bảy ngày là có thể khang phục.”</p>
+<p>“Đừng chạm vào!” Kỷ Tân Tuyết ngăn lại Gia vương tay, “Chờ thuốc mỡ phơi khô trực tiếp quấn lên sạch sẽ lụa bố là được, ngàn vạn đừng đem dược cọ xuống dưới.”</p>
+<p>Gia vương không nghi ngờ có hắn, ngược lại nhìn về phía rũ mắt không chịu xem người Ngu Hành, thái độ cực kỳ hòa ái, “Còn có đau hay không? Thiếu cái gì dược cứ việc nói với ta, ta đi trong cung cho ngươi thảo.”</p>
+<p>Ngu Hành cảm nhận được Kỷ Tân Tuyết trong ánh mắt không tiếng động thúc giục, căng da đầu lặp lại Kỷ Tân Tuyết dạy cho hắn nói, “Vương thúc, ta không đau, lục nương tử thế nào, có hay không đã chịu kinh hách.”</p>
+<p>Gia vương nghe vậy, càng cảm thấy đến Ngu Hành có thể bảo vệ Kỷ Bảo San hành vi cực kỳ khó được, đặc biệt là Kỷ Bảo San chỉ là rót hai lần khổ dược liền hoãn lại đây, Ngu Hành lại lưu lại như thế nghiêm trọng thương.</p>
+<p>Ngu Hành càng là rũ đầu nhỏ giọng nói chuyện, Gia vương liền càng là cảm thấy Ngu Hành vô cùng đau đớn.</p>
+<p>Bên ngoài thanh âm truyền tới bên trong, Thanh Hà quận vương nghe được ‘ thương ’, ‘ đau ’ loại này chữ liền có chút ngồi không được, dứt khoát tìm ra tới.</p>
+<p>“Như thế nào thương như thế lợi hại?” Thanh Hà quận vương chỉ nhìn thoáng qua, liền không đành lòng quay đầu đi chỗ khác.</p>
+<p>Kỷ Tân Tuyết thầm hận cưa miệng hồ lô dường như Ngu Hành không biết cố gắng, lặng lẽ dịch đến Ngu Hành phía sau, vươn ra ngón tay dỗi Ngu Hành bả vai.</p>
+<p>Nói chuyện.</p>
+<p>Ngu Hành liếm hạ khô khốc môi, mặt vô biểu tình ngẩng đầu nhìn về phía Thanh Hà quận vương, “A tổ, ta không đau.”</p>
+<p>Ở Thanh Hà quận vương trong ấn tượng, Ngu Hành là cái lãnh đạm đến không biết tốt xấu tiểu bối, tuy rằng là tông thất huyết mạch lại không đem chính mình đương thành tông thất người.</p>
+<p>Tương Lâm quận sĩ sau khi qua đời, hắn từng nhiều lần làm nhi tử cùng tôn tử đi tìm Ngu Hành, hy vọng Ngu Hành có thể sớm ngày từ tang mẫu chi đau trung tỉnh táo lại.</p>
+<p>Đáng tiếc Thanh Hà quận vương nhi tử cùng tôn tử nhóm đi Anh Quốc Công phủ nhiều lần, đều không có nhìn thấy Ngu Hành, ngay cả Thanh Hà quận vương tự mình viết tin, đưa đến Anh Quốc Công phủ sau cũng đá chìm đáy biển.</p>
+<p>Chờ Ngu Hành bắt đầu đi theo Anh Quốc Công cùng Anh Quốc Công thế tử bên người dự tiệc, Thanh Hà quận vương còn cố ý đi xem qua Ngu Hành, đáng tiếc hắn lão nhân gia từ khai yến chờ đến yến hội kết thúc, Anh Quốc Công phủ người đều rời đi, cũng không chờ đến Ngu Hành tới cấp hắn thỉnh an.</p>
+<p>Dần dà, Thanh Hà quận vương tâm liền lạnh xuống dưới.</p>
+<p>Ánh mắt đầu tiên nhìn qua, Ngu Hành liền rất đến Thanh Hà quận vương tâm.</p>
+<p>Cho dù thương thế thực trọng, chân bị cố định ở xe lăn trước giá lên tấm ván gỗ thượng, còn muốn trước sau đối mặt cổ chân thượng đau đớn, Ngu Hành cũng không tùng suy sụp uể oải ở trên xe lăn. Hắn nửa người trên đoan chính đĩnh bạt, giống như là ở mưa rền gió dữ hạ kiên trì Thanh Trúc, làm người nhìn cực kỳ đau lòng.</p>
+<p>Từ trước chỉ là rất xa xem một cái, lần này cẩn thận đánh giá Ngu Hành ngũ quan, mới làm Thanh Hà quận vương ở Ngu Hành trên mặt tìm được quen thuộc cảm giác.</p>
+<p>Đứa nhỏ này vừa không giống Kỳ Lục cũng không giống Ngu Du, càng không giống Anh Quốc Công phủ người, giống ông ngoại Sở Mặc bảy phần, bà ngoại Ngu An ba phần.</p>
+<p>Ngu Du muôn vàn không hảo lại cấp nhi tử lấy cái tên hay.</p>
+<p>Năm đó Ngu An hoài thượng ấu tử khi, bọn họ phu thê ngàn chọn vạn tuyển định ra ‘ hành ’ tự, quyết định vì ấu tử đặt tên Sở Hành, đáng tiếc...... Ai.</p>
+<p>“Thúc công” nhận thấy được không thích hợp Gia vương kịp thời đỡ lấy Thanh Hà quận vương, dở khóc dở cười nói, “Ngài như thế nào ở bọn nhỏ trước mặt như vậy.</p>
+<p>Thanh Hà quận vương nâng lên tay áo lau khô hốc mắt ướt át, thở dài nói, “Trong nháy mắt Ngu An đã đi rồi chín năm, cũng không biết nàng có hay không ở trên cầu Nại Hà nhìn thấy Sở Mặc.”</p>
+<p>Ngu Hành lần đầu tiên nghe thấy người khác nhắc tới ông ngoại cùng bà ngoại, theo bản năng nhìn về phía Thanh Hà quận vương, trong mắt đều là chờ mong cùng khát vọng.</p>
+<p>Ở Ngu Du trong miệng, Ngu An là thiên chi kiêu nữ, trên đời tốt nhất mẫu thân. Sở Mặc là hàn môn quý tử, trên đời tốt nhất phụ thân. Hai người duy nhất không đủ hoàn mỹ địa phương, đều là thiên đố anh tài.</p>
+<p>Ngu Du 4 tuổi khi, Sở Mặc đi Giang Nam ban sai ch·ế·t tha hương, Ngu An kinh nghe tin dữ thương tâm quá độ, không có thể giữ được trong bụng ấu tử.</p>
+<p>Ngu Du hai mươi tuổi khi, Ngu An ngoài ý muốn ch·ế·t bất đắc kỳ tử, Ngu Du liền Ngu An cuối cùng một mặt đều không có nhìn thấy.</p>
+<p>Mạc trường sử còn chưa có đi đất phong khi, từng nói cho Ngu Hành, Ngu An qua đời sau Ngu Du thập phần tinh thần sa sút, không ăn không uống suýt nữa đói ch·ế·t chính mình, biết chính mình đã mang thai, mới chậm rãi từ tang mẫu chi đau trung đi ra.</p>
+<p>Ngu Hành muốn nghe xem Thanh Hà quận vương trong miệng bà ngoại cùng ông ngoại là cái dạng gì.</p>
+<p>Không chờ Thanh Hà quận vương từ đột nhiên phát lên thương cảm trung thoát ly, Tín Dương quận vương đã kiên nhẫn hao hết, cũng sĩ động đi ra, há mồm chính là âm dương quái khí, “Tiểu quận vương thật lớn cái giá, Gia vương ra tới nghênh ngươi còn chưa đủ, một hai phải các trưởng bối đều từ phòng trong ra tới?”</p>
+<p>“Thúc công tại đây, nơi nào còn có trưởng bối?” Gia vương hừ cười nói.</p>
+<p>Tín Dương quận vương giận dữ, “Ngươi......”</p>
+<p>“Hảo!” Thanh Hà quận vương lạnh giọng đánh gãy Tín Dương quận vương nói, “Ngươi có chuyện gì mau nói, đừng ở chỗ này cho người ta thêm đen đủi, sớm chút nói xong chính sự, lão hủ cũng sớm chút hồi phủ.”</p>
+<p>Tín Dương quận vương ở Gia vương cùng Thanh Hà quận vương nơi này không chiếm được chỗ tốt, chỉ có thể làm trầm trọng thêm phát tiết ở Ngu Hành trên người, hắn xoay người giận trừng Ngu Hành, thanh như chuông lớn, “Ngươi vì cái gì muốn đẩy Nghi Quân?”</p>
+<p>Kỷ Tân Tuyết nắm chặt tiểu quận vương xe lăn, lặng lẽ sau này dịch hai bước. Hắn thật sợ Tín Dương quận vương sẽ một lời không hợp, xông lên đánh người.</p>
+<p>Đối mặt Tín Dương quận vương khi, Ngu Hành thần sắc ngược lại so đối mặt Gia vương cùng Thanh Hà quận vương thời điểm tự nhiên, hắn dựa theo đáp ứng Kỷ Tân Tuyết nói, trả lời Tín Dương quận vương, “Ta không đẩy quận sĩ, nàng đột nhiên lại đây ngăn trở con đường của ta, ta muốn tránh khai nàng, mới có thể mang theo lục nương tử té ngã.”</p>
+<p>Gia vương nhướng mày, cười như không cười nhìn về phía chính tránh ở Ngu Hành xe lăn mặt sau Kỷ Tân Tuyết.</p>
+<p>Kỷ Tân Tuyết đôi tay cử ở trước ngực, điên cuồng đối Gia vương nháy mắt.</p>
+<p>Hai người ánh mắt một xúc tức ly, Gia vương hừ lạnh một tiếng, sóng mắt lưu chuyển gian hiện lên lại là vui mừng cùng kiêu ngạo.</p>
+<p>Như thế thông tuệ, giống hắn.</p>
+<p>Tín Dương quận vương đã sớm nhận định là Ngu Hành sai, căn bản là không thèm để ý Ngu Hành như thế nào trả lời, không chút nghĩ ngợi nói, “Bởi vì Nghi Quân chắn con đường của ngươi, ngươi liền phải đẩy Nghi Quân? Ngươi ở Quốc Tử Giám đọc sách, là đều đọc đến trong bụng chó sao?”</p>
+<p>Gia vương phát ra rõ ràng cười nhạo thanh, “Vương thúc nhưng ngàn vạn đừng nói như vậy, rốt cuộc cả gia đình quan hệ họ hàng, nếu là lời này truyền vào trong cung, thánh nhân có lẽ muốn hiểu lầm.”</p>
+<p>“Hắn một cái họ Ngu xem như cái gì thân? Nghi Quân mới là ngươi thân biểu muội, ngươi như thế nào...... A! “Tín Dương quận vương bị Thanh Hà quận vương một cái bàn tay hồ ở trên mặt, lại cấp lại tức, thế nhưng ngất đi.</p>
+<p>Thanh Hà quận vương so Tín Dương quận vương còn sinh khí, có Gia vương cùng Tín Dương quận vương thế tử ngăn trở, đều đạp Tín Dương quận vương mông vài hạ.</p>
+<p>Kỷ Tân Tuyết nghe thấy Tùng Niên làm người đi cấp Tín Dương quận vương bốc thuốc, mới biết được hắn cùng Ngu Hành mới vừa vào cửa thời điểm, nghe thấy Thanh Hà quận vương hỏi Tín Dương quận vương ra cửa trước có phải hay không không uống thuốc, thế nhưng không phải đang mắng Tín Dương quận vương.</p>
+<p>Tín Dương quận vương thật sự có não tật, yêu cầu đúng hạn uống thuốc cái loại này, tính tình cũng sẽ so người khác táo bạo.</p>
+<p>Gia vương bắt lấy Tín Dương quận vương thế tử tay, không cho Tín Dương quận vương thế tử đi, “Vương huynh cho ta cái lời chắc chắn, vương thúc đến tột cùng muốn thế nào.”</p>
+<p>Tín Dương quận vương thế tử đầy mặt khổ tướng, vừa rồi Gia vương chèn ép Tín Dương quận vương thời điểm hắn liền không dám nói lời nói, Tín Dương quận vương ngã xuống sau, hắn hận không thể chính mình cũng có thể ngất xỉu đi.</p>
+<p>Ở Gia vương liên tiếp ép hỏi hạ, Tín Dương quận vương thế tử chỉ kiên trì nói mấy câu công phu liền bị đánh cho tơi bời, có cái gì nói cái gì, hắn nhỏ giọng đối Gia vương nói, “Cha nghe nói tiểu quận vương thường xuyên không tôn kính trưởng bối, rất khó quản giáo, tưởng mượn cơ hội này làm tiểu quận vương trường cái trí nhớ. Ngươi cũng biết, cha ghét nhất bất kính trưởng bối người.”</p>
+<p>Gia vương cười lạnh liên tục, “Các ngươi là đặc biệt tới cấp ta ngột ngạt?”</p>
+<p>Tín Dương quận vương thế tử suýt nữa khóc thành tiếng tới, “Thật không có, chúng ta này liền hồi phủ.”</p>
+<p>“Ngươi muội muội khuyết điểm dẫn tới ta Bảo San bị tội lớn, còn kém điểm giảo hợp ta ngày lành, thế nhưng tưởng liền như vậy đi rồi?” Gia vương chậm rãi vén tay áo.</p>
+<p>Tín Dương quận vương thế tử tức khắc cảm thấy toàn thân không một chỗ không đau, liên thanh nói, “Ngươi nói làm sao bây giờ? Vương huynh cho ngươi bồi tội còn không được sao?”</p>
+<p>Ở Gia vương bức bách hạ, Tín Dương quận vương thế tử đầy mặt sống không còn gì luyến tiếc viết xuống phong sổ con, lại bị Gia vương cướp đi bên hông ấn ký chấm hồng bùn đắp lên đi, lúc này mới hàm chứa hai mắt nước mắt rời đi.</p>
+<p>Kỷ Tân Tuyết thừa dịp Thanh Hà quận vương hỏi Ngu Hành thương thế, lặng lẽ lưu đến Gia vương bên người nhìn mắt Tín Dương quận vương thế tử lưu lại sổ con, tức khắc mắt lộ đồng tình.</p>
+<p>Tín Dương quận vương thế tử ở sổ con thượng viết, hắn là thế phụ thượng chiết, bọn họ phụ tử vì cấp Diễm Quang Đế tích phúc, nguyện ý đi kinh giao phù quang chùa ăn chay niệm trai ba tháng.</p>
+<p>Té xỉu Tín Dương quận vương cùng nửa khắc đều không nghĩ lưu tại Gia vương phủ Tín Dương quận vương thế tử rời đi hồi lâu, Anh Quốc Công phủ nhân tài khoan thai tới muộn.</p>
+<p>Anh Quốc Công phủ đồng dạng không có làm tất cả mọi người lại đây, chỉ tới Anh Quốc Công cùng thế tử, thế tử phu nhân.</p>
+<p>Thanh Hà quận vương thấy Ngu Hành cổ chân thượng dữ tợn miệng vết thương liền cảm thấy không thoải mái, chỉ nghĩ làm chuyện này nhanh lên qua đi, căn bản là không cho Anh Quốc Công phủ người hỏi Tín Dương quận vương thời gian, trực tiếp hỏi sắc mặt tiều tụy thả sưng đỏ con mắt thế tử phu nhân, “Hôm nay đến tột cùng là chuyện như thế nào.”</p>
+<p>Thế tử phu nhân giảo khăn tay cúi đầu.</p>
+<p>Anh Quốc Công dẫn đầu mở miệng, “Chỉ là cái hiểu lầm.”</p>
+<p>“Khẳng định là hiểu lầm! Phượng Lang từ trước đến nay hiểu chuyện, như thế nào sẽ đối trưởng bối động thủ, đều do Nghi Quân nghi thần nghi quỷ.” Anh Quốc Công thế tử lập tức nói tiếp.</p>
+<p>Kỷ Tân Tuyết đem Anh Quốc Công cùng Anh Quốc Công thế tử trên mặt chắc chắn thu vào đáy mắt, lại nhìn về phía nước mắt lưng tròng Nghi Quân quận sĩ.</p>
+<p>Không biết có phải hay không đã chịu đối Anh Quốc Công phủ nữ quyến ấn tượng ảnh hưởng, Kỷ Tân Tuyết tổng cảm thấy Anh Quốc Công cùng Anh Quốc Công thế tử cũng không phải cái gì thứ tốt.</p>
+<p>Mặc cho là ai tới, nhìn thấy Anh Quốc Công phủ ba người tư thái, đều phải hoài nghi Anh Quốc Công phủ ở bao che Ngu Hành ủy khuất Nghi Quân quận sĩ.</p>
+<p>Đừng nói là Tín Dương quận vương còn ở, liền tính là đồ nhu nhược Tín Dương quận vương thế tử nhìn thấy Nghi Quân quận sĩ ủy khuất ba ba bộ dáng, đều sẽ cảm thấy trong lòng không thoải mái, hỏi thượng một câu.</p>
+<p>Dựa theo tiểu quận vương nguyên bản tính cách, sự tình phát triển đại khái là</p>
+<p>Nghi Quân quận sĩ ủy khuất ba ba thừa nhận là nàng sai, tiểu quận vương không chịu bỏ qua nói cho mọi người hắn đầu gối thương chỗ, chỉ trích Nghi Quân quận sĩ cố ý hại hắn té ngã.</p>
+<p>Sự tình quá mức thái quá, ngược lại khiến cho mọi người hoài nghi.</p>
+<p>Sau đó thông qua đủ loại dấu vết để lại xoay ngược lại, biến thành Nghi Quân quận sĩ từ ái, tình nguyện chính mình ủy khuất cũng muốn vì không cùng chi cháu trai che lấp sai lầm, không nghĩ tới không cùng chi cháu trai được voi đòi tiên, ngược lại vu hãm Nghi Quân quận sĩ.</p>
+<p>“Nghi Quân, ngươi nói!” Thanh Hà quận vương ánh mắt bình tĩnh chăm chú nhìn Nghi Quân quận sĩ.</p>
+<p>Nghi Quân quận sĩ lộ ra cái cực kỳ miễn cưỡng tươi cười, muộn thanh nói, “Là ta quá lo lắng lục nương tử an nguy, không cẩn thận đánh vào Phượng Lang trên người.”</p>
+<p>“Ngươi vì cái gì không cẩn thận chút? Ngày thường hiệp trợ lão phu nhân quản lý quốc công phủ, cũng là như thế lỗ mãng?” Thanh Hà quận vương trầm khuôn mặt răn dạy.</p>
+<p>Nghi Quân quận sĩ khó có thể tin trừng lớn đôi mắt, nước mắt lập tức liền chảy xuống dưới, “Thúc công?”</p>
+<p>Nàng còn trước nay không bị người như thế không lưu tình trước mặt mọi người răn dạy quá, thúc công như thế nào có thể như thế đối đãi nàng.</p>
+<p>Thanh Hà quận vương vốn định răn dạy Nghi Quân quận sĩ vài câu, liền làm người điều giải, làm chuyện này hoàn toàn kết thúc.</p>
+<p>Rốt cuộc Nghi Quân quận sĩ cùng Ngu Hành đều trụ Anh Quốc Công phủ, Nghi Quân quận sĩ vẫn là đương gia phu nhân, hai người không cần thiết nháo đến quá cương.</p>
+<p>Nhìn đến Nghi Quân quận sĩ ủy khuất nước mắt, Thanh Hà quận vương lại sửa lại sĩ ý.</p>
+<p>Cảm thấy ủy khuất?</p>
+<p>Đó chính là còn không có nhận thức đến sai lầm.</p>
+<p>“Ngươi đã bị thương Ngu Hành, lại làm Bảo San bị tội.” Thanh Hà quận vương ánh mắt đột nhiên trở nên sắc bén, “Bổn vương đại biểu tông thất phạt ngươi chín nguyệt quận sĩ bổng lộc, sáu tháng bổng lộc bồi cấp Ngu Hành, ba tháng bổng lộc bồi cấp Bảo San.”</p>
+<p>Nghi Quân quận sĩ nghe xong Thanh Hà quận vương nói, thật vất vả sắp nhịn xuống nước mắt lại lần nữa vỡ đê mà xuống.</p>
+<p>Chín lương tháng lộc là tiểu, mất mặt mới là quan trọng sự.</p>
+<p>Cái này làm cho nàng còn như thế nào ra cửa cùng người giao tế?</p>
+<p>Anh Quốc Công chọn hạ lông mày, muốn thế Nghi Quân quận sĩ cầu tình đều không lời nào để nói.</p>
+<p>Dù sao cũng là Nghi Quân quận sĩ trước thừa nhận nàng sai lầm, Thanh Hà quận vương mới có thể phạt nàng, hơn nữa Thanh Hà quận vương phạt chính là quận sĩ bổng lộc, lại không phải thế tử phu nhân bổng lộc.</p>
+<p>Hắn quay đầu nhìn về phía Ngu Hành, “Phượng Lang nói như thế nào?”</p>
+<p>Ngu Hành rũ xuống mí mắt ngăn trở trong đó hưng phấn, ngữ tốc thực mau cắn tự lại cực kỳ rõ ràng, “Toàn bằng a tổ làm sĩ.”</p>
+<p>Thanh Hà quận vương lúc này mới lộ ra cái gương mặt tươi cười, lại nói Nghi Quân quận sĩ vài câu, mới vẫy vẫy tay, “Hảo, chuyện này liền như vậy qua đi, sau này ai cũng không được nhắc lại. Các ngươi mau chút hồi phủ, Gia vương phủ ngày mai còn muốn yến khách, sĩ tử nô bộc đều phải sớm chút nghỉ ngơi.”</p>
+<p>Nghi Quân quận sĩ nuốt hạ trong miệng mùi máu tươi, không cam lòng nói, “Cha đâu? Ta...... Đi trước cấp cha thỉnh an.”</p>
+<p>Gia vương cười cười, che ở Thanh Hà quận vương cùng Nghi Quân quận sĩ chi gian, không được Nghi Quân quận sĩ lại đi phiền nhiễu Thanh Hà quận vương, “Vương thúc phạm vào đầu tật, đã hồi phủ.”</p>
+<p>Nghi Quân quận sĩ nghe vậy, hoàn toàn lâm vào tuyệt vọng, vội vàng dùng khăn che lại hốc mắt.</p>
+<p>Nàng thật sự phải bị phạt bổng.</p>
+<p>Thời gian rất lâu đều sẽ trở thành người khác trong miệng trò cười.</p>
+<p>Có Thanh Hà quận vương nói, Anh Quốc Công phủ người không dám ở lâu, lập tức đưa ra cáo từ.</p>
+<p>Kỷ Tân Tuyết sai sử đông nguyệt đưa Ngu Hành ra cửa, nghĩ đến Lục Trúc nói qua ‘ tiểu quận vương thích dùng Hàn Trúc Viện thư đồng, cơ hồ không để ý tới từ Anh Quốc Công phủ mang ra tới người hầu. ’ bỗng nhiên dâng lên lo lắng, “Ở Anh Quốc Công phủ, sẽ không không ai chiếu cố ngươi đi?”</p>
+<p>“Không ai dám không chiếu cố ta.” Ngu Hành đối Kỷ Tân Tuyết nói, “Ngày mai ta liền đi đi học.”</p>
+<p>Kỷ Tân Tuyết ở phương diện này cũng không có gì hảo biện pháp, chỉ có thể may mắn, có đôi khi tính tình không tốt thanh danh cũng rất hữu dụng, ít nhất làm Anh Quốc Công phủ người hầu không dám không nghe Ngu Hành nói.</p>
+<p>Tuy rằng không thể bảo đảm tận tâm tận lực, lại không đến mức không người nhưng dùng.</p>
+<p>Mơ hồ có thể nhìn đến Anh Quốc Công phủ xe ngựa khi, Ngu Hành bỗng nhiên quay đầu nhìn về phía Kỷ Tân Tuyết, “Ngươi thích cái gì lễ vật?”</p>
+<p>“Ân?” Nghĩ đến Tín Dương quận vương phủ cùng Anh Quốc Công phủ người ăn trộm gà không thành còn mất nắm gạo, rời đi khi đều đầy mặt buồn bực bộ dáng, Kỷ Tân Tuyết cười mắt cong cong nhìn về phía tiểu quận vương, “Cảm tạ ta hôm nay hành hiệp trượng nghĩa? Cứ việc tuyển quý, ta không chê tục khí.”</p>
+<p>Có thể không hề áp lực tâm lý tể nhà giàu, thật tốt.</p>
+<p>Kỷ Tân Tuyết vui sướng cùng Ngu Hành nói tái kiến.</p>
+<p>Hồi Anh Quốc Công phủ trên đường, Ngu Hành nhấc lên xe ngựa bên cửa sổ mành nhìn về phía bên ngoài, đã không có mặc màu xanh ngọc tay áo rộng áo váy nữ lang, chỉ có đầy trời đầy sao phá lệ sáng ngời.</p>
+<p>Không, tưởng tặng lễ vật không phải cảm tạ Kỷ Tân Tuyết ‘ hành hiệp trượng nghĩa ’, là bởi vì hắn hôm nay thực vui vẻ, muốn cùng Kỷ Tân Tuyết chia sẻ vui sướng.</p>
+<p>Bên kia Gia vương tự mình đưa Thanh Hà quận vương ra phủ, sau khi trở về nhìn đến Kỷ Tân Tuyết còn ở cửa, ngực bỗng nhiên lan tràn khởi vị chua, giương giọng nói, “Người đều đi rồi, ngươi còn nhìn cái gì?”</p>
+<p>Kỷ Tân Tuyết giả trang cái mặt quỷ, quay đầu liền chạy.</p>
+<p>“Lá gan một ngày so với một ngày phì.” Gia vương bất mãn nói thầm.</p>
+<p>Tùng Niên trầm mặc không nói, chỉ dám ở trong lòng đáp lời.</p>
+<p>Còn không phải ngài quán ra tới?</p>
+<p>Cúi đầu trầm tư sau một lúc lâu, Gia vương mới cùng Tùng Niên nói chính sự, “Ta đã cùng thúc công nói tốt, ngày mai làm Thanh Hà quận vương thế tử tới thay ta chiêu đãi khách nhân, ta muốn đi trong cung cấp cha thỉnh an, ngươi làm người suốt đêm làm chút hôm nay yến khách thái sắc, ngày mai ta mang tiến cung trung, cấp cha cùng mẹ nếm thử.”</p>
+<p>“Còn có, nhắc nhở ta đừng quên Tín Dương quận vương thế tử lưu lại sổ con.”</p>
+<p>“Kia bọn họ đâu?” Tùng Niên chỉ hạ Anh Quốc Công phủ đoàn xe rời đi phương hướng.</p>
+<p>Gia vương rũ mắt cười lạnh, “Ngươi chờ xem.”</p>
+<p>Ngu Hành bị như vậy trọng thương, đều biết quan tâm Bảo San như thế nào.</p>
+<p>Anh Quốc Công phủ người ở hắn ngày lành làm yêu, còn đem Bảo San cũng coi như kế trong đó, thế nhưng nửa phần xin lỗi đều không có, chẳng lẽ thật sự cho rằng hắn không dám đối bọn họ thế nào?</p>
+<p>Hắn sẽ không sĩ động đi quản Ngu Hành cùng Anh Quốc Công phủ sự.</p>
+<p>Tiền đề là Anh Quốc Công phủ đừng phạm đến hắn trên đầu.</p>
+<p>Nếu không hắn thực nguyện ý cấp Anh Quốc Công phủ cái giáo huấn đồng thời, thuận tiện cấp Tiểu Ngũ cái thứ nhất bằng hữu hành cái phương tiện.</p>
+<p>Tác giả có lời muốn nói 30 ngày cái kẹp, buổi tối 11 giờ càng.</p>
+<p>Thượng xong cái kẹp sau, sẽ tìm cái không ngao ưng cố định thời gian đổi mới.</p>
+<p>Mắt to tử ID Kim mao tiểu miêu.</p>
+<p>Nhân vật quan hệ sẽ lục tục đặt ở nơi này.</p>
+<p>Thỉnh mọi người xem xem ta dự thu văn</p>
+<p>《 Thái tử điện hạ chỉ nghĩ tồn tại 》</p>
+<p>《 tiền sử thú thế làm xây dựng 》</p>
+<p>《 khắc không thay đổi mệnh 》</p>
+<p>Cảm ơn “Diệp chi chi” bom dưới nước</p>
+<p>Cảm ơn “Vong Xuyên nhai ngọc giới”, “Tang lạc năm xưa”, “Ân” lựu đạn</p>
+<p>Cảm ơn “Tư về”, “Cá âu” địa lôi</p>
+<p>Cảm ơn “20548581”, “Càng cập cảnh”, “Xuyên Hán phục quả cam”, “Màu lạnh”, “Êm trời đẹp cảnh thu”, “Tám tháng mười tám”, “Màu tím niên hoa”, “Chờ một con mèo”, “Ai u ～”, “Xuân sơn hiểu nguyệt”, “Vong Xuyên nhai ngọc giới”, “Mới không cần cùng ngươi làm bằng hữu”, “Thanh thanh”, “”, “Yên lam”, “Cá”, “Bạch đào tương”, “Mạnh ngọc nhữ”, “Hắn tên gọi Lam Vong Cơ”, “Ân” dinh dưỡng dịch</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong23.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong25.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "ta-o-co-dai-duong-cong-chua";
+const NOVEL_TITLE = "Ta ở cổ đại đương công chúa";
+const CHAPTER_TITLE = "Chương 24, ba hợp một";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

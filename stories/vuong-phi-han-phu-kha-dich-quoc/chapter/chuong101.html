@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chương 101</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        Vương phi hắn phú khả địch quốc
+      </h1>
+      <div class="novel-meta">
+        <span>Chương 101</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong100.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong102.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Ở hôm nay phía trước, Cố Nghiên Thư trước nay cũng không biết, chính mình cư nhiên là như vậy một cái dễ dàng bị thỏa mãn người.</p>
+<p>Gần là nửa cái sủi cảo, liền có thể làm hắn cảm giác như đạt được chí bảo, thế cho nên bữa tối qua đi một hai cái canh giờ, chỉ cần tưởng tượng đến kia nửa cái sủi cảo, khóe môi liền nhịn không được bắt đầu hướng về phía trước giơ lên.</p>
+<p>Đương nhiên, trừ bỏ Cố Nghiên Thư ở ngoài, lúc này Lệ Vương trong phủ bọn hạ nhân, tâm tình đồng dạng sung sướng.</p>
+<p>Rốt cuộc bọn họ trước đó không lâu, mới từ vương phi nơi đó lãnh tới rồi đại hồng bao.</p>
+<p>Cố Nghiên Thư cùng Tần Lục ngày thường liền không thế nào làm người hầu hạ, tối nay lại là trừ tịch, bữa tối qua đi phát xong bao lì xì, Cố Nghiên Thư liền trực tiếp cấp mọi người thả một cái đoản giả, làm cho bọn họ hảo hảo nghỉ ngơi một đêm.</p>
+<p>Mà thu được bao lì xì bọn hạ nhân, lúc này chính tốp năm tốp ba mà tụ ở một câu giao lưu đâu</p>
+<p>“Ngươi bắt được nhiều ít?”</p>
+<p>“Suốt ba lượng bạc đâu! Ngươi đâu?”</p>
+<p>“Ta cũng là ba lượng! Mới vừa xem thời điểm ta còn tưởng rằng là ta lấy sai rồi đâu! Làm ta sợ nhảy dựng, hắc hắc.”</p>
+<p>“Hại! Nghe ngươi lời này, mới đến vương phủ làm việc không lâu đi?”</p>
+<p>“Đích xác mới đến không bao lâu, tháng trước Hưng quản gia nói trong phủ thiếu người, lúc này mới đem ta điều lại đây. Ngươi là làm sao thấy được?”</p>
+<p>“Lúc này mới ba lượng bạc liền cho rằng là lấy sai rồi, không phải mới tới còn có thể là cái gì?”</p>
+<p>“Chính là! Ngươi biết tiền tổ trưởng hôm nay thu được nhiều ít sao? Suốt năm lượng bạc đâu!”</p>
+<p>“Hại! Tiền tổ trưởng kia tính cái gì? Vương tổng quản kia chính là suốt tám lượng đâu!”</p>
+<p>“Lệ Vương phủ cấp bao lì xì hào phóng như vậy? Năm trước ta cũng có cái đồng hương ở Lệ Vương trong phủ làm việc, ta như thế nào trước nay không nghe hắn nhắc tới quá?”</p>
+<p>“Năm trước đương nhiên là không có, đây chính là vương phi vào phủ lúc sau, mới có đãi ngộ. Tiểu tử ngươi, vận khí có thể so ngươi kia đồng hương khá hơn nhiều!”</p>
+<p>“Vương phi vào phủ lúc sau?”</p>
+<p>Vừa nói đến Cố Nghiên Thư, Lệ Vương trong phủ bọn hạ nhân giống như là bị mở ra máy hát.</p>
+<p>Lập tức liền ngươi liếc mắt một cái ta một ngữ mà bắt đầu cùng tân vào phủ người nọ nói lên Cố Nghiên Thư đủ loại chỗ tốt tới</p>
+<p>“Đúng vậy, ngươi không biết, vương phi nhưng hào phóng! Từ vương phi vào phủ lúc sau, chúng ta tiền tiêu hàng tháng so trước kia nhiều gấp đôi đâu!”</p>
+<p>“Này còn không ngừng! Ngươi vào phủ đều một tháng, hẳn là biết chúng ta vương phủ thượng năm hưu nhị quy củ đi? Này đặt ở nơi khác chính là không có! Đây cũng là ở vương phi vào phủ lúc sau, mới nhiều quy củ!”</p>
+<p>“Đúng đúng đúng!</p>
+<p>Còn có mỗi phùng ăn tết cùng với sinh nhật tiền công phiên bội, cũng là vương phi định ra quy củ!”</p>
+<p>“Không ngừng đâu! Nửa tháng trước ngươi không phải đề ra một cái kiến nghị, sau đó bị chủ quản tiếp thu, lúc ấy chủ quản trả lại cho ngươi 500 cái tiền đồng, ngươi còn nhớ rõ đi?”</p>
+<p>“Đây cũng là vương phi định ra quy củ?”</p>
+<p>“Chính là vương phi định ra quy củ!”</p>
+<p>“Ta còn tưởng rằng là vương phủ nguyên bản liền có quy củ đâu……”</p>
+<p>“Vương gia trước kia liền vương phủ đều không thế nào hồi, sao có thể phí tâm tư định này đó quy củ?”</p>
+<p>“Kia vương phi đối chúng ta hào phóng như vậy, Vương gia liền không sẽ có ý kiến?”</p>
+<p>“Có thể có ý kiến gì? Vương gia nhưng nói, vương phủ hậu viện hết thảy công việc, mặc cho vương phi làm chủ!”</p>
+<p>“Chính là huống hồ hiện tại ai không biết, này trong kinh nhất kiếm tiền mấy cái cửa hàng, đều là chúng ta vương phi sản nghiệp?”</p>
+<p>“Kia Quy Viên Cư cùng Yêu Nguyệt Các ta liền không nói đi? Ngươi nhìn xem kia Đào Nhiên Cư, pha lê chính là dù ra giá cũng không có người bán hiếm lạ ngoạn ý nhi! Vương phi như vậy có thể làm, Vương gia cao hứng đều không kịp!”</p>
+<p>“Huống hồ ngươi sẽ không cho rằng, vương phi mỗi lần cấp bao lì xì đều hào phóng như vậy đi?”</p>
+<p>“Chẳng lẽ không phải sao?”</p>
+<p>“Đương nhiên không phải! Hôm nay cái chính là trừ tịch, một năm mới có một lần đâu!”</p>
+<p>“Hơn nữa chủ quản vừa mới cũng nói, này tiền không chỉ là vương phi cấp ta bao lì xì, bên trong còn có chúng ta cuối năm thưởng!”</p>
+<p>“Cuối năm thưởng? Này lại là cái gì?”</p>
+<p>“Đại khái ý tứ chính là vương phi giác chúng ta này một năm xuống dưới vì vương phủ làm việc vất vả, đây là thêm vào cấp chúng ta trợ cấp!”</p>
+<p>“Nghe lời nói ý tứ, là về sau mỗi năm ăn tết, chúng ta đều có thể bắt được này cuối năm thưởng?”</p>
+<p>“Này ta cũng không biết, nhưng chủ quản thật là nói như vậy!”</p>
+<p>“Kia hy vọng ta về sau có thể vẫn luôn ở Lệ Vương trong phủ làm việc!”</p>
+<p>“Ai không nghĩ đâu? Nói lên, các ngươi biết ở phòng bếp làm việc cái kia tam tổ tổ trưởng đi?”</p>
+<p>“Ngươi nói chính là cái kia chân cẳng không quá tiện lợi cái kia đi? Như thế nào không biết? Nghe nói vẫn là đi theo Vương gia cùng thượng quá chiến trường, chân cũng là ở lúc ấy hư!”</p>
+<p>“Vậy ngươi khẳng định cũng biết trong nhà hắn nguyên bản cho hắn nói cái tức phụ nhi, kết quả sau lại bởi vì hắn chân hỏng rồi, sẽ không chịu chuyện này đi?”</p>
+<p>“Cái này thật là mơ hồ nghe qua một ít, nói là hắn tức phụ nhi kia người nhà ngại hắn chân hỏng rồi về sau không hảo kiếm tiền, ch·ế·t sống không muốn đem khuê nữ gả cho hắn.”</p>
+<p>“Vậy các ngươi biết hắn lại lần nữa đính hôn sao?</p>
+<p>Nói là ra tháng giêng liền làm việc nhi!”</p>
+<p>“Cái này đảo thật đúng là chưa từng nghe qua! Ngươi cấp cẩn thận nói nói?”</p>
+<p>“Này còn phải từ vương phi vào phủ lúc sau định ra quy củ nói lên! Chúng ta trong vương phủ những cái đó đi theo Vương gia cùng nhau thượng quá chiến trường, kết quả trên người rơi xuống tật xấu không đều bị vương phi trích phần trăm tiểu tổ trưởng sao?</p>
+<p>Phải biết này tiểu tổ trưởng tiền tiêu hàng tháng có thể so chúng ta nhiều gấp đôi đâu! Hơn nữa này ngày lễ ngày tết thêm vào cấp tiền thưởng……”</p>
+<p>“Tê…… Nói như vậy, nhưng thật ra có đạo lý, chúng ta vương phủ thượng này đó tiểu tổ trưởng tiền công, liền tính là đặt ở trong kinh thành đều là đầu một phần!”</p>
+<p>“Này nhưng không? Tới tay tiền công nhiều, việc hôn nhân thượng tự nhiên cũng liền thuận lợi nhiều, nghe nói kia tiểu tổ trưởng trước kia vị hôn thê trong nhà biết hắn hiện tại tiền tiêu vặt lúc sau, hối đến ruột đều thanh!”</p>
+<p>“Đến lượt ta ta cũng hối hận! Đừng nói là tiểu tổ trưởng, liền tính chúng ta này phía dưới tổ viên, ngày thường tiết kiệm một ít, lại tích cóp thượng hai năm, cũng đủ nói thượng một cái tức phụ nhi!”</p>
+<p>“Chính là! Này hết thảy vẫn là đến cảm tạ chúng ta vương phi!”</p>
+<p>“Này nhưng không? Này Thiên Tề, còn có thể có ai so chúng ta vương phi càng hào phóng?”</p>
+<p>Lệ Vương trong phủ quy củ không ít, đặc biệt là ở Cố Nghiên Thư vào phủ lúc sau, các phương diện quy định càng là toàn diện.</p>
+<p>Nếu là đặt ở tầm thường thời điểm, này đó hạ nhân là thành thật không dám nghị luận đề tài như vậy.</p>
+<p>Rốt cuộc vô luận bọn họ hay không đang nói Cố Nghiên Thư lời hay, như là như bây giờ ngầm nghị luận chủ tử, đều là tối kỵ.</p>
+<p>Nhưng hôm nay rốt cuộc có chút đặc thù.</p>
+<p>Đêm giao thừa, lại mới vừa được đến lớn như vậy một cái bao lì xì, ức chế không được trong lòng vui sướng, cũng là nhân chi thường tình.</p>
+<p>Không chỉ là bọn họ, những người khác hoặc nhiều hoặc ít cũng nói như vậy hai câu, ngay cả trong vương phủ ám vệ, cũng có nhịn không được.</p>
+<p>Nếu thân là ám vệ, ở lựa chọn con đường này thời điểm, bọn họ ở trong mắt người ngoài, liền đã là ch·ế·t người.</p>
+<p>Hiếm khi sẽ có người lại đi để ý bọn họ nội tâm ý tưởng.</p>
+<p>Đừng nói là người khác, chính là bọn họ chính mình, trong lòng cũng là nghĩ như vậy.</p>
+<p>Có thể nghĩ, ở thu được hôm nay Cố Nghiên Thư đưa tới bao lì xì cùng với sủi cảo khi, bọn họ trong lòng cảm thụ.</p>
+<p>Nghị luận người nhiều, tự nhiên cũng bỏ chạy bất quá Chỉ Qua cùng Hưng Nhân lỗ tai.</p>
+<p>“Ngươi làm cái gì?”</p>
+<p>Nhìn thấy Chỉ Qua cau mày đứng dậy bộ dáng, Hưng Nhân không chút nghĩ ngợi trực tiếp ra tiếng ngăn trở.</p>
+<p>Chỉ Qua liếc Hưng Nhân liếc mắt một cái</p>
+<p>“Ngươi không nghe được bọn họ ở nghị luận cái gì?”</p>
+<p>“Tự</p>
+<p>Nhiên là nghe được, ta võ công lại không thể so ngươi kém.”</p>
+<p>Lúc trước Vương gia sở dĩ làm lựa chọn làm hắn lưu tại trong phủ xử lý nội vụ, vẫn là bởi vì hắn so Chỉ Qua tâm tư tỉ mỉ.</p>
+<p>“Nếu ngươi nghe được, còn hỏi ta làm cái gì?”</p>
+<p>Đương nhiên là đi gõ những người đó một phen, Vương gia cùng vương phi là bọn họ có thể nghị luận sao?</p>
+<p>“Ngươi nhìn xem ngươi này không phải không thú vị?”</p>
+<p>Hưng Nhân lắc đầu cười cười, trực tiếp duỗi tay đem Chỉ Qua ấn trở về trên chỗ ngồi</p>
+<p>“Bọn họ lại chưa nói vương phi cái gì không tốt lời nói, huống hồ Tết nhất, vương phi đều cấp phía dưới người nghỉ, đừng đi mất hứng.”</p>
+<p>“Nhưng……” Chỉ Qua mày hơi hơi nhăn lại, tựa hồ là không quá tán đồng Hưng Nhân nói.</p>
+<p>“Nhưng cái gì nhưng?”</p>
+<p>Hưng Nhân thậm chí không làm Chỉ Qua đem nói cho hết lời, liền trực tiếp đem này đánh gãy</p>
+<p>“Chính là hai ta, ngẫu nhiên cũng sẽ giao lưu hai câu về Vương gia chuyện này, nhân chi thường tình.”</p>
+<p>“Chúng ta kia có thể giống nhau sao? Chúng ta đó là……”</p>
+<p>Chỉ Qua còn tưởng phản bác, nhưng mà Hưng Nhân lại một chút không cho hắn cơ hội này, lại tiếp một câu</p>
+<p>“Huống hồ vương phi cũng nói, nước quá trong ắt không có cá, có chút thời điểm không cần đem quy củ tạp quá ch·ế·t!”</p>
+<p>Nghe được những lời này, Chỉ Qua là thật sự không lời nói nói.</p>
+<p>Người khác nhìn đến Cố Nghiên Thư chế định nhiều như vậy quy củ, có lẽ sẽ cho rằng Cố Nghiên Thư là một cái cực kỳ coi trọng quy củ người.</p>
+<p>Mới đầu Hưng Nhân cùng Chỉ Qua cũng là như thế này cảm thấy.</p>
+<p>Nhưng theo ở chung mà càng ngày càng nhiều, hai người liền phát hiện, kỳ thật cũng không hoàn toàn là như thế này.</p>
+<p>Có chút thời điểm, bọn họ vương phi đích xác thập phần trọng quy củ, đinh một là một, hai là hai.</p>
+<p>Nhưng có chút thời điểm, cho dù phát hiện thuộc hạ người vi phạm quy định, bọn họ vương phi lại sẽ lựa chọn mở một con mắt nhắm một con mắt.</p>
+<p>Lúc đó Hưng Nhân còn đối này đưa ra quá nghi vấn.</p>
+<p>Nói nếu định ra quy củ, vì cái gì lại coi như không có nhìn đến?</p>
+<p>Lúc ấy Cố Nghiên Thư trả lời đó là nước quá trong ắt không có cá, quy củ là ch·ế·t, nhưng người là sống.</p>
+<p>Nếu là thế gian sở hữu sự đều có thể dùng “Quy củ” hai chữ đem này tạp ch·ế·t, vậy sẽ không có người thất tình lục dục.</p>
+<p>Như là ở trong tay công tác hoàn thành lúc sau, bởi vì quá mức mỏi mệt ở công tác thời gian lặng lẽ nghỉ ngơi một lát loại sự tình này, liền không cần quá mức truy cứu.</p>
+<p>Lúc ấy Hưng Nhân liền đã biết.</p>
+<p>Bọn họ vương phi a, nhìn giống như so với ai khác đều thiết diện vô tư, nhưng trên thực tế lại so với ai đều mềm lòng.</p>
+<p>Cùng này so sánh, ngược lại là Chỉ Qua, thường xuyên đi theo Vương gia bên người, xuất nhập tam quân, trong ánh mắt</p>
+<p>Xoa không được một chút hạt cát.</p>
+<p>Thấy Chỉ Qua mày như cũ hơi hơi hướng vào phía trong phồng lên, Hưng Nhân lại khuyên một câu</p>
+<p>“Đừng nghĩ, nếu là ngươi cảm thấy xem bất quá mắt, phóng tới ngày mai lại gõ cũng là giống nhau.”</p>
+<p>Trùng hợp ở ngay lúc này, tường viện ngoại lại truyền đến một đạo phá không tiếng vang</p>
+<p>“Hưu ——”</p>
+<p>Nghe được thanh âm này, Hưng Nhân ngẩng đầu hướng không trung nhìn nhìn</p>
+<p>“Trước xem pháo hoa đi.”</p>
+<p>“Phanh ——”</p>
+<p>Hưng Nhân vừa dứt lời, trong trời đêm liền có một đóa sáng lạn hỏa hoa nở rộ mà khai, ở đen nhánh màn đêm trung, có vẻ phá lệ hoa lệ bắt mắt.</p>
+<p>Tuy rằng này đóa sáng lạn pháo hoa chỉ là giây lát lướt qua, nhưng theo đệ nhất đóa pháo hoa trôi đi, tường viện ngoại tiếng xé gió đột nhiên liên tiếp mà vang lên.</p>
+<p>Hoa nhập không trung ánh lửa cũng càng ngày càng nhiều, theo sau, từng đóa pháo hoa nở rộ mà khai, tức khắc phủ kín toàn bộ bầu trời đêm.</p>
+<p>Nhìn trước mắt cảnh tượng, Chỉ Qua rốt cuộc vẫn là tiếp nhận rồi Hưng Nhân kiến nghị</p>
+<p>Trừ tịch chi dạ nếu vương phi đã nghỉ, kia liền làm cho bọn họ trước cao hứng một đêm, đến nỗi gõ, liền phóng tới ngày mai hảo.</p>
+<p>Cùng lúc đó, Cố Nghiên Thư cũng đồng dạng thấy được trận này thanh thế to lớn pháo hoa tú.</p>
+<p>Nhìn Cố Nghiên Thư mãn nhãn tươi cười mà nhìn bầu trời đêm bộ dáng, Tần Lục cũng ngẩng đầu hướng bầu trời nhìn nhìn</p>
+<p>“Vương phi thích cái này?”</p>
+<p>“Ân.”</p>
+<p>Cố Nghiên Thư khẽ gật đầu, tuy rằng cùng đời sau đa dạng phồn đa, nhan sắc rực rỡ pháo hoa tú so sánh với, lúc này nở rộ ở Thiên Tề trong trời đêm pháo hoa mộc mạc rất nhiều.</p>
+<p>Nhưng dừng ở Cố Nghiên Thư trong mắt, như cũ là đẹp.</p>
+<p>Này có lẽ, là bởi vì hiện tại cùng hắn cùng nhau xem này pháo hoa người bất đồng đi?</p>
+<p>Tần Lục không biết Cố Nghiên Thư trong lòng suy nghĩ, trầm mặc một lát sau, nhẹ nhàng mở miệng</p>
+<p>“Hôm nay pháo hoa, kỳ thật không tính là là đẹp nhất.”</p>
+<p>“Ân? Còn có so cái này càng đẹp mắt?”</p>
+<p>Cố Nghiên Thư nghiêng đầu nhìn Tần Lục.</p>
+<p>“Đợi cho nguyên tiêu là lúc, triều đình sẽ ở kinh thành châm ngòi chuyên môn chế tác pháo hoa, đến lúc đó sẽ phủ kín kinh đô toàn bộ bầu trời đêm.”</p>
+<p>Tần Lục khẽ gật đầu, nói xong lúc sau, hơi tạm dừng một chút, lại tiếp thượng một câu</p>
+<p>“Ở Trích Tinh Lâu, nhưng đem chỉnh tràng pháo hoa nạp vào đáy mắt, vương phi nếu là thích, đến lúc đó nhưng đi trước xem xét.”</p>
+<p>Cố Nghiên Thư tổng cảm thấy nói những lời này khi, Tần Lục có chút hơi hơi khẩn trương.</p>
+<p>Nguyên bản tưởng chính mình ảo giác, nhưng mà vừa lúc gặp lúc này trong trời đêm lại là một vòng pháo hoa nở rộ, nương này đạo ánh lửa, Cố Nghiên Thư rõ ràng mà thấy được Tần Lục hơi hơi đỏ lên hai lỗ tai.</p>
+<p>Lúc này, Cố Nghiên Thư mới</p>
+<p>Bỗng nhiên phản ứng lại đây</p>
+<p>Tết Nguyên Tiêu lại bị xưng là Lễ Tình Nhân, đây là Hoa Hạ từ xưa đến nay liền có truyền thống, ở Thiên Tề cũng đồng dạng có như vậy cách nói.</p>
+<p>Ở nguyên tiêu là lúc, Thiên Tề sẽ tổ chức nguyên tiêu hội đèn lồng, đến lúc đó trong kinh cũng sẽ khó được hủy bỏ cấm đi lại ban đêm.</p>
+<p>Không chỉ có như thế, rất nhiều thâm cư khuê các nữ nhi cũng sẽ tại đây một ngày, khó được bị cho phép lên phố tham gia hội đèn lồng. Nguyên nhân chính là như thế, nguyên tiêu ngày này, cũng sẽ xuất hiện rất nhiều liếc mắt một cái liền chung tình có tình nhân.</p>
+<p>Nếu là phu thê, cùng tham gia nguyên tiêu hội đèn lồng cũng sẽ bị cho rằng phu thê ân ái.</p>
+<p>Ngay cả Tần Lục vừa mới nhắc tới Trích Tinh Lâu, cũng đồng dạng bị người dự vì Nguyệt Lão nơi.</p>
+<p>Tương truyền nếu là hai người có thể ở Trích Tinh Lâu cùng quan khán nguyên tiêu pháo hoa, liền có thể được đến Nguyệt Lão chúc phúc, lẫn nhau ân ái cả đời, bạch đầu giai lão.</p>
+<p>Cho nên Tần Lục tưởng nói, chỉ sợ cũng không phải làm hắn đến lúc đó đi Trích Tinh Lâu quan khán nguyên tiêu pháo hoa.</p>
+<p>Người này, vẫn là trước sau như một mà muộn tao.</p>
+<p>Nghĩ đến đây, Cố Nghiên Thư khó tránh khỏi có chút bật cười, rốt cuộc ở Tần Lục hơi mang một tia nôn nóng cùng thấp thỏm trong ánh mắt, chậm rãi đã mở miệng</p>
+<p>“Một người một mình đi trước không khỏi quá mức không thú vị, không biết Vương gia đến lúc đó, nhưng nguyện bồi ta cùng đi nhìn xem?”</p>
+<p>Cố Nghiên Thư rõ ràng có thể cảm giác được, theo hắn giọng nói rơi xuống, Tần Lục trên mặt tức khắc liền thả lỏng không ít.</p>
+<p>Theo sau, liền nhìn thấy Tần Lục khóe môi khó được hướng về phía trước cong cong</p>
+<p>“Vương phi tương mời, bổn vương há có không ứng đạo lý? Tất nhiên là nguyện ý.”</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong100.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong102.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "vuong-phi-han-phu-kha-dich-quoc";
+const NOVEL_TITLE = "Vương phi hắn phú khả địch quốc";
+const CHAPTER_TITLE = "Chương 101";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

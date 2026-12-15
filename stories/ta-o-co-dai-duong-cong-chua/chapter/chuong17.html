@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chương 17</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        Ta ở cổ đại đương công chúa
+      </h1>
+      <div class="novel-meta">
+        <span>Chương 17</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong16.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong18.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Đối mặt Ngu Hành âm chí, thô bạo ánh mắt, mọi người tức khắc nhớ tới khai giảng ngày đầu tiên Ngu Hành đánh tơi bời Kỳ Chu hình ảnh.</p>
+<p>Đây chính là Khương viện trưởng hơn nữa Lý Kim Hoàn, Thi Vũ, Trương Tư Nghi, bốn người cũng vô pháp giữ chặt người.</p>
+<p>Mọi người trong lòng điên cuồng kêu to mau chút thoát đi, thân thể lại hoàn toàn không chịu khống chế, giống điêu khắc dường như đứng ở tại chỗ vẫn không nhúc nhích. Phảng phất là ở Ngu Hành dưới ánh mắt thức tỉnh rồi nào đó bản năng, theo bản năng cảm thấy không thể lại làm bất luận cái gì sẽ khiến cho Ngu Hành chú ý sự.</p>
+<p>Đứng mũi chịu sào Trương Tư Nghi thiếu chút nữa không tiền đồ khóc thành tiếng tới, trong đầu hiện lên trong nhà tổ phụ lãnh khốc vô tình nói.</p>
+<p>Tiểu quận vương làm cho bọn họ quải thải, là cùng trường gian mâu thuẫn.</p>
+<p>Bọn họ nếu là làm tiểu quận vương quải thải, tắc là dĩ hạ phạm thượng.</p>
+<p>Liền tính thánh nhân lười đi để ý bậc này việc nhỏ, trong nhà cũng muốn cấp tông thất cái công đạo.</p>
+<p>Quỷ dị yên tĩnh trung, chỉ có Kỷ Tân Tuyết hoàn toàn không chịu bạo nộ tiểu quận vương ảnh hưởng, nhẹ giọng từ tốn nói, “Nhan tiến sĩ tới đi học.”</p>
+<p>Ngu Hành đỏ đậm hai mắt chuyển hướng chính xử mặt nhìn hắn Kỷ Tân Tuyết, theo Kỷ Tân Tuyết dựng thẳng lên ngón tay nhìn về phía ngoài cửa sổ, xác thật là chính hướng bên này đi nhan tiến sĩ.</p>
+<p>Hắn cắn chặt răng, dùng sức chớp chớp mắt, khô khốc đau nhức hai mắt lại không có bất luận cái gì hòa hoãn, nhưng hắn như cũ cẩn thận đem học đường mọi người khuôn mặt đều nhớ xuống dưới.</p>
+<p>Những người này lừa hắn, hắn chán ghét bọn họ.</p>
+<p>Nhan tiến sĩ đi vào học đường liền phát hiện không khí không quá thích hợp.</p>
+<p>Trừ bỏ hàng phía sau Ninh Thục huyện chúa, sở hữu học sinh đều cùng tiểu nghỉ trước trạng thái một trời một vực, liền kém ở trán dán lên ‘ thất thần ’ bốn cái chữ to.</p>
+<p>Thiếu đường khóa tiểu quận vương đang ở giận dỗi, gắt gao nhìn chằm chằm trống không một vật mặt bàn, như là phải dùng ánh mắt cấp cái bàn khắc hoa.</p>
+<p>Nhan tiến sĩ bất động thanh sắc thu hồi ánh mắt, làm bộ không thấy được trên mặt đất bạch ngọc mảnh nhỏ.</p>
+<p>Làm Quốc Tử Giám tiểu học dạy học tiến sĩ, đầu một kiện phải học được sự chính là đừng đi quản này đó tiểu tổ tông.</p>
+<p>Phát hiện nhan tiến sĩ vẫn là ở giảng buổi sáng vài thứ kia, giữa trưa bị tiểu quận vương quấy rầy thế cho nên không ngủ đủ Kỷ Tân Tuyết khó tránh khỏi có chút mệt rã rời, mơ màng hồ đồ đã ngủ. Không biết qua bao lâu, bị ghế dựa cọ xát mặt đất phát ra chói tai thanh âm bừng tỉnh.</p>
+<p>Kỷ Tân Tuyết miễn cưỡng mở mê mang mắt buồn ngủ, chỉ tới kịp nhìn đến tiểu quận vương bóng dáng hoàn toàn biến mất ở đại môn chỗ.</p>
+<p>Hắn quay đầu nhìn về phía ngoài cửa sổ ánh nắng, tựa hồ còn chưa tới hạ học thời gian?</p>
+<p>“Ninh Thục huyện chúa!”</p>
+<p>Bên tai bỗng nhiên vang lên khóc âm sợ tới mức Kỷ Tân Tuyết run lập cập, hắn phù chính trên đầu có chút tùng suy sụp phượng thoa, quay đầu nhìn về phía chính hồng hốc mắt nhìn hắn Trương Tư Nghi, “Ân?”</p>
+<p>“Ngươi vì cái gì muốn nói cho tiểu quận vương......” Trương Tư Nghi thanh âm càng ngày càng nhỏ, lại kiên trì đem chất vấn nói xong, “Khắc hoa hộp gỗ đến từ Anh Quốc Công phủ.”</p>
+<p>Nơi xa không biết là ai thanh âm so Trương Tư Nghi còn muốn oán giận, “Vốn dĩ tiểu quận vương đều phải đem bạch ngọc nhẫn ban chỉ mang lên, không so đo khắc hoa hộp gỗ sự. Đều tại ngươi lắm miệng, mới làm tiểu quận vương tức giận như vậy.”</p>
+<p>“Anh Quốc Công phủ lão phu nhân cố ý chuẩn bị Hàn Trúc Viện mỗi người đều có đồ vật, ngươi lại dăm ba câu chọc đến tiểu quận vương giận dữ, lãng phí Anh Quốc Công phủ lão phu nhân tâm ý.”</p>
+<p>......</p>
+<p>Vô luận là mở miệng vẫn là không mở miệng người đều xoay người, dùng không tán đồng ánh mắt nhìn về phía Kỷ Tân Tuyết.</p>
+<p>Kỷ Tân Tuyết không chút nghi ngờ, nếu nàng không phải Gia vương nữ nhi, những người này phẫn nộ rất nhiều tuyệt không sẽ chỉ là miệng cùng hắn lý luận.</p>
+<p>Không chờ Kỷ Tân Tuyết mở miệng, Kỳ Chu đột nhiên từ trên chỗ ngồi đứng lên, đầy mặt cười khổ nói, “Huyện chúa thiệp thế chưa thâm, không biết thiện ý giấu giếm sẽ làm đại gia càng nhẹ nhàng, mới có thể làm ra không thỏa đáng hành động, cũng không phải cố ý muốn làm khó chúng ta.”</p>
+<p>Mọi người căng chặt sắc mặt hơi hoãn, chung quy vẫn là để ý Kỷ Tân Tuyết là Ninh Thục huyện chúa, có cái ai đều không thể trêu vào phụ thân. Tuy rằng đối Kỷ Tân Tuyết làm nhiều có phê bình kín đáo, lại không dám quá phận.</p>
+<p>“Thỉnh Ninh Thục huyện chúa bảo đảm, sau này sẽ không lại làm ra hôm nay bậc này sau lưng đối cùng trường cắm đao việc, nếu không chúng ta còn làm sao dám đối Ninh Thục huyện chúa giao phó tín nhiệm.” Bạch Ngũ nương tử cao ngạo ngẩng lên cằm.</p>
+<p>Không chỉ có Bạch Tam nương tử duy trì nhà mình tỷ muội, Lộ thị tỷ muội cũng phá lệ tán đồng Bạch thị tỷ muội cái nhìn.</p>
+<p>Lương đại nương tử rũ đầu không nói lời nào, bị Bạch Tam nương tử cùng Lộ Cửu nương tử kẹp ở bên trong thời điểm cũng không tránh thoát, xem như cam chịu đứng ở Bạch thị tỷ muội cùng Lộ thị tỷ muội bên kia.</p>
+<p>Kỳ Chu cũng khuyên Kỷ Tân Tuyết, “Huyện chúa, đại gia cũng là bị ngươi bị thương tâm mới có thể phản ứng như thế kịch liệt, ngươi hống hống các nàng, các nàng liền sẽ không lại trách ngươi. Rốt cuộc chúng ta còn muốn ở bên nhau niệm thư bốn năm, như thế nào sẽ có thâm cừu đại hận đâu?”</p>
+<p>Lý Kim Hoàn giữa mày hơi nhíu, muốn mở miệng lại bị bên cạnh người Thi Vũ bắt lấy thủ đoạn.</p>
+<p>Hắn theo Thi Vũ ý bảo nhìn về phía như cũ hồng hốc mắt cố chấp nhìn Ninh Thục huyện chúa Trương Tư Nghi, bất đắc dĩ nhắm lại miệng.</p>
+<p>Thiếu chút nữa bởi vì Ninh Thục huyện chúa một câu bị tiểu quận vương đánh tơi bời người là Trương Tư Nghi, mấy ngày nay cùng Ninh Thục huyện chúa thân cận nhất người cũng là Trương Tư Nghi.</p>
+<p>Kỷ Tân Tuyết híp mắt dựa vào bối ghế, dễ như trở bàn tay đem mọi người phản ứng đều thu vào đáy mắt, rốt cuộc đem tiền căn hậu quả xâu chuỗi lên.</p>
+<p>Kỳ Chu cho rằng Kỷ Tân Tuyết là chưa thấy qua loại này trận trượng bị dọa choáng váng, trong mắt thương tiếc càng sâu, “Hoặc là ta trước đưa huyện chúa hồi tú lâu, huyện chúa không như vậy mỏi mệt thời điểm lại cẩn thận suy tư hôm nay việc.”</p>
+<p>‘ khổ chủ ’ chi nhất mở miệng, những người khác liền tính không hài lòng, cũng không có lại theo đuổi không bỏ, chỉ có phá lệ kiêu căng Bạch Ngũ nương tử hung hăng đẩy đem ghế dựa, một hai phải đem bất mãn biểu đạt ra tới.</p>
+<p>Kỷ Tân Tuyết xả hạ khóe miệng, trong mắt buồn ngủ hoàn toàn tan đi.</p>
+<p>Khó được trước tiên tan học, tiểu quận vương đã trốn chạy, hắn lại muốn lưu tại trong phòng học đối mặt ‘ tiểu học sinh chất vấn ’.</p>
+<p>A, thật là cái ngày lành.</p>
+<p>“Huyện chúa......”</p>
+<p>Kỷ Tân Tuyết đánh gãy Kỳ Chu, “Ngươi trước chờ.”</p>
+<p>Sau đó đối trước sau hồng hốc mắt nhìn chằm chằm hắn Trương Tư Nghi nói, “Ngươi kêu ta làm cái gì?”</p>
+<p>Trương Tư Nghi lau hạ khóe mắt, muộn thanh muộn khí nói, “Không có việc gì, hôm nay hạ học sớm, huyện chúa sớm chút hồi phủ.”</p>
+<p>Hắn xác thật có quái Kỷ Tân Tuyết lắm miệng ý tứ, đặc biệt là nhan tiến sĩ còn ở thời điểm, hắn rõ ràng là ngồi ở tiểu quận vương bên cạnh vị trí đi học, lại luôn có tùy thời sẽ bị đánh thành đầu heo ảo giác.</p>
+<p>Dẫn tới Trương Tư Nghi cơ hồ đem toàn bộ tâm thần đều đặt ở Ngu Hành trên người, ngay cả Ngu Hành tiếng hít thở tiết tấu thay đổi, đều có thể sợ tới mức hắn tay chân tê dại.</p>
+<p>Trương Tư Nghi tuy rằng đối Kỷ Tân Tuyết không nói nghĩa khí hành vi thực tức giận, nhưng hắn không nghĩ làm Kỷ Tân Tuyết ở mọi người bức bách hạ ứng thừa cái gì.</p>
+<p>Chờ chỉ có bọn họ hai người thời điểm, hắn lại cùng Kỷ Tân Tuyết nói chuyện này.</p>
+<p>“Ta nhớ ra rồi.” Kỷ Tân Tuyết đối Trương Tư Nghi nói coi nếu không nghe thấy, “Ngươi hỏi ta vì cái gì nói cho tiểu quận vương, khắc hoa hộp gỗ đến từ Anh Quốc Công phủ.”</p>
+<p>Trương Tư Nghi mới vừa bị lau khô khóe mắt lại lần nữa xuất hiện ướt át dấu vết.</p>
+<p>Kỷ Tân Tuyết xốc lên trong tầm tay khắc hoa hộp gỗ, cầm lấy điều ngân hồng sắc khăn tay ném ở Trương Tư Nghi trước ngực, trong giọng nói mang theo nhàn nhạt ghét bỏ, “Khóc cái gì? Ta còn chưa nói ngươi.”</p>
+<p>Trương Tư Nghi khó có thể tin trừng lớn đôi mắt, nước mắt lưu càng hung.</p>
+<p>Kỷ Tân Tuyết còn muốn nói hắn?</p>
+<p>Trên đời như thế nào sẽ có như vậy không nói lý người!</p>
+<p>“Ngươi vì cái gì muốn gạt tiểu quận vương khắc hoa hộp gỗ lai lịch?” Kỷ Tân Tuyết hỏi Trương Tư Nghi.</p>
+<p>Vốn là xem Kỷ Tân Tuyết mọi cách không vừa mắt Bạch Ngũ nương tử cười lạnh nói, “Nếu là cùng tiểu quận vương nói thật, tiểu quận vương khẳng định sẽ tạp hộp, ngươi không nhìn thấy tiểu......”</p>
+<p>Đối thượng Kỷ Tân Tuyết sắc bén ánh mắt, Bạch Ngũ nương tử chưa nói xong nói đột nhiên im bặt, theo bản năng bắt lấy bên cạnh người Bạch Tam nương tử tay. Kỷ Tân Tuyết đôi mắt như là có thể nhìn đến nàng trong lòng đi, làm nàng sở hữu tiểu tâm tư đều không chỗ nào che giấu.</p>
+<p>“Ta trước cùng Trương Tư Nghi nói chuyện, nếu là Bạch Ngũ nương tử cũng có chuyện nói, đến xếp hạng Kỳ Chu mặt sau.” Kỷ Tân Tuyết đối này đó tìm phiền toái người đối xử bình đẳng.</p>
+<p>Rõ ràng Kỷ Tân Tuyết ngữ khí cũng không tính ác liệt, Bạch Ngũ nương tử lại thăng không dậy nổi nửa phần tiếp tục tìm tra tâm tư, ấp úng gật gật đầu.</p>
+<p>Trương Tư Nghi đối thượng Kỷ Tân Tuyết quay lại đến chính mình trên người ánh mắt, bỗng nhiên cảm giác được quen thuộc chân mềm.</p>
+<p>Không phải đối mặt tiểu quận vương thời điểm cái loại này sợ hãi chân mềm, mà là cùng loại với chột dạ chân mềm, giống như là bướng bỉnh gây sự thời điểm bị tổ phụ bắt vừa vặn.</p>
+<p>Hắn tưởng lời nói cùng Bạch Ngũ nương tử nói không có gì khác biệt, đối mặt Kỷ Tân Tuyết lãnh đạm ánh mắt lại như là bị hồ nhão dính vào miệng, sau một lúc lâu cũng chưa có thể phát ra bất luận cái gì thanh âm.</p>
+<p>Kỷ Tân Tuyết kiên nhẫn hao hết, nhắc nhở Trương Tư Nghi, “Kỳ Chu cùng Bạch Ngũ nương tử đều đang chờ ngươi, đừng lãng phí đại gia thời gian.”</p>
+<p>“Ta muốn cho tiểu quận vương nhận lấy hộp gỗ nhẫn ban chỉ, như vậy liền toàn bộ học đường đều có khắc hoa hộp gỗ, sở hữu tiểu lang quân đều có thể mang lên giống nhau như đúc bạch ngọc nhẫn ban chỉ, mới không cô phụ Anh Quốc Công phủ lão phu nhân cùng Kỳ Chu tâm ý.” Trương Tư Nghi gục đầu xuống, trên mặt thần sắc càng ngày càng hổ thẹn, “Cũng sợ tiểu quận vương biết khắc hoa hộp gỗ lai lịch sau, sẽ đương trường phát hỏa.”</p>
+<p>“Ngươi còn rất thành thật.” Kỷ Tân Tuyết hừ cười, trên mặt không chút để ý dần dần biến thành nghiêm túc, “Vậy ngươi có hay không nghĩ tới, ngươi làm như vậy, tiểu quận vương sẽ có bao nhiêu khó chịu?”</p>
+<p>Trương Tư Nghi cúi đầu, hắn không nghĩ tới.</p>
+<p>Nhưng tiểu quận vương phản ứng, đã nói cho hắn đáp án.</p>
+<p>Kỷ Tân Tuyết không cho Trương Tư Nghi bất luận cái gì cho chính mình tìm lấy cớ thời gian, “Tiểu quận vương không mang lên bạch ngọc nhẫn ban chỉ đều như thế sinh khí. Nếu là hắn như ngươi mong muốn, bởi vì Hàn Trúc Viện mỗi cái tiểu lang quân đều có, cho nên mang lên bạch ngọc nhẫn ban chỉ. Sau đó mới biết được toàn bộ Hàn Trúc Viện đều trong lòng biết rõ ràng bạch ngọc nhẫn ban chỉ là Anh Quốc Công phủ đồ vật, chỉ có hắn cái này Anh Quốc Công phủ lang quân không biết, ngươi cảm thấy tiểu quận vương sẽ nhiều sinh khí?”</p>
+<p>Trương Tư Nghi bị trên cằm lực đạo cưỡng bách ngẩng đầu, không thể không nhìn thẳng Kỷ Tân Tuyết đôi mắt, hắn nghe thấy Kỷ Tân Tuyết hỏi hắn, “Ngươi có thể gánh vác chọc giận tiểu quận vương đại giới sao?”</p>
+<p>Không thể</p>
+<p>Trương Tư Nghi điên cuồng lắc đầu.</p>
+<p>“Tiểu quận vương đối với ngươi quá hiền lành, mới có thể làm ngươi quên điểm này.” Kỷ Tân Tuyết cười khẽ, đem trên tay ướt át sát ở Trương Tư Nghi bắt lấy khăn thượng.</p>
+<p>Trương Tư Nghi theo bản năng muốn phản bác Kỷ Tân Tuyết, tiểu quận vương sao có thể cùng ‘ hiền lành ’ có quan hệ?</p>
+<p>Nhưng mà hé miệng sau, Trương Tư Nghi đầu lại trống rỗng.</p>
+<p>Liền nhau mà ngồi sắp nửa tháng, tiểu quận vương xác thật không chủ động đã làm hiền lành sự, nhưng cũng chưa bao giờ khi dễ quá học đường bất luận kẻ nào.</p>
+<p>Có ngày hắn đọc sách nhập thần, muốn trích sao lại tìm không thấy bút, thấy bên người có cầm bút người trải qua, còn tưởng rằng là Lý Kim Hoàn, miệng xưng ‘ hảo a huynh, mượn cái bút dùng dùng. ’ trực tiếp đoạt quá bút viết chữ, qua đi mới phát hiện bị hắn đoạt bút người không phải Lý Kim Hoàn mà là tiểu quận vương.</p>
+<p>Hắn nơm nớp lo sợ đưa về rửa sạch sẽ bút khi, tiểu quận vương cũng không ngẩng đầu lên nói ‘ đưa ngươi. ’</p>
+<p>Kia chi dù ra giá cũng không có người bán nam lâm bút, đến nay còn ở hắn giá bút thượng treo.</p>
+<p>Trương Tư Nghi giấu giếm tiểu quận vương thời điểm, chưa chắc không có đã phát giác tiểu quận vương cùng cùng trường chi gian xa cách, muốn ngăn cản xa cách gia tăng ý tứ.</p>
+<p>Đáng tiếc hắn hoàn toàn dùng sai rồi biện pháp.</p>
+<p>“Ta sai rồi, huyện chúa.” Trương Tư Nghi nhắm mắt lại, chẳng sợ đã đem hết toàn lực ngụy trang bình tĩnh, như cũ vô pháp che giấu nồng đậm khóc âm.</p>
+<p>“Nên nghe thấy ngươi xin lỗi người không phải ta.” Kỷ Tân Tuyết vỗ vỗ Trương Tư Nghi bả vai, xoay người nhìn về phía những người khác.</p>
+<p>Sở hữu tiếp xúc đến Kỷ Tân Tuyết ánh mắt người, vô luận là trạm, là ngồi đều theo bản năng thẳng thắn ngực, mơ hồ có loại đang ở đối mặt trong nhà phụ huynh ảo giác.</p>
+<p>Kỳ Chu trong mắt càng là chờ mong cùng kháng cự không ngừng đan xen, trước sau phân không ra thắng bại.</p>
+<p>Ngoài cửa thư đồng nhóm so học đường nội người còn muốn khẩn trương.</p>
+<p>Không biết vì sao, hôm nay hạ học thời gian phá lệ sớm, nhận thấy được nhan tiến sĩ ra cửa, thư đồng nhóm vội vàng buông Thanh Trúc cùng Tử Trúc mang đến điểm tâm hướng học đường cửa chạy.</p>
+<p>...... Suýt nữa đánh vào đầy người thô bạo hơi thở tiểu quận vương trên người.</p>
+<p>Cũng may tiểu quận vương cũng không để ý đến va chạm người của hắn, chỉ là làm Thanh Trúc cùng Tử Trúc lưu lại, liền sải bước rời đi.</p>
+<p>Có Thanh Trúc cùng Tử Trúc canh giữ ở cửa, còn lại thư đồng không thể chú ý biết vì sao bạo nộ tiểu quận vương, cũng chưa dám lên trước, chỉ có thể cũng chờ ở ngoài cửa.</p>
+<p>Đang lúc thư đồng nhóm có điểm chờ không được thời điểm, Thanh Trúc đột nhiên chụp hạ Tử Trúc bả vai, chạy hướng tiểu quận vương rời đi phương hướng.</p>
+<p>Tử Trúc cũng thái độ đại biến, nhìn phía có Tiểu Ngọc trúc thư đồng khi đáy mắt ẩn ẩn mang theo cảnh giác.</p>
+<p>Ngày thường vây quanh ở tiểu quận vương bên người thảo thưởng thư đồng nhóm luôn luôn lấy Thanh Trúc, Tử Trúc duy đầu là chiêm, nhận thấy được Tử Trúc thái độ sau khi biến hóa, lập tức ngăn trở mặt khác thư đồng sở hữu đường đi.</p>
+<p>Không khí càng ngày càng căng chặt thời điểm, đầy người thô bạo hơi thở tiểu quận vương sải bước đi trở về tới, trên tay còn cầm trụy đá quý Thải Tuệ trường kiếm.</p>
+<p>Thư đồng nhóm tức khắc làm điểu thú tán, ai cũng không dám chắn tiểu quận vương lộ.</p>
+<p>Tiểu quận vương lại không giống như thư đồng nhóm trong tưởng tượng như vậy phá cửa mà vào.</p>
+<p>Đi tới cửa khi, ngắn ngủi rời đi sau lửa giận không giảm phản tăng tiểu quận vương bỗng nhiên yên lặng xuống dưới, lâu dài đứng ở tại chỗ.</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong16.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong18.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "ta-o-co-dai-duong-cong-chua";
+const NOVEL_TITLE = "Ta ở cổ đại đương công chúa";
+const CHAPTER_TITLE = "Chương 17";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>
