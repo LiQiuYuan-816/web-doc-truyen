@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chương 4</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        Mạt thế chi thẻ bài thời đại
+      </h1>
+      <div class="novel-meta">
+        <span>Chương 4</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong3.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong5.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Bên trong thành trị an xa so Hạ Du tưởng tượng muốn hảo rất nhiều, tuy rằng bên đường có màu đỏ sậm vết máu, nhưng trên đường số lượng không nhiều lắm người đi đường trên mặt tuy rằng khẩn trương, lại không có sợ hãi.</p>
+<p>Cái này làm cho Hạ Du mạc danh cảm giác thả lỏng rất nhiều, trong lòng càng là dâng lên vài phần kỳ vọng, vạn nhất có thể khống chế được đâu? Có lẽ trong hiện thực tình huống cũng không sẽ giống tiểu thuyết giống nhau thảm thiết.</p>
+<p>Hạ Du ở trung tâm thành phố tìm một nhà còn tại khai trương tiểu điếm, bên trong đã có một vòng xuyên quân trang người ngồi vây quanh ở đại đường, trầm mặc hướng trong miệng tắc đồ ăn, không khí khôn kể đau kịch liệt.</p>
+<p>Cửa hàng công nhân chỉ có lão bản cùng lão bản nương ở, lão bản thấy Hạ Du lẻ loi một mình, nhiệt tình tiến lên chào hỏi, “Tiểu tử ăn gì? Ta này tài liệu đều là buổi sáng mới vừa đưa tới, bảo đảm mới mẻ.”</p>
+<p>Hạ Du giơ lên khóe miệng, lãnh ngạnh ngũ quan nháy mắt hòa tan, “Ngài xem tới một bàn chiêu bài đồ ăn, thượng hai cái, dư lại ta đóng gói mang đi.”</p>
+<p>Lão bản cầm đồ ăn bổn, một bên cấp Hạ Du giới thiệu một bên hỏi, “Đóng gói muốn mấy người phân?”</p>
+<p>Hạ Du mặc một trận, quán ăn trên dưới hai lần tầng lầu, nhìn qua trừ bỏ quân trang kia bàn cũng chỉ có hắn, dự trữ nguyên liệu nấu ăn hẳn là thừa không ít, “Muốn 50 phần.”</p>
+<p>Lão bản chấn động, “Như thế nào muốn nhiều như vậy?”</p>
+<p>Hạ Du cảm giác được quân trang kia bàn tựa hồ ở hướng phía chính mình xem, tùy tiện tìm cái lý do, “Ta là tới tham gia đồng học tụ hội, ở đồng học gia chơi, nhưng là nói tốt ta mời khách.”</p>
+<p>Lão bản nhìn Hạ Du phảng phất cái gì cũng không biết, đang ở toàn tâm toàn ý chờ mong đồng học sẽ nhẹ nhàng bộ dáng, đột nhiên không đành lòng đánh vỡ Hạ Du chờ mong, nhưng hắn cũng không thể vì thanh tồn kho liền nhìn tiểu tử ngớ ngẩn không nhắc nhở.</p>
+<p>“Ngươi là từ nơi khác tới?” Lão bản nghi muộn ngồi ở Hạ Du đối diện.</p>
+<p>Hạ Du không rõ nguyên do gật đầu, “Buổi sáng mới vừa vào thành.”</p>
+<p>Bên cạnh binh lính thấy Hạ Du ăn mặc một thân vận động trang, bối thượng còn cõng cặp sách, tóc hỗn độn gục xuống lên đỉnh đầu, còn tưởng rằng Hạ Du ở vào đại học, lúc này cũng nhịn không được nhắc nhở, “Ngươi đồng học chưa chắc có thể đều có thể đi tham gia đồng học tụ hội, ngươi không bằng thiếu mua điểm.”</p>
+<p>Hạ Du quay đầu nhìn nói chuyện binh lính, hỏi “Như thế nào liền không thể đi? Chúng ta đều ước hảo.” Nghiêm trang hỏi binh lính bộ dáng càng có vẻ ngây ngốc, người chung quanh đều nhịn không được nở nụ cười.</p>
+<p>Lão bản nương nghe tiếng từ phòng bếp ra tới, chủ động cấp Hạ Du giải thích, “Ngày hôm qua xem mưa sao băng kia trận, té xỉu thật nhiều người, tỉnh lại tình huống đều không tốt lắm, khả năng muốn ở bệnh viện trụ một đoạn thời gian.”</p>
+<p>Hạ Du sững sờ ở tại chỗ, như là bị dọa choáng váng giống nhau, nói chuyện thanh âm đều so với phía trước rất nhỏ nhiều, “Như thế nào không tốt lắm?”</p>
+<p>Lão bản cùng lão bản nương hai mặt nhìn nhau, không biết muốn như thế nào cùng Hạ Du nói.</p>
+<p>Không khí chuyển biến bất ngờ, an tĩnh làm người xấu hổ.</p>
+<p>“Bọn họ tỉnh lại sau đối với bên người người có nhận tri chướng ngại, sẽ chủ động công kích người khác người.” Loại này nhận tri chướng ngại còn sẽ theo máu cùng nước bọt lây bệnh, mặt sau những lời này thuộc về nhất đẳng cơ mật, cho nên binh lính cũng không có nói ra tới.</p>
+<p>Bất quá vô luận là phía trước gặp qua một ít lão bản cùng lão bản nương, vẫn là biết đến so binh lính còn nhiều Hạ Du, đều không có bổ sung ý tứ.</p>
+<p>Hạ Du trầm ngâm một trận, làm bộ đi ra ngoài đánh một chiếc điện thoại, trở về như cũ muốn 50 phần cơm hộp.</p>
+<p>Lão bản nhìn Hạ Du trên cổ tay giá trị xa xỉ đồng hồ, cũng không có lại khuyên, đi phòng bếp giúp lão bản nương vội đi.</p>
+<p>Hạ Du thấy thế dứt khoát ngồi vào binh lính kia bàn phụ cận, tiếp tục trang ngây ngô sinh viên cùng vừa rồi cùng hắn nói chuyện binh đại ca nói chuyện phiếm, “Ngày hôm qua có phải hay không rất nhiều người đều té xỉu? Ta lúc ấy chơi game vài cái đồng đội đều rớt tuyến, có thể thắng cục đều thua.”</p>
+<p>Binh đại ca khóe miệng run rẩy, quay đầu nghiêm túc ăn cơm, nói rõ không muốn lại hống tiểu hài tử.</p>
+<p>Hạ Du thấy cũng không ngại, như cũ nhiệt tình tràn đầy đặt câu hỏi, “Những cái đó ngày hôm qua té xỉu người đều ở bệnh viện sao? Loại tình huống này có phải hay không muốn cách ly trị liệu?”</p>
+<p>“Cách ly trị liệu gì a, thật nhiều người căn bản không đem té xỉu đương hồi sự, cho rằng ngủ một giấc thì tốt rồi, trực tiếp kéo về gia, còn có ngày hôm qua đi bệnh viện kết quả không giường ngủ cũng trực tiếp về nhà, hôm nay buổi sáng đều chạy ra vài cái.” Một cái khác mới vừa cơm nước xong binh đại ca thuận miệng đáp.</p>
+<p>Hạ Du hai mắt sáng ngời, làm bộ lơ đãng lẩm bẩm, “Kia hiện tại không có bị cảm nhiễm người, chẳng phải là không hề phòng bị cùng người lây nhiễm đãi ở bên nhau?”</p>
+<p>Nhấm nuốt đồ ăn thanh âm đột nhiên ngừng lại, một bàn binh đại ca hai mặt nhìn nhau, nhớ tới một buổi sáng thấy những cái đó người lây nhiễm có bao nhiêu điên cuồng, sắc mặt đều ẩn ẩn trắng bệch.</p>
+<p>“Lão bản tính tiền!” Ngay từ đầu cùng Hạ Du đáp lời binh đại ca đại kêu một tiếng, không chờ lão bản ra tới, ném xuống mấy tờ tiền đỏ, nắm lên mũ liền ra bên ngoài hướng.</p>
+<p>Chờ lão bản từ sau bếp ra tới, chỉ có nửa bàn tàn cơm cùng vô tội ngồi ở trên ghế chớp mắt Hạ Du.</p>
+<p>Hạ Du ăn một đốn cơm no, làm trò lão bản cùng lão bản nương mặt đem đóng gói đồ ăn bỏ vào xe sau rương, cười cùng lão bản cáo biệt, “Nhà ngươi đồ ăn ăn ngon thật, ngày thường có phải hay không đều đến trước tiên đính bàn mới có thể ăn đến?”</p>
+<p>Lão bản nương nghe được tâm hoa nộ phóng, đưa cho Hạ Du một trương danh thiếp, “Tiểu hạ lần sau nhắc tới trước cấp tỷ gọi điện thoại, tỷ nhất định cho ngươi lưu cái bàn.”</p>
+<p>Hạ Du tiếp nhận danh thiếp, hướng về phía hai người phất tay, “Hai ngày này sự nhiều như vậy, các ngươi chú ý an toàn, làm buôn bán cũng không kém như vậy một ngày hai ngày.”</p>
+<p>Lão bản cùng lão bản nương nhìn theo Hạ Du đi xa, có chút tiếc nuối như vậy có ý tứ tiểu tử không phải người địa phương, lần sau tái kiến không biết là khi nào.</p>
+<p>Hồi tưởng Hạ Du cuối cùng một câu, lão bản dỗi dỗi bên người nữ nhân, “Nếu không, chúng ta nghe tiểu hạ, hôm nay trước thu quán?”</p>
+<p>Lão bản nương đã đau lòng trong phòng bếp nguyên liệu nấu ăn tươi mới, lại đối với hai ngày này sự trong lòng phạm cách ứng, trong lúc nhất thời thế nhưng lưỡng lự.</p>
+<p>Lão bản nhìn quanh bốn phía, bọn họ nơi này là trung tâm thành phố nhất phồn hoa phố buôn bán, nhà bọn họ càng là mỗi ngày chật ních, công nhân đều mướn mười mấy cái, nơi nào có toàn cửa hàng hai người còn đều nhàn rỗi thời điểm?</p>
+<p>Nhìn chung quanh trống rỗng bộ dáng, lão bản giải quyết dứt khoát, “Quan cửa hàng, cùng lắm thì người nhiều chúng ta lại xuống lầu, những cái đó nguyên liệu nấu ăn đều xử lý tốt, làm lên cũng mau.” Dù sao bọn họ liền ở tại trên lầu, về nhà cùng khai cửa hàng ra cửa đều không cần.</p>
+<p>Hạ Du từ quán ăn rời đi sau mang theo nguyên chủ tiền bao thẳng đến ngân hàng, ngày hôm qua hắn đã xoát bạo nguyên chủ một trương tạp, cùng sử dụng hết toàn bộ tiền mặt, hôm nay còn tưởng tiêu tiền chỉ có thể đánh mặt khác tạp chủ ý.</p>
+<p>Hắn nhớ rõ nguyên thư trung mạt thế sở dĩ tiến đến nhanh như vậy, chính là từ tiểu khu bắt đầu lan tràn, nhân khẩu thưa thớt cao đẳng tiểu khu còn tốt một chút, những người đó đinh dày đặc tiểu khu mỗi người đều là khu vực tai họa nặng, luân hãm so có trọng binh gác bệnh viện còn muốn mau, mạt thế lúc đầu dân cư sở dĩ hạ thấp nhanh như vậy, chính là bởi vì ban đầu sơ sẩy.</p>
+<p>Hiện giờ Hạ Du tuy rằng nhắc nhở một bàn binh lính, nhưng là bọn họ lãnh đạo có nặng hay không coi cũng không phải Hạ Du có thể nói tính, ở hùng hổ mạt thế trước mặt, Hạ Du chỉ là một cái bất lực người thường, hắn có thể làm chính là nỗ lực thu thập vật tư, làm chính mình ở mạt thế sinh hoạt hơi chút dễ dàng một ít.</p>
+<p>Bắt được tiền, Hạ Du lập tức chạy về phía trung tâm thành phố lớn nhất siêu thị.</p>
+<p>Hiện tại đại đa số người đều ở trong nhà hoặc là bệnh viện chiếu cố ngủ say giả, ngày xưa dân cư dày đặc trung tâm thành phố trong khoảng thời gian ngắn ngược lại thành an toàn nhất địa phương.</p>
+<p>Lần này dạo siêu thị, Hạ Du như cũ lấy ra không đem tiền trước mặt tiền sức mạnh hết sức càn quét, cũng càng thêm chú ý cái nào vị trí đều có cái gì, nếu trật tự tan vỡ, cái này siêu thị chính là Hạ Du tốt nhất xuống tay địa phương.</p>
+<p>Chỉ là Hạ Du không nghĩ tới hắn thế nhưng sẽ ở siêu thị ngầm gara phát hiện một trương thẻ bài, Hạ Du nháy mắt thay đổi tìm một cái không có người địa phương ngủ bù ý tưởng, dứt khoát đem xe ngừng ở thẻ bài vị trí thượng, xuống xe đem thẻ bài cầm đi lên.</p>
+<p>【 thẻ bài tên Năm chi mũi tên</p>
+<p>Thẻ bài tinh cấp Nhị tinh</p>
+<p>Thẻ bài thuộc tính Phong thuộc tính · kỹ năng tạp ( phong hệ Nguyên Bài người nắm giữ, lực công kích đề cao . )</p>
+<p>Thẻ bài thuyết minh Chủ nhân nhưng thuấn phát năm chi mũi tên, nếu chung điểm ở một vị trí, mỗi chi mũi tên so trước vẫn luôn gia tăng phần trăm chi 10 lực công kích.</p>
+<p>* nhưng giải trừ trói định 】</p>
+<p>Hạ Du kháp đùi một chút, đau đến hắn một cái run run.</p>
+<p>Nói câu không biết xấu hổ nói, hắn cảm thấy hắn so đời trước càng Âu</p>
+<p>Dừng xe đều có thể gặp được cùng thuộc tính kỹ năng tạp, cùng này so sánh với, cái gì nhặt thẻ bài thời điểm gặp gỡ cướp bóc, trên đường bị tang thi bái cửa sổ đều là việc nhỏ.</p>
+<p>Đáng tiếc Hạ Du không có cao hứng bao lâu, trói định thẻ bài thời điểm lại ra đường rẽ.</p>
+<p>Rõ ràng Hạ Du đều là dựa theo trói định không gian thẻ bài bước đi chấp hành, nhưng kết quả cuối cùng tổng hoà kia trương không thể trói định lôi hệ [ Nguyên Bài ] giống nhau, không hề phản ứng.</p>
+<p>Hạ Du cầm hai trương thẻ bài tự hỏi thật lâu, rốt cuộc ở trong hồi ức nhớ lại một chút nguyên thư giả thiết.</p>
+<p>【 tên họ Hạ Du</p>
+<p>Thuộc tính Phong hệ</p>
+<p>Cấp bậc Một tinh ( lv1 lv10 )</p>
+<p>Phó tạp 1 1</p>
+<p>Thuần thục độ 10 100】</p>
+<p>Dựa theo thư trung giả thiết, dị năng giả tối cao năm sao, mỗi tinh phân thập cấp.</p>
+<p>Chỉ cần thành công trói định [ Nguyên Bài ], liền cam chịu đạt tới một tinh một bậc.</p>
+<p>Một tinh dị năng giả mỗi thăng một bậc, là có thể nhiều trói định một cái một tinh phó tạp, nếu trói định nhị tinh phó tạp tắc yêu cầu thăng hai cấp, nhất phía dưới thuần thục độ còn lại là cùng thăng cấp có quan hệ, nội dung cụ thể Hạ Du đã không nhớ rõ, nhưng hắn suy đoán là cùng tang thi có quan hệ.</p>
+<p>Hạ Du trước mắt mới thôi chỉ có trói định [ Nguyên Bài ] thuần thục độ, trói định không gian tạp sau, tạm thời không thể trói định bất luận cái gì thẻ bài.</p>
+<p>Nghĩ thông suốt lúc sau, Hạ Du cũng không hề rối rắm, đem thẻ bài bỏ vào túi, xoay người đi ghế sau ngủ bù.</p>
+<p>Thân thể này đã vượt qua 24 giờ không có nghỉ ngơi, liền tính hắn biến thành dị năng giả, hiện tại cũng muốn không mở ra được đôi mắt.</p>
+<p>Một giấc ngủ dậy, Hạ Du cảm giác bên người an tĩnh không bình thường, nếu nói ngủ trước bãi đỗ xe an tĩnh là trống trải, như vậy hiện tại bãi đỗ xe cấp Hạ Du cảm giác chính là tĩnh mịch.</p>
+<p>Mở ra cửa sổ nghe trong không khí mùi máu tươi, Hạ Du cúi đầu nhìn về phía di động.</p>
+<p>Buổi tối , khoảng cách mưa sao băng vượt qua 24 giờ, khoảng cách ngủ say giả tỉnh lại vượt qua 12 giờ.</p>
+<p>Hạ Du chờ đến tầm mắt thích ứng ban đêm độ sáng mới phát hiện, hắn trước xe có lọng che thượng, đầu trọc tang thi vẻ mặt cười dữ tợn chăm chú nhìn hắn, bên phải cửa sổ xe thượng một cái tóc dài phiêu phiêu tang thi chính đầy mặt say mê liếm hắn cửa sổ xe.</p>
+<p>Đáng thương tóc dài phiêu phiêu tang thi trong miệng tựa hồ còn có cái gì tàn lưu vật, bằng vào Hạ Du dị năng giả thị lực, đem cửa sổ xe thượng mang huyết thịt tra xem rõ ràng.</p>
+<p>---------------------------------------</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong3.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong5.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "mat-the-chi-the-bai-thoi-dai";
+const NOVEL_TITLE = "Mạt thế chi thẻ bài thời đại";
+const CHAPTER_TITLE = "Chương 4";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

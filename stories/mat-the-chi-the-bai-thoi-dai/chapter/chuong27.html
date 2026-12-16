@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chương 27</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        Mạt thế chi thẻ bài thời đại
+      </h1>
+      <div class="novel-meta">
+        <span>Chương 27</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong26.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong28.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Tống Mai cuối cùng ở biệt thự trên đỉnh thấy cầm kính viễn vọng Triệu chính.</p>
+<p>“Ha, ngươi như vậy có thể thấy cái gì?” Tống Mai lớn lên không đủ xinh đẹp, lại so với nàng lão công Tống Vân Hạc cái loại này giả hào phóng muốn đại khí nhiều, liền tính là vui đùa cũng sẽ không làm người chán ghét.</p>
+<p>Triệu chính tiếc nuối buông kính viễn vọng, “Xác thật cái gì đều nhìn không thấy.”</p>
+<p>Đập vào mắt chỉ có trắng xoá một mảnh, cái này độ ấm liền tính là có tang thi, chỉ sợ cũng sẽ bị đông cứng ở đại tuyết, có cơ hội vẫn là muốn tới thôn bên ngoài đi một chút.</p>
+<p>Triệu chính cùng Tống Mai cùng nhau xuống lầu, đi gặp Tống lão gia tử.</p>
+<p>Tống lão gia tử một sửa tối hôm qua kiêu căng, vẻ mặt hòa ái hướng tới Triệu chính vẫy tay, “Chính tiểu tử mau tới giúp lão nhân tưởng cái biện pháp, nước giếng không thể uống lên, trong thôn sinh hoạt hằng ngày nhưng làm sao bây giờ?”</p>
+<p>Tống Vân Ưng nhìn Triệu chính liếc mắt một cái, giữa mày hơi nhíu, “Tiểu Triệu không phải có trương thủy thuộc tính thẻ bài? Kia thủy có thể uống sao?”</p>
+<p>Trong phòng người nghe xong đều hai mắt tỏa ánh sáng, chớp cũng không chớp nhìn Triệu chính.</p>
+<p>“Có thể uống nhưng thật ra có thể uống, liền sợ...” Triệu chính ra vẻ khó xử thở dài, làm mọi người mới vừa buông tâm đều nhắc lên.</p>
+<p>Liên tiếp bị đả kích Tống lão năm nhất bất mãn, “Như thế nào vừa đến chúng ta Tống gia thôn sự liền bắt đầu đùn đẩy, ngày hôm qua cấp những cái đó họ khác người tặng một xe lớn đồ vật ngươi không cũng rất bỏ được, chúng ta lại không làm ngươi đem thẻ bài giao ra đây.”</p>
+<p>“Liền tính...” Tống lão năm càng nghĩ càng giận, nói ra nói cũng càng ngày càng không có đúng mực.</p>
+<p>Một bên Tống lão sáu vội vàng đánh gãy hắn, vẻ mặt hòa ái đối Triệu chính nói, “Có cái gì khó khăn ngươi liền nói ra tới, trong thôn đều tận lực thỏa mãn ngươi, ngươi ngũ thúc tính tình nóng nảy điểm, ngươi đừng cùng hắn so đo, quay đầu lại làm lão gia tử giáo huấn hắn.”</p>
+<p>Tống lão gia tử hợp với tình hình trừng mắt nhìn Tống lão 5-1 mắt, cho thấy thái độ duy trì Triệu chính.</p>
+<p>Triệu chính kiến trạng ra vẻ nhẹ nhàng thở ra bộ dáng, “Thẻ bài thủy xác thật có thể dùng ăn, liền sợ không thể cung cấp toàn bộ thôn, từ trước ta không có thử qua này trương thẻ bài cực hạn ở đâu.”</p>
+<p>Tống Vân Ưng trong mắt hiện lên một tia khinh thường, ngay cả trong tay thẻ bài đều làm không được hiểu biết, thật là phí phạm của trời, trên mặt lại phối hợp làm ra bực bội bộ dáng, “Kia nhưng làm sao bây giờ? Tiểu Triệu có biện pháp gì không?”</p>
+<p>Không nghĩ tới Triệu chính cư nhiên thật sự đáp lời.</p>
+<p>“Không biết trong thôn chứa đựng phong kín thủy nhiều hay không, phụ cận có nước máy xưởng sao?” Chỉ cần có thể ra thôn, Triệu chính là có thể xác định Tống gia thôn trận này đại tuyết rốt cuộc có phải hay không ‘ bộ phận thần hàng ’.</p>
+<p>Cuối cùng thật đúng là làm cho bọn họ tìm ra mấy cái khoảng cách Tống gia thôn không xa nước máy xưởng, đại gia thương lượng sau, trước từ Triệu chính cấp trong thôn lưu lại cũng đủ dùng để uống thủy.</p>
+<p>Sau đó Tống gia huynh đệ, Triệu chính mang theo một ít người đi tìm cái này nước máy xưởng.</p>
+<p>Vì thế trong thôn không tiếc lấy ra lớn nhất một chiếc xe vận tải cùng càng dùng càng thiếu xăng.</p>
+<p>Tống Vân Hạc cưỡi lửa cháy sư tử đi tuốt đàng trước mặt, lửa cháy sư tử mỗi đi hai bước liền phun ra một cái hỏa đoàn, đem cơ hồ muốn tới cái mông đại tuyết hòa tan mặt sau xe mở đường.</p>
+<p>Tống Vân Hạc chán đến chết cùng những người khác ở thùng xe đánh bài Poker, nồng đậm yên khí che kín toàn bộ thùng xe.</p>
+<p>Triệu chính như cũ cầm kính viễn vọng ngồi ở thùng xe thượng nhìn về nơi xa.</p>
+<p>Chỉ là sự thật lại phi đại gia sở thấy như vậy.</p>
+<p>“Xuống chút nữa điểm, ngươi xem nó thịt lót! Quá mềm xốp đi? Nếu có thể niết một chút sẽ là cái gì cảm thụ?” Hạ Du kinh ngạc cảm thán nhìn trước mắt màu hồng phấn thịt lót.</p>
+<p>Triệu chính khóe miệng run rẩy, không rõ Hạ Du vì cái gì có thể đối Tống Vân Hạc sư tử mê luyến thành như vậy.</p>
+<p>Loại này buộc hắn đem kính lúp tỏa định ở sư tử trên chân hành vi, cùng lưu manh có gì khác nhau?</p>
+<p>Chẳng qua người khác quấy rầy chính là mỹ nữ, hắn quấy rầy chính là mỹ sư?</p>
+<p>Hạ Du phủng mặt, mê say nhìn màu hồng phấn thịt lót lúc lên lúc xuống, đột nhiên tràn đầy đau lòng, “Tống Vân Hạc quá không phải đồ vật, sư tử đều làm việc, như thế nào còn có thể làm sư tử cõng hắn đi đường? Ngươi xem sư tử chân mao đều ướt dính ở bên nhau.”</p>
+<p>Triệu chính như cũ mặt vô biểu tình, trong lòng lại điên cuồng phun tào, là dính ướt không sai, vậy ngươi nhìn không thấy nó lập tức bốn chân bốc hỏa lại làm sao?</p>
+<p>“Ta thiên a, trên thế giới này vì cái gì sẽ có như vậy đáng yêu đại miêu miêu, ta... A!” Hạ Du thề, hắn lần đầu tiên nhìn thấy tang thi thời điểm, đều không có kêu thảm thiết như vậy.</p>
+<p>Lửa cháy sư tử hiển nhiên cũng hoảng sợ, đột nhiên khom lưng thượng nhảy, “Ngao ô!”</p>
+<p>Không hề chuẩn bị Tống Vân Ưng trình đường parabol bay lên, tạp tiến một bên đại tuyết, chật vật đỉnh đầy người đầy đầu tuyết viên đứng lên, sắc mặt dữ tợn nhìn về phía bị tang thi đuổi theo chạy lửa cháy sư tử.</p>
+<p>Triệu chính hoãn quá bị chấn phát ngốc đầu óc, buông kính viễn vọng, rốt cuộc thấy đã sớm chạy ra khung ảnh lồng kính sư tử.</p>
+<p>Hắn mặt vô biểu tình ở Hạ Du thúc giục trung cầm lấy một bên tay nhỏ. Nỏ.</p>
+<p>‘ vèo ’ một tiếng, tang thi hét lên rồi ngã gục.</p>
+<p>Lửa cháy sư tử như là phát hiện cứu tinh giống nhau, đối trong đống tuyết sắc mặt dữ tợn chủ nhân không quan tâm, hướng tới Triệu chính chạy như bay mà đến, một bước, hai bước, nhảy lên!</p>
+<p>Triệu chính bất động như núi sắc mặt rốt cuộc có biến hóa, “Ngươi đừng...”</p>
+<p>Tài xế tiểu hỏa chỉ cảm thấy trước mắt tối sầm, nóc xe đột nhiên chấn động một chút, ngốc lăng vài giây, tài xế tiểu hỏa rốt cuộc nhớ tới nóc xe còn có người, vừa lăn vừa bò xuống xe.</p>
+<p>Hạ Du không hề chuẩn bị từ sương trắng không gian ra tới, bị lông xù xù xúc cảm hồ vẻ mặt, mờ mịt ngẩng đầu, đối diện thượng một đôi đáng thương vô cùng màu đỏ đôi mắt, nhìn kỹ tựa hồ còn có thể thấy ngọn lửa.</p>
+<p>Lửa cháy sư tử cương tại chỗ, duỗi đầu ở Hạ Du cần cổ ngửi một hồi, ngứa Hạ Du cười đến thở dốc.</p>
+<p>Sao lại thế này? Hương vị không thay đổi a? Như thế nào thay đổi người? Lửa cháy sư tử ghét bỏ đánh cái hắt xì, dẫm nãi giống nhau ở Hạ Du trên người dẫm cái không ngừng.</p>
+<p>Nó động lên Hạ Du mới kinh ngạc phát hiện cả người đau nhức khó nhịn, này chỉ nhìn qua bốn 500 cân hóa cư nhiên toàn xong đứng ở trên người hắn?</p>
+<p>“Tam gia!”</p>
+<p>“Tiểu Triệu ngươi không sao chứ?”</p>
+<p>Tống gia thôn người bao quanh vây quanh ở chung quanh, quan tâm nhìn Hạ Du.</p>
+<p>Hạ Du chỉ vào trên người đại sư tử, chỉ cảm thấy hô hấp khó khăn, ngực đau nhức, liền lời nói đều phải cũng không nói ra được.</p>
+<p>Thẳng đến từ trong đống tuyết bò ra tới Tống Vân Ưng xanh mét mặt đem lửa cháy sư tử túm đi, Hạ Du mới cảm thấy ngực đột nhiên thông suốt, cả người đều sống lại.</p>
+<p>Triệu chính cười như không cười nghe bên tai thở dốc, hỏi hắn, “Tuyệt thế đại khả ái, ân?”</p>
+<p>Hạ Du một phen ôm chầm đang ở ai huấn lửa cháy sư tử, hung hăng rua vài hạ, mới suyễn lại đây khí, có kết luận, “Không trách nó, ai làm tang thi ở trên nền tuyết đợi đến hảo hảo, vì cái gì đột nhiên muốn xác chết vùng dậy hù dọa nó?”</p>
+<p>Lúc này không chỉ là Triệu chính, ngay cả người chung quanh đều dùng kỳ diệu ánh mắt nhìn về phía Hạ Du, Hạ Du ưỡn ngực ngẩng đầu, thập phần kiêu ngạo!</p>
+<p>“Trên nền tuyết có tang thi, mặt sau lộ đi như thế nào?” Tài xế tiểu tử nơm nớp lo sợ nhìn chung quanh một vòng, vừa rồi trên nền tuyết đột nhiên toát ra tới một cái tang thi cảnh tượng, chỉ có hắn một người bình thường thấy.</p>
+<p>Hiện tại nhìn bốn phía san bằng tuyết địa, hắn luôn có loại khắp nơi tang thi cảm giác, hận không thể lập tức là có thể hồi thôn.</p>
+<p>Hạ Du đôi mắt dư quang si mê nhìn đột nhiên cách hắn hảo xa lửa cháy sư tử, nghe vậy trong đầu linh quang chợt lóe, nói, “Ta đi xuống làm thằn lằn mở đường, hắn da dày thịt béo, bị tang thi cắn một ngụm cũng không sợ.”</p>
+<p>Mọi người vô ngữ nhìn hắn, liếc mắt một cái liền nhìn thấu hắn ý tưởng.</p>
+<p>Hiện tại vấn đề là lửa cháy sư tử sợ hãi không sao? Là khắp nơi tang thi!</p>
+<p>Tống Vân Ưng ho nhẹ một tiếng, sắc mặt chậm rãi chuyển biến tốt đẹp, hỏi Hạ Du, “Ngươi thích sư tử? Làm ngươi cưỡi nó mở đường được không?”</p>
+<p>Hạ Du hai mắt sáng ngời, liên tục gật đầu.</p>
+<p>Tốt không thể lại hảo! Như vậy hắn loát miêu liền không phải chơi lưu manh, đó là tranh được chủ nhân đồng ý!</p>
+<p>Mười phút sau, lửa cháy sư tử ủy ủy khuất khuất bị Hạ Du ôm vào trong ngực, tay chân đều không thể không cuộn tròn ở bên nhau, gục xuống đầu thường thường ra bên ngoài phun một đoàn hỏa khí.</p>
+<p>Đại Bích Hổ chịu thương chịu khó chở lửa cháy sư tử cùng Hạ Du, lão ngưu giống nhau về phía trước bò động, đoàn người tốc độ so vừa rồi chậm gấp đôi không ngừng.</p>
+<p>Nóc xe người đổi thành Tống Vân Ưng, lúc này hắn chính đầy mặt khó lường nhìn chằm chằm Triệu chính sườn mặt.</p>
+<p>Vì cái gì hắn tính cách như thế khó lường? Đến tột cùng cái nào hắn mới là chân chính hắn?</p>
+<p>Hạ Du cảm giác được da đầu tê dại, đột nhiên một cái quay đầu lại, đang cùng Tống Vân Ưng tầm mắt đối thượng.</p>
+<p>Hắn an ủi chính mình quá đa tâm, nhân gia thẻ bài ở trong tay hắn ôm, nhiều xem vài lần cũng không tật xấu.</p>
+<p>Đi đường tốc độ càng ngày càng chậm, gặp được tang thi lại càng ngày càng nhiều.</p>
+<p>May mắn Hạ Du sớm có chuẩn bị, mỗi khi hòa tan trong đống tuyết xuất hiện một cái tang thi, Hạ Du liền gắt gao áp chế trong lòng ngực lông xù xù, thừa dịp tang thi còn cả người cứng đờ thời điểm, cầm lấy đường đao sạch sẽ lưu loát chặt bỏ đi, bảo đảm liền điểm huyết đều lưu không ra.</p>
+<p>Một đường xuống dưới, Hạ Du loát âu yếm lông xù xù, thuần thục độ cũng trướng bay nhanh, có thể nói là nhân sinh đắc ý, chỉ hận phía sau có cái dị năng giả nhìn chằm chằm, vẫn luôn lầm bầm lầu bầu sẽ có vẻ thập phần kỳ quái, không thể cùng Triệu chính hảo hảo chia sẻ một chút chính mình vui sướng.</p>
+<p>“Lạc?”</p>
+<p>“Cạc cạc cạc cạc lạc!”</p>
+<p>Đại Bích Hổ cái đuôi đều mau ném thành quạt điện, vẫn luôn nhìn chung quanh Hạ Du mới phát giác nguyên lai là Đại Bích Hổ tiếng kêu.</p>
+<p>Không khỏi nhỏ giọng nói thầm, “Này như thế nào còn bãi công? Chẳng lẽ bọn họ thẻ bài dị thú cũng muốn ăn cơm sao?”</p>
+<p>Triệu chính cười lạnh, “Liền không thể là bị ngươi cùng kia đầu béo sư tử áp đi không nổi?”</p>
+<p>Hạ Du nghe vậy ngẩn ngơ, tầm mắt dừng ở trong lòng ngực lông xù xù thượng.</p>
+<p>Lông xù xù nhận thấy được Hạ Du tầm mắt, hai cái tròng mắt thượng ngó, ưu nhã mắt trợn trắng, lại xoay đầu đi không xem hắn.</p>
+<p>Hạ Du che lại chợt gia tốc trái tim, “Thiên a, nó triều ta vứt mị nhãn!”</p>
+<p>Triệu chính ...... Tính, hắn cùng tuyệt thế miêu nô không lời nào để nói.</p>
+<p>“Ngươi nhìn xem có phải hay không đến phong tỏa khu bên cạnh.” So với Hạ Du trong lòng ngực ngu xuẩn, hắn càng quan tâm ‘ bộ phận thần hàng ’ hoà bộ thần hàng sau nhất định buông xuống kim sắc thẻ bài.</p>
+<p>Hạ Du nghe vậy thu hồi cợt nhả thần sắc, thả lỏng vẫn luôn dùng thế lực bắt ép lửa cháy sư tử cánh tay, lửa cháy sư tử lập tức từ Đại Bích Hổ thượng nhảy xuống, không biết là cố ý vẫn là vô tình, nhảy xuống đi thời điểm, cái đuôi hung hăng đánh vào Hạ Du trên mặt.</p>
+<p>Hạ Du vuốt mặt ngây ngô cười một chút, đi đến Đại Bích Hổ trên đầu nhảy xuống đi, tay thử thăm dò đi phía trước sờ.</p>
+<p>Quả nhiên ở đi rồi hai bước lúc sau, cảm giác được một tầng trong suốt trở ngại.</p>
+<p>Hắn buông tay, trầm ngâm một lát, khom lưng tụ tập một phủng tuyết hung hăng rải đi ra ngoài.</p>
+<p>Vừa lúc gặp một trận gió to, bông tuyết bay lả tả phiêu hướng phương xa, rõ ràng cái gì trở ngại đều không có.</p>
+<p>Hạ Du đồng tử đột nhiên co chặt, không sai! ‘ bộ phận thần hàng ’!</p>
+<p>Chỉ là không nghĩ tới phạm vi cư nhiên sẽ như vậy tiểu.</p>
+<p>Vẫn luôn kêu Hạ Du không được đến đáp lại Tống gia huynh đệ chạy chậm lại đây, quan tâm nhìn về phía hắn, trước mở miệng chính là ngày thường tương đối cao lãnh Tống Vân Ưng, “Như thế nào ngừng ở nơi này, ngươi có phải hay không không thoải mái?”</p>
+<p>Nói liền duỗi tay muốn sờ Hạ Du trán.</p>
+<p>Hạ Du phản xạ có điều kiện hạ eo né tránh cái tay kia, thấy Tống gia huynh đệ đều ngốc ngốc nhìn chính mình, Tống Vân Ưng còn chuyên môn đánh giá hạ chính mình tay, mới phản ứng lại đây hắn có chút đại đề tiểu làm, xấu hổ xả lên khóe miệng.</p>
+<p>“Đi đến nơi này ra không được.” Hạ Du chỉ vào cách đó không xa đã lộ ra đất.</p>
+<p>Ngay sau đó cũng không xem Tống gia huynh đệ là cái gì biểu tình, lo chính mình cầm lấy Đại Bích Hổ trên người ba lô bên trong kính viễn vọng nhìn về phía phương xa.</p>
+<p>3000 mễ ở ngoài cư nhiên cùng chưa hạ đại tuyết trước Tống gia thôn giống nhau như đúc! Cây cối mặt cỏ vẫn là xanh um tươi tốt, chỉ thiếu ngày thường những cái đó du đãng tang thi cùng tang thi thú.</p>
+<p>Chỉ sợ phạm vi 5000 mễ trong vòng tang thi cùng tang thi thú trước mắt đều ở ‘ bộ phận thần hàng ’ trong phạm vi tuyết địa hạ.</p>
+<p>Đem kính viễn vọng đưa cho đầy mặt kinh hoảng huynh đệ hai người, Hạ Du bắt đầu tự hỏi như thế nào mới có thể ở ‘ bộ phận thần hàng ’ đạt được lớn nhất ích lợi.</p>
+<p>Triệu chính không cần phải nói, chỉ sợ trừ bỏ quan trọng nhất kia trương kim sắc thẻ bài những thứ khác đều không vào mắt.</p>
+<p>Hắn tự nhiên sẽ không cùng Triệu chính đoạt</p>
+<p>Nhưng như vậy khó gặp một sự kiện đều làm hắn gặp gỡ, hắn cái gì đều không làm tựa hồ cũng không thể nào nói nổi.</p>
+<p>Tầm mắt vô ý thức di động đến ở một bên hất đuôi lông xù xù trên người, Hạ Du hai mắt sáng ngời, nhào qua đi ôm lông xù xù hung hăng chôn ngực, suýt nữa bị cào hoa mặt.</p>
+<p>Túm chặt muốn lập tức hồi thôn huynh đệ hai người, Hạ Du nói, “Nói cho người trong thôn cũng bất quá là làm cho bọn họ đi theo cùng nhau phiền lòng, không bằng chúng ta sấn tang thi không hề có sức phản kháng kiếm điểm thuần thục độ, nói không chừng chờ đại tuyết dừng lại thì tốt rồi.”</p>
+<p>Vẫn luôn ở trong xe đánh bài Tống Vân Hạc không rõ nguyên do, dò hỏi nhìn về phía Tống Vân Ưng.</p>
+<p>Tống Vân Ưng đem Hạ Du dọc theo đường đi sát tang thi như chém dưa xắt rau dễ dàng bộ dáng xem ở trong mắt, tự nhiên không thể không tâm động, hắn cân nhắc hồi lâu, nghĩ đến Tống lão gia tử gần nhất đối với bọn họ huynh đệ bất mãn, cuối cùng vẫn là kiên trì phải về Tống gia thôn.</p>
+<p>Hai bên đều không thể thuyết phục đối phương, Hạ Du vốn định hai bên binh chia làm hai đường, bọn họ nguyện ý trở về liền đi về trước, cùng lắm thì hắn không có lông xù xù cái này dùng tốt giúp đỡ.</p>
+<p>Tống Vân Ưng lại tưởng cùng Tống Vân Hạc cùng nhau cưỡng chế Hạ Du hồi trong thôn.</p>
+<p>Hạ Du ở trong lòng mặc niệm không tức giận, niệm cập còn tại Tống gia thôn Lưu gia người, không muốn cùng bọn họ hoàn toàn xé rách da mặt, chỉ vào trong xe xem náo nhiệt người, “Nếu không các ngươi lưu cá nhân cho ta đương giúp đỡ? Ta trời tối phía trước nhất định hồi thôn.”</p>
+<p>Tống Vân Ưng không hề do dự cự tuyệt, ánh mắt mịt mờ ngắm hướng Hạ Du bên hông đường đao, trong xe kia mấy cái ở bên ngoài nhiều đãi một hồi liền phải đông cứng người có thể có ích lợi gì? Hạ Du nếu là thật muốn đi nói, đại có thể một đao một cái.</p>
+<p>Hạ Du lần nữa thoái nhượng lại đổi lấy Tống Vân Ưng được voi đòi tiên cũng thập phần không cao hứng, lạnh mặt đứng ở tại chỗ, nói rõ không bạo lực không hợp tác, trong lúc nhất thời ba người lại giằng co lên.</p>
+<p>Hồi lâu lúc sau, Tống Vân Ưng sắc mặt bình tĩnh mở miệng, “Vân hạc, ngươi lại đi nhìn xem nơi đó an không an toàn.”</p>
+<p>Hạ Du theo Tống Vân Ưng ý bảo phương hướng nhìn lại, mắt lộ trào phúng, cái gì an không an toàn, là có thể hay không quan trụ hắn đi.</p>
+<p>Tống Vân Hạc đầu tiên là không hề phòng bị đi phía trước đi, thẳng đến đụng phải đầu mới dừng lại, một lần lại một lần dùng thân thể mỗi một bộ vị nếm thử thông qua kia tầng vô hình giới hạn, đều không có thành công.</p>
+<p>Sau đó hắn đại a một tiếng, đôi tay đột nhiên bắt đầu sáng lên, giây lát liền biến thành nguyên bản gấp mười lần lớn nhỏ, mặt ngoài hoàn toàn không thể lại nhìn ra đôi tay bộ dáng, nhìn qua chính là hai khối thật lớn cục đá, hung hăng hướng tới kia tầng vô hình giới tuyến thượng oanh đi.</p>
+<p>‘ phanh ’ một tiếng, Tống Vân Hạc ngồi cái mông ngồi xổm, phế đi thật lớn sức lực mới đứng lên, có điểm không quá tưởng thí đệ nhị hạ, nghi muộn nhìn về phía Tống Vân Ưng.</p>
+<p>Tống Vân Ưng bước đi qua đi, lẩm nhẩm lầm nhầm cùng Tống Vân Hạc nói hơn nửa ngày lời nói, lại dùng mặt khác các loại biện pháp, muốn đột phá kia tầng giới hạn, kết quả đều không có thành công.</p>
+<p>Hai người hơi có chút mặt xám mày tro đi trở về tới, Tống Vân Hạc trực tiếp trở về trên xe.</p>
+<p>Tống Vân Ưng duỗi tay chiêu quá ở một bên nhàn ngồi lửa cháy sư tử, mặc cho Hạ Du mọi cách trêu đùa đều một mình cao lãnh lửa cháy sư tử lập tức lúc lắc cái đuôi, hướng tới Tống Vân Ưng một đường bước miêu bộ đi đến.</p>
+<p>Lông xù xù cái đuôi nói trùng hợp cũng trùng hợp đảo qua Hạ Du tay, làm Hạ Du sắc mặt đẹp rất nhiều.</p>
+<p>Tống Vân Ưng thấy thế cười càng thêm tự nhiên, phảng phất bọn họ vừa rồi không thoải mái đều không tồn tại giống nhau, hận không thể lôi kéo Hạ Du tay dặn dò hắn hảo hảo bảo hộ chính mình, ngàn vạn đừng bị thương, cuối cùng một bước tam quay đầu mang theo những người khác trước rời đi.</p>
+<p>Chờ đến rốt cuộc nhìn không thấy bọn họ bóng dáng, Hạ Du tại chỗ nhảy vài hạ.</p>
+<p>“Sợ lãnh?” Triệu chính khó hiểu, theo lý thuyết không nên xuất hiện loại tình huống này.</p>
+<p>Hạ Du giật nhẹ khóe miệng, nghiêm trang nói, “Không, ta xem có thể hay không đem nổi da gà đều run đi xuống.”</p>
+<p>Triệu chính khẽ cười một tiếng, nhiều ít cũng cảm thấy Tống Vân Ưng thái độ thập phần không bình thường, có rất nhiều thời điểm hắn lơ đãng nhìn về phía Tống Vân Ưng, Tống Vân Ưng luôn là ở nhìn chằm chằm hắn.</p>
+<p>Ánh mắt kia không giống như là đơn thuần đánh giá tìm tòi nghiên cứu, mà là hỗn loạn thất vọng, khó hiểu phức tạp.</p>
+<p>“Chờ kim sắc thẻ bài bắt được tay, chúng ta lưu lập tức rời đi nơi này, Lưu Dương ba mẹ không nghĩ thông suốt liền mạnh mẽ mang đi.” Lại lưu lại đi, bọn họ liền không thể không đối mặt Tống gia thôn cùng Tống gia thôn họ khác người chi gian đấu tranh.</p>
+<p>Hiện tại xem là Tống gia thôn người chiếm hết thượng phong, nhưng ai có thể biết lần này mưa sao băng lúc sau, họ khác người có hay không cơ hội đạt được thẻ bài?</p>
+<p>Hạ Du tuy rằng có siêu thoát tuổi thành thục, bản chất lại vẫn là một cái bị bắt trưởng thành đại nam hài, vẫn là đừng làm hắn nhanh như vậy liền kiến thức đến nhân tính nhất hiểm ác một mặt.</p>
+<p>Dục tốc bất đạt, thông thường không chiếm được cái gì hảo kết quả.</p>
+<p>Hạ Du nghe xong Triệu chính nói quả nhiên thập phần vui vẻ, đến lâm thời an toàn khu hắn liền có thể dùng kia trương phế phẩm con rối thẻ bài.</p>
+<p>Nghĩ vậy, hắn đối với tuyết địa đánh tang thi chuyện này càng thêm tích cực.</p>
+<p>Hạ Du cố ý ở trên nền tuyết đào cái hố to, xác định ngồi xổm ở bên trong, liền tính những người đó cầm kính viễn vọng đều thấy không rõ hắn động tác sau, mới đưa suy nghĩ đắm chìm ở trong không gian tìm thích hợp công cụ.</p>
+<p>Không có lửa cháy sư tử cái loại này tự động phun hỏa tiểu khả ái, Hạ Du chỉ có thể lấy khác tạm chấp nhận.</p>
+<p>Cuối cùng từ trong một góc nhảy ra một rương cực nóng phun □□, theo ký ức đi vào phía trước phát hiện tang thi nhất dày đặc địa phương, họa viên hướng nơi xa đi.</p>
+<p>Hạ Du chưa từng có cảm giác quá sát tang thi là như thế dễ dàng, thậm chí từ đầu tới đuôi đều chưa dùng tới quá năm chi mũi tên thẻ bài.</p>
+<p>Thẳng đến duỗi tay khi bả vai truyền đến đau đớn cảm giác, Hạ Du mới kinh ngạc phát hiện sắc trời đã tối tăm xuống dưới.</p>
+<p>“Tê ~” Hạ Du chịu đựng một trận một trận đau đớn hoạt động bả vai, biểu tình dần dần trở nên hoảng sợ.</p>
+<p>Hắn hôm nay rốt cuộc giết nhiều ít tang thi?!</p>
+<p>Như thế nào liên thủ cánh tay đều nâng không nổi tới, Triệu chính kim sắc thẻ bài làm sao bây giờ?!</p>
+<p>“Chính chính...” Hạ Du ngồi xổm trên mặt đất, tay trái khẩn trương ở trên mặt tuyết hạt chọc.</p>
+<p>Triệu chính cũng nghe thấy hắn vừa rồi hô đau thanh, cho rằng hắn rốt cuộc cảm thấy đến không thuần thục độ nhặt đủ rồi.</p>
+<p>“Thuần thục độ đủ rồi? Không đủ liền lại chờ một lát, mưa sao băng đến thời điểm đem thân thể cho ta là được.” Triệu chính hảo tính tình nói.</p>
+<p>Bỏ lỡ lần này cơ hội, Hạ Du tưởng trong khoảng thời gian ngắn tích cóp đủ phế phẩm con rối thuần thục độ, chỉ sợ phải đợi thật lâu.</p>
+<p>Hạ Du nghe vậy trong lòng càng thêm áy náy, lại không thể trực tiếp giả chết, “Cái kia... Ta cánh tay giống như nâng không nổi tới.”</p>
+<p>Triệu chính trong mắt hiện lên ý cười, rốt cuộc minh bạch Hạ Du giọng nói như có như không chột dạ là phát sinh ở nào.</p>
+<p>“Hiện tại đổi về tới? Ân?” Triệu chính làm bộ cái gì cũng không biết, cấp Hạ Du lưu một chút mặt mũi.</p>
+<p>Hạ Du lại do dự, hiện tại đổi về tới Triệu chính khẳng định sẽ phát hiện không đúng, không bằng hắn ở bên ngoài nhiều đãi một hồi, mát xa một hồi bả vai, nói không chừng là có thể ngẩng lên.</p>
+<p>“Ăn cơm trước đi, vừa lúc ta làm xong ngươi trực tiếp ăn.” Tuy rằng lý luận thượng bọn họ chỉ có một người có thể ăn no là được, nhưng là Hạ Du kiên trì không ăn cơm sẽ làm người cảm thụ không đến tồn tại.</p>
+<p>Không chỉ có chính mình một ngày tam cơm đốn đốn không rơi, ngay cả Triệu chính đều bị hắn nhìn chằm chằm, mỗi ngày ít nhất muốn ăn một bữa cơm.</p>
+<p>Hạ Du dùng hoàn hảo cái tay kia rửa sạch ra một mảnh đất trống, lấy ra không gian một cái than lò, dùng cực nóng phun □□ nhóm lửa.</p>
+<p>Chỉ thấy trên nền tuyết đột nhiên trống rỗng toát ra tới một cái lẩu cay trong tiệm thường thấy tủ đông, mỗi tầng đều là tràn đầy mới mẻ nguyên liệu nấu ăn, không thể không nói, Hạ Du không gian thẻ bài ở giữ tươi mặt trên xác thật có kỳ hiệu.</p>
+<p>Hai người ăn, khẩu vị vẫn là có điểm khác biệt, Hạ Du đem uyên ương nồi đặt ở than lò thượng, thuần thục phóng hảo đế canh, xác định than lò sẽ không bị một trận gió thổi tắt, mới cầm hai cái trong suốt chén lớn cùng cái kẹp đi tủ đông chỗ trang nguyên liệu nấu ăn.</p>
+<p>Triệu chính ngồi xếp bằng ngồi ở sương trắng không gian, khó được không có ở nắm chặt hết thảy thời gian nghiên cứu thẻ bài, mà là chống cằm nhìn bên ngoài tràn ngập sinh hoạt hơi thở hình ảnh.</p>
+<p>Từ hắn góc độ không chỉ có có thể thấy những cái đó nguyên liệu nấu ăn, còn có thể thấy Hạ Du trong miệng phun ra bạch khí.</p>
+<p>Hạ Du giống như thật sự thập phần thích ăn lẩu cay, lần đầu tiên ở tiểu điếm liền kinh vi thiên nhân, hạ quyết tâm muốn đem toàn bộ lẩu cay tiểu điếm dọn không, Triệu chính đến nay đều nhớ rõ Hạ Du lúc ấy thuần túy vui sướng.</p>
+<p>Đồng dạng đáy lòng nghi hoặc Hạ Du từ trước sinh hoạt hoàn cảnh đến tột cùng là cái dạng gì.</p>
+<p>Vì cái gì như là lần đầu tiên nhìn thấy lẩu cay loại này thường thấy đồ ăn?</p>
+<p>Là sinh hoạt thời đại không có loại này đồ ăn, vẫn là sinh hoạt hoàn cảnh không có loại này đồ ăn?</p>
+<p>Thực mau, Hạ Du liền bài trừ đệ nhất loại phỏng đoán.</p>
+<p>Hạ Du mờ mịt chỉ là đối hắn trong miệng ‘ biết trước ’, nói cách khác mạt thế sau phát sinh sự.</p>
+<p>Đối với thường thức vấn đề, lại không có bất luận cái gì nghi muộn.</p>
+<p>Kia Hạ Du lại là như thế nào biết hắn ‘ biết trước ’ những cái đó sự?</p>
+<p>Sở hữu nghi vấn lại về tới nguyên điểm, lần này Triệu chính lại không có lập tức đem nó đè ở đáy lòng, mà là bắt đầu suy xét chờ bọn họ tới rồi lâm thời an toàn khu lúc sau, khai thành bố công cùng Hạ Du nói nói chuyện.</p>
+<p>Triệu chính thất thần công phu, Hạ Du đã trước đem bỏ thêm ớt cay nhỏ kia phân dùng chén thịnh ra tới, bởi vì hai người cùng nhau ăn, mỗi phân đều không nhiều lắm, Hạ Du mấy khẩu ăn cái sạch sẽ, cảm thấy mỹ mãn sờ sờ nóng hầm hập dạ dày.</p>
+<p>Hắn cũng bất chấp bả vai cảm giác, vội vã thúc giục Triệu chính, “Ta ăn xong rồi, ngươi mau ra đây sấn nhiệt ăn.”</p>
+<p>Một trận gió lạnh thổi tới Triệu chính trên mặt, rốt cuộc làm phảng phất giống như điêu khắc giống nhau người có phản ứng, đem dư lại canh suông nồi vớt tiến Hạ Du vì hắn điều tốt chén bên trong.</p>
+<p>Hạ Du nhìn chằm chằm Triệu chính không ngừng quấy tay phải, thật sâu nhẹ nhàng thở ra, còn hảo còn hảo, đối với hắn tới nói nâng không nổi cánh tay đau nhức, ở Triệu chính trước mặt hoàn toàn không là vấn đề.</p>
+<p>Không nghĩ tới, Triệu chính lúc này hoàn toàn không có chú ý tới trên vai cảm giác, hắn toàn bộ lực chú ý đều ở tê dại ngoài miệng.</p>
+<p>Hạ Du đến tột cùng thả nhiều ít ớt cay!</p>
+<p>Tác giả có lời muốn nói Mỗi một cái bình luận đều có xem</p>
+<p>Kiêu ngạo.jpg</p>
+<p>---------------------------------------</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong26.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong28.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "mat-the-chi-the-bai-thoi-dai";
+const NOVEL_TITLE = "Mạt thế chi thẻ bài thời đại";
+const CHAPTER_TITLE = "Chương 27";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

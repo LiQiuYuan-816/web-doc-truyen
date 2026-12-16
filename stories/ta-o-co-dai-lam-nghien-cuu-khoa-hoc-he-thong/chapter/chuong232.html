@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chương 232</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        Ta ở cổ đại làm nghiên cứu khoa học ( hệ thống )
+      </h1>
+      <div class="novel-meta">
+        <span>Chương 232</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong231.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong233.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Ra lệnh một tiếng, bỏ neo ở Tiên Quân Thành ngoại hải cảng đội tàu thực mau tập kết, giương buồm nhổ neo, hùng hổ hướng Bạch Lộ Khẩu.</p>
+<p>Hạ Nhạc Cảnh Thăng đảo không đem sự tình nghĩ đến quá mức nghiêm trọng.</p>
+<p>Rốt cuộc người Hồ chiếm cứ Bạch Lộ Khẩu không phải một ngày hai ngày, mỗi ngày tuần hải thám báo thuyền sáng sớm liền thăm dò cửa sông đóng quân chi tiết.</p>
+<p>Gia tát ha bộ ở Tây Hồ xem như nhất đẳng nhất thuyền vận nhân tài kiệt xuất, nhưng tổng hợp thực lực cùng Nghiệp triều thế gia hoàn toàn xưa đâu bằng nay. Gia tát ha gác cái Bạch Lộ Khẩu miễn cưỡng có thể, thật muốn uy hiếp đường miệng thậm chí Tiên Quân Thành, kia tuyệt đối là si tâm vọng tưởng.</p>
+<p>Sở dĩ vẫn luôn mặc kệ người Hồ lên đỉnh đầu thượng hoạt động, là bởi vì Hạ Nhạc gia nếu muốn cướp lấy Bạch Lộ Khẩu cũng không dễ dàng như vậy, Bạch Lộ Khẩu vị trí cùng giá trị, không cần tổn hại gia tộc thực lực cùng người Hồ liều mạng.</p>
+<p>Hạ Nhạc Cảnh Thăng đối chính mình rất có tin tưởng.</p>
+<p>Chỉ cần không phải Nam Quận Lục Bị đội tàu quy mô bắc thượng, hắn đội tàu ở bắc bộ mặt biển đều là thông suốt không bị ngăn trở.</p>
+<p>Lục Bị hải đội tàu độc bộ thiên hạ, nhà mình kém hơn một chút, điểm này chênh lệch Hạ Nhạc Cảnh Thăng không phủ nhận, cũng vẫn luôn chú ý Lục Bị hướng đi.</p>
+<p>Hai nhà lấy hồi nghiên sơn vì giới, Lục gia đội tàu gần nhất vẫn luôn bỏ neo ở nam giang khẩu, hết thảy như thường, cũng không phát hiện có cái gì dị động.</p>
+<p>Cho nên Hạ Nhạc Cảnh Thăng cảm thấy, đánh bất ngờ Bạch Lộ Khẩu không phải biên quân chính là Tây Hà vương, bất quá này hai bên đều là không có thuyền, căn bản không có khả năng ra cửa sông, không đáng sợ hãi.</p>
+<p>Có như vậy chắc chắn, toàn bộ đội tàu đều hoàn toàn không có đại chiến trước mắt khẩn trương cảm. Hoành phàm dâng lên, ánh sáng mặt trời ở bên, không khí nhẹ nhàng như là đi xa du.</p>
+<p>Hạ Nhạc Cảnh Thăng nơi kỳ hạm tên là tiên đều hào, chính là lấy Hạ Nhạc gia lớn nhất hải cảng Tiên Quân Thành vì danh chủ lực chiến thuyền, thân tàu hai sườn có phù bản củng cố cân bằng, thân thuyền trang có chụp côn cùng luân mái chèo, khí thế kinh người.</p>
+<p>Bởi vì đối thực lực có tuyệt đối tự tin, tiên đều hào một thuyền khi trước, dọc theo bờ biển Bắc Sơn, thực mau tới rồi Bạch Lộ Khẩu phụ cận hải vực.</p>
+<p>Giờ phút này chính trực thủy triều lên thời gian, Bạch Lộ Khẩu phụ cận nước biển mãnh liệt mà phách về phía ngạn than, đẩy khởi từng đợt màu trắng thủy tường. Mấy trăm năm tiên đều hào là thuyền lớn, ở thủy triều lên trong nước biển, cũng khó tránh khỏi muốn tùy theo đong đưa lắc lư, Bạch Lộ Khẩu sóng triều lại là có tiếng hung, ở cửa biển phụ cận đình thuyền cơ hồ chính là không có khả năng.</p>
+<p>“Đình cái gì đình?! Trực tiếp vọt vào đi! Dựa lên bờ than lại nói!”</p>
+<p>Hạ Nhạc Cảnh Thăng phất tay, mệnh lệnh tiên đều hào đem đầu điều chỉnh bánh lái, chuẩn bị theo sóng triều phương hướng trực tiếp sát tiến Ô Tri Hà.</p>
+<p>Bạch Lộ Khẩu bị người chiếm lại như thế nào? Ô Tri Hà chính là cái loa khẩu, cửa sông độ rộng viễn siêu giống nhau con sông, thuyền hành giữa sông, trên bờ nỏ tiễn nhưng chưa chắc bắn trúng tuyển.</p>
+<p>Lại nói, bọn họ trên thuyền còn có dầu hỏa.</p>
+<p>Dầu hỏa là từ trong nhà trăm phương nghìn kế từ nam giang khẩu làm đến bí vật, nghe nói là Lục Bị ở hải ngoại phát hiện chảy xuôi dầu hỏa tiên đảo, thấy hỏa tức châm, uy lực cực đại.</p>
+<p>Nếu là tình huống không đúng, trực tiếp đem dầu hỏa ném đi lên thiêu cái tinh quang, cùng Tây Hồ gia tát ha đấu nửa ngày người khẳng định nguyên khí đại thương, không có khả năng nhanh như vậy liền khôi phục nguyên khí.</p>
+<p>Sấn đối phương đứng không vững, tự nhiên là muốn nhân lúc cháy nhà mà đi hôi của bỏ đá xuống giếng, bằng không chẳng phải là sai thất nhặt tiện nghi rất tốt cơ hội tốt?!</p>
+<p>Ôm như vậy chắc chắn, đội tàu bắt đầu điều chỉnh phương hướng, mượn dùng thủy triều thúc đẩy hướng Bạch Lộ Khẩu khởi xướng đánh sâu vào.</p>
+<p>Đứng ở đầu thuyền Hạ Nhạc Cảnh Thăng hơi hơi híp mắt, nhìn càng ngày càng gần bạch lộ lộ, trên mặt ổn như Thái sơn.</p>
+<p>Cửa sông chỗ một mặt đại kỳ đón gió phấp phới, mặt cờ thượng thư một cái đại đại “Phong” tự.</p>
+<p>Một bên thân vệ tiến lên, thấp thấp hội báo một chút mới nhất phát hiện tình huống.</p>
+<p>“Tướng quân, ngạn than thượng có hảo chút ăn mặc biên quân phục sức tên lính ở lớn tiếng hô quát, ở cảnh cáo chúng ta không cần dựa qua đi.”</p>
+<p>A, là Phong gia.</p>
+<p>Vậy càng không gì quan hệ.</p>
+<p>Hạ Nhạc Cảnh Thăng khinh miệt cười.</p>
+<p>Phong gia không thuyền, tạm thời cũng không cho thấy lập trường, liền tính bị hắn đoạt Bạch Lộ Khẩu cũng giảng không ra lý, trên danh nghĩa Đông Sơn vương cũng coi như là Nghiệp triều hoàng đế chi nhất, hiểu lầm một hồi, địa bàn không thể còn.</p>
+<p>“Không sao, đi thẳng tiến lên, không cần phải xen vào những cái đó dã chân.”</p>
+<p>“Nhạ!”</p>
+<p>Ra lệnh một tiếng, Hạ Nhạc đội tàu đối với Bạch Lộ Khẩu quân coi giữ cảnh cáo ngoảnh mặt làm ngơ, lập tức hướng tới cửa sông sử tới, thuyền tốc càng lúc càng nhanh.</p>
+<p>Ngạn than cá miệng sườn núi, Phong Khải buông kính viễn vọng, hướng tới một bên thân vệ phân phó một tiếng, một mặt màu đỏ cờ xí xuất hiện ở đỉnh núi, đón gió qua lại huy tam hạ.</p>
+<p>Ngay sau đó, mười mấy môn ngạn phòng pháo tề phát, đạn pháo hỗn loạn phá không tiếng gió lao ra pháo thang, hướng tới nghênh diện sử tới đội tàu gào thét mà đi, đầu đương trong đó chính là chạy ở phía trước nhất tiên đều hào!</p>
+<p>Oanh ——!</p>
+<p>Một tiếng nổ vang, thân tàu kịch chấn.</p>
+<p>Chưa bao giờ từng có bị đạn pháo tạc đầu kinh nghiệm Hạ Nhạc Cảnh Thăng, lập tức đã bị đánh ngốc ở đương trường. Nếu không phải một bên thân vệ phác lại đây đem hắn ấn đến, vị này Hạ Nhạc gia thực quyền nhân vật sợ là muốn như vậy công đạo ở một cây đứt gãy cột buồm hạ.</p>
+<p>“Này…… Đây là cái gì ngoạn ý?!”</p>
+<p>Kinh giận đan xen Hạ Nhạc lang quân hét lớn một tiếng, bị hỏa dược nổ mạnh khói thuốc súng sặc đến khụ sách không ngừng.</p>
+<p>Chỉ là không đợi hắn làm rõ ràng tình huống, đợt thứ hai nổ bắn ra lại nối gót tới.</p>
+<p>Oanh —— oanh —— oanh ——</p>
+<p>Đạn pháo gào thét, đinh tai nhức óc.</p>
+<p>Lần này Hạ Nhạc lang quân vận khí không tốt lắm, khoảng cách bom lạc điểm quá mức tiếp cận, thân vệ bị trực tiếp nổ chết, chính hắn cũng bởi vì quá lớn lực đánh vào bị trực tiếp đẩy ra boong tàu, rơi vào sóng gió mãnh liệt biển rộng trung.</p>
+<p>Đường xa mà đến Hạ Nhạc đội tàu, trừ bỏ chạy ở mặt sau cùng hai con chiến thuyền chiến hạm ở ngoài, còn lại toàn bộ bị biên quân ngạn phòng pháo bắt được vừa vặn. Có đuôi bộ đứt gãy, có mông nở hoa, thậm chí còn có bị chém eo, boong tàu cắt thành hai đoạn, nước biển điên cuồng dũng mãnh vào đứt gãy không bộ, không bao lâu thuyền liền không đỉnh với mặt biển dưới.</p>
+<p>“Thuyền lậu, chạy mau a!”</p>
+<p>Boong tàu hạ mái chèo tay liều mạng hướng về phía trước leo lên, lúc này nếu là không thể kịp thời ra khoang thuyền, kia cũng thật muốn sống sờ sờ buồn chết ở hải trong quan tài.</p>
+<p>Duy nhị may mắn còn tồn tại hai con chiến thuyền chiến hạm bị thình lình xảy ra biến cố dọa ngốc.</p>
+<p>Bọn họ nguyên bản là bởi vì thuyền hình cũ xưa, chỉ có thể đi theo thuyền lớn sau lược trận tiểu tuỳ tùng, kết quả êm đẹp bỗng nhiên trời giáng tiếng sấm, không đợi làm rõ ràng trạng huống, nguyên bản ở bọn họ phía trước thuyền lớn bị đánh đến tràng xuyên bụng lạn, chỉ còn bọn họ hai con may mắn thoát khỏi.</p>
+<p>Hiện giờ, Bạch Lộ Khẩu mặt biển thượng phiêu đầy trước thuyền di hài, lãng trung trầm trầm phù phù rất nhiều tiên đều thuyền tay, thê lương kêu thảm, cao giọng cầu cứu, cả kinh hai con chiến thuyền thuyền rốt cuộc hồi qua thần.</p>
+<p>“Mau! Thuyền lớn chủ lạc hải, mau phóng thuyền nhỏ!”</p>
+<p>Cũng không biết là ai trước hô một giọng nói, chúng thuyền tay vội không ngừng mà phóng thuyền đi xuống cứu người.</p>
+<p>Bọn họ không dám gần chút nữa Bạch Lộ Khẩu, tưởng đem Hạ Nhạc Cảnh Thăng vớt lên liền lui lại.</p>
+<p>Bất đắc dĩ giờ phút này chính trực thủy triều lên kỳ, thủy triều một đợt một đợt, đẩy thuyền không ngừng hướng về ngạn than phương hướng đi, chính là đem hai con chiến thuyền thượng thuyền tay sợ tới mức khóe mắt muốn nứt ra.</p>
+<p>“Hoa a! Mau con mẹ nó mái chèo a! Không ăn cơm là sao, các ngươi cũng tưởng bị thiên lôi quán đỉnh sao!”</p>
+<p>“Gần chút nữa điểm, chúng ta dứt khoát trực tiếp nhảy xuống biển đi!”</p>
+<p>Đem đầu rống to đến khàn cả giọng, trong thanh âm tràn ngập tuyệt vọng.</p>
+<p>Kỳ thật không cần hắn mắng chửi người, hai thuyền người may mắn nhóm cũng biết, càng tới gần Bạch Lộ Khẩu ngạn than liền khoảng cách tử vong càng gần, bọn họ đã mơ hồ có thể nhìn đến những cái đó màu đen to lớn ống tròn, vừa rồi hơn phân nửa là này ngoạn ý đánh ra tiếng sấm, đem danh dương thiên hạ Hạ Nhạc đội tàu cơ hồ toàn bộ đánh nát.</p>
+<p>Không thể qua đi, tuyệt đối không thể qua đi, qua đi sẽ chết!</p>
+<p>Ở tử vong uy hiếp hạ, hai con thuyền, hơn hai trăm hào người, trừ bỏ xuống biển vớt người bên ngoài, toàn viên đều ở vung lên cánh tay đảo mái chèo.</p>
+<p>Mọi người một khắc không dám đình, dùng ra ăn nãi khí lực sáng tạo kỳ tích, sinh sôi chống đỡ được Bạch Lộ Khẩu mãnh liệt thủy triều, đem thuyền ổn định ở Bạch Lộ Khẩu ngoại hải, không có gần chút nữa một bước.</p>
+<p>Vì thế liền xuất hiện Nghiệp triều trong lịch sử thập phần buồn cười một màn.</p>
+<p>Hai con nguyên bản hẳn là uy phong bát diện chiến thuyền chiến thuyền, bị màu đen ngạn phòng pháo khẩu đồng thời tỏa định sau, giống hai chỉ bị trảo tiến phòng bếp phì vịt, liều mạng gào to cánh ra bên ngoài trốn.</p>
+<p>Chờ hết thảy gió êm sóng lặng, hai con thuyền thượng nơi nơi đều là tê liệt ngã xuống thuyền tay, từng cái mệt đến liền bò dậy sức lực đều không có, càng đừng nói ném mạnh dầu hỏa bình phản kích.</p>
+<p>Hạ Nhạc Cảnh Thăng vận khí không tồi, lạc hải lúc sau bị thân vệ che chở chờ tới rồi cứu viện thuyền nhỏ.</p>
+<p>Chỉ là hắn bị nổ mạnh đánh sâu vào ra nội thương, thất khiếu đổ máu không nói, hai chỉ lỗ tai cũng mất đi thính giác, hiện giờ đang nằm ở chiến thuyền thuyền hôn mê bất tỉnh, cũng không biết còn có hay không cơ hội lại thức tỉnh lại đây.</p>
+<p>Kinh này một trận chiến, Hạ Nhạc gia ở tiên đều đội tàu tổn thương hơn phân nửa, một ngụm nguyên khí bị thương không ít.</p>
+<p>Hạ Nhạc gia chủ bởi vì bào đệ sai lầm mà uy vọng giảm đi, ở Đông Sơn vương triều đình tranh đấu trung càng thêm chìm đắm vào hạ phong, chịu đủ gia tộc các chi nhánh nghi ngờ.</p>
+<p>Mà Phong gia ngạn phòng pháo, ở hỗn loạn Nghiệp triều cục diện chính trị trung chợt đánh ra một cái sấm sét, lập tức dẫn phát rồi khắp nơi chú ý.</p>
+<p>Trung Nguyên các thế gia bừng tỉnh, phát hiện bọn họ vẫn luôn đều khinh thường biên thành nghèo sĩ quan tử, không phải khi nào đã là trở thành một cái không dung khinh thường thực lực nhân vật.</p>
+<p>Phong gia bắc đoạt 祡 lĩnh —— Sư Tử Khẩu, đông lộ mở rộng đến Bạch Lộ Khẩu, đem toàn bộ Ô Tri Hà lưu vực nắm trong tay, bất tri bất giác mà, thế lực phạm vi đã là không thể so hai cái hoàng đế nhỏ……</p>
+<p>Cái này nhận tri, làm xưa nay cao cao tại thượng các thế gia có chút tâm thái thất hành. Cũng may Phong gia chiếm cứ địa bàn đều là chút khổ hàn cằn cỗi nơi, một cái Ô Tri Hà hai bờ sông hoang vu, thế gia đại tộc nhóm coi thường, cũng coi như miễn cưỡng là cái an ủi.</p>
+<p>Bắt đầu thời điểm, Hạ Nhạc gia nương Hạ Nhạc Cảnh Thăng sự hảo sinh náo loạn một thời gian, lại là phát thảo tội hịch văn, lại là tấu thỉnh Quang Thống đế xuất binh thảo phạt, kết quả tiếng sấm to hạt mưa nhỏ, bị ngạn phòng pháo bại lộ thực lực Hạ Nhạc nhất tộc ở Đông Sơn vương trong mắt tương đương bị dỡ xuống nanh vuốt lão hổ, Tư Mã Diệp chỉ giả mô giả thức mà an ủi một phen, thái độ thập phần đoan chính, nhưng là chỗ tốt nửa điểm không cho.</p>
+<p>Tục truyền, Quang Thống đế tự mình đi Hạ Nhạc phủ đệ, thăm hai lỗ tai thất thông Hạ Nhạc Cảnh Thăng, cũng cùng chi nhất phiên xúc đầu gối trường đàm.</p>
+<p>Trời biết Tư Mã Diệp là như thế nào cùng tai điếc thả hôn mê người trường đàm, dù sao trấn an tư thái làm mười phần mười, làm trong triều thế gia nửa điểm chọn không ra tật xấu tới.</p>
+<p>Chỉ có miệng, không có lợi ích thực tế.</p>
+<p>Tư Mã Diệp không cho lý do rất đơn giản.</p>
+<p>Triều đình hiện tại việc quan trọng nhất là thảo phạt Ngụy vương. Nay đông tuyết lạc phía trước, Đông Sơn vương quân muốn ở Trác Châu hoàn toàn tiêu diệt Tây Hà vương chủ lực, hiện giờ hết thảy đều phải cấp đại chiến nhường đường, thiên tử nội kho cũng không dư dả, Hạ Nhạc gia thù không phải không báo, nhưng muốn cổ lấy đại cục làm trọng.</p>
+<p>Hơn nữa, nếu không phải Hạ Nhạc Cảnh Thăng không màng biên quân cảnh cáo khăng khăng cập bờ, đối phương cũng sẽ không “Lầm đem” Hạ Nhạc đội tàu đương thành tiến đến tăng viên Tây Hồ đại quân, nói lên, Hạ Nhạc Cảnh Thăng cũng là có trách nhiệm.</p>
+<p>Tức giận đến Hạ Nhạc gia chủ thiếu chút nữa một phen lửa đem đạo thánh chỉ này cấp thiêu,</p>
+<p>Cái gì “Hiểu lầm”, cái gì “Trách nhiệm”?! Con mẹ nó còn không phải là nhìn Phong gia hiện tại lưng kiên cường, không dám đắc tội nhân gia, sợ hai tuyến khai chiến, hai mặt thụ địch sao!</p>
+<p>Còn nói đến như vậy đường hoàng, trước kia dẫm lên Phong Bá Thịnh da mặt đánh đều sẽ không hai lời, thế gia khi nào bỏ lỡ, căn bản không ai để ý đám kia biên thành cu li nghĩ như thế nào.</p>
+<p>Thật là này nhất thời, bỉ nhất thời!</p>
+<p>Xa vốn tưởng rằng ăn cái này ngậm bồ hòn liền tính, kết quả trăm triệu không nghĩ tới, này còn chỉ là cái bắt đầu.</p>
+<p>Hạ Nhạc gia bị thương nguyên khí, Đông Sơn vương chẳng những chỉ ở ngoài miệng trấn an, ngầm còn âm thầm gia tăng rồi áp bức lực độ.</p>
+<p>Lấy hiệp phòng vì danh, triều đình đem trực thuộc Quang Thống đế cấm quân xếp vào tiến đường miệng cùng Tiên Quân Thành, thẳng bức Hạ Nhạc gia đại bản doanh bình thước, mượn này thẩm thấu đồng phát triển nhà mình thủy sư dã tâm rõ như ban ngày.</p>
+<p>Bất quá Hạ Nhạc gia cũng không phải ăn chay, tạo thuyền kỹ thuật che đến càng thêm kín mít, tiên đều, bình thước lưỡng địa có thể sử dụng với tạo thuyền vật liệu gỗ trong một đêm toàn bộ đoạn cung, Tư Mã Diệp tưởng tạo thuyền, một thùng dầu cây trẩu đều không cho hắn lưu!</p>
+<p>Ha hả.</p>
+<p>Hạ Nhạc gia chủ cười lạnh một tiếng.</p>
+<p>Cho rằng không có hơn phân nửa đội tàu Hạ Nhạc nhất tộc sẽ như vậy xuống dốc?</p>
+<p>Đừng choáng váng.</p>
+<p>Thế gia sở dĩ có thể trở thành thế gia, một chút sóng gió căn bản không có khả năng dao động căn cơ, hắn Tư Mã Diệp muốn mượn cơ sinh sự còn nộn điểm!</p>
+<p>Phong gia gà tặc, Phong Bá Thịnh nhìn thô tục lỗ mãng, kỳ thật nội tồn tâm cơ, ở chim không thèm ỉa Ung Tây Quan chơi ủng binh tự trọng, vô thanh vô tức liền tồn không ít của cải.</p>
+<p>Một cái không lên tiếng cu li chợt vung lên bàn tay, quản chi là đã là cánh chim đầy đặn, chí tồn cao xa, Tư Mã Diệp cho rằng hắn vương vị có thể làm được vững chắc?</p>
+<p>Hạ Nhạc gia chủ sờ sờ râu, cảm thấy là thời điểm suy xét một chút gia tộc đường lui.</p>
+<p>Tư Mã Diệp vốn là không phải một con thuyền hảo thuyền, nguyên bản cho rằng dựa vào Hiền phi có thể bác cái ngoại thích xuất thân, hiện tại xem Tư Mã Diệp cùng cái kia Long Thành đế giống nhau, không quá khả năng làm hạ đại đế vương đầu thai tại thế gia tiểu nương tử trong bụng.</p>
+<p>Thiên hạ không có làm trăm năm hoàng đế, nhưng lại có trăm năm không ngã thế gia.</p>
+<p>Tuy rằng Phong Bá Thịnh nhi tử đem nhà mình thân đệ đánh thành kẻ điếc, nhưng hai nhà hợp tác mạch tuyến vẫn chưa hoàn toàn đoạn tuyệt.</p>
+<p>Hạ Nhạc gia còn khống chế được tiên đều đặn bình thước hai đại hải cảng, Hạ Nhạc gia cũng có muối phường, tuy rằng sản lượng không cao, nhưng này gần biển đường hàng hải nhưng trợ biên quân muối lương thẳng tới Bạch Lộ Khẩu, còn có thể miễn đi nam giang khẩu ngẩng cao thuế má cùng qua đường tiền, Phong Bá Thịnh hẳn là có thể xem minh bạch.</p>
+<p>Tuy rằng bị người ta phiến thể diện còn muốn ngạnh dán qua đi, truyền ra đi có tổn hại thế gia uy danh.</p>
+<p>Nhưng thiên hạ không có không qua được thù hận, ai sẽ cùng ích lợi không qua được đâu? Chỉ cần gả cái Hạ Nhạc gia tiểu nương tử qua đi, biến chiến tranh thành tơ lụa, nói ra đi cũng là lấy ơn báo oán câu chuyện mọi người ca tụng.</p>
+<p>Chỉ là điểm này ý tưởng, thực mau đã bị tàn khốc hiện thực chụp đánh đến hôi phi yên diệt.</p>
+<p>Ba ngày lúc sau, Phong gia bỗng nhiên giảm bớt từ nam giang khẩu mua muối ăn số lượng.</p>
+<p>Bạch Lộ Khẩu phụ cận hải vực lại lần nữa xuất hiện Đông Hồ phong cách đại thuyền buồm, một đường nghịch lưu nhập Ô Tri Hà, nghe nói trên thuyền chứa đựng dê bò cùng màu hồng phấn muối ăn, tam giác phàm ở gió tây liệt liệt Ô Tri Hà thượng đi được bay lên.</p>
+<p>Thuyền lớn dỡ hàng lúc sau, lại chuyên chở dầu hạt cải cùng lương thực, từ Ô Tri Hà cảng giương buồm xuất phát, một đường đông hướng nhập cửa biển phản hồi A Mộc Nhĩ hà.</p>
+<p>Bạch Lộ Khẩu nguyên bản hoang vắng đường ven biển, trong một đêm xuất hiện rất nhiều ngăn nắp xi măng dàn giáo, mấy ngày lúc sau thành hình vì thật lớn ao muối. Mỗi ngày có muối công khai van dẫn vào nước biển, trải qua tầng tầng lắng đọng lại phơi nắng, tinh luyện quấy, cuối cùng trở thành tuyết trắng tinh tế chất lượng tốt muối ăn.</p>
+<p>Có muối, có du, có dê bò, lương thực sản lượng cao, ngạn phòng hoàn bị.</p>
+<p>Đến tận đây, Tây Hồ vương đình đối với Đông Hồ tam bộ phong tỏa bị hoàn toàn đánh vỡ.</p>
+<p>Nam Thạch thành cùng Cửu Lăng Hồ đồng thời khai phụ, câu thông Ô Tri Hà cùng A Mộc Nhĩ hà hai đại thủy hệ. Từ một ngày này khởi, có thật lớn nghịch thuyền buồm ở trên sông lui tới không ngừng, trở thành hai điều sinh sôi không thôi đường sinh mệnh, một chút đem bàng bạc tân sinh lực lượng rót vào hai bờ sông mỗi một tấc thổ địa.</p>
+<p>Mà này hai điều đường sinh mệnh trung tâm, đó là ở vào Ô Tri Hà thượng du Cửu Lăng Thành.</p>
+<p>Khắc lôi đứng ở Cửu Lăng Thành bến tàu thượng, nhìn trước mắt quen thuộc mà lại xa lạ hết thảy, rốt cuộc thật dài thở ra một hơi.</p>
+<p>Ta, đã trở lại!</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong231.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong233.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "ta-o-co-dai-lam-nghien-cuu-khoa-hoc-he-thong";
+const NOVEL_TITLE = "Ta ở cổ đại làm nghiên cứu khoa học ( hệ thống )";
+const CHAPTER_TITLE = "Chương 232";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

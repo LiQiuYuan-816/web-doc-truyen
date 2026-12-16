@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chương 88, ba hợp một</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        Ta ở loạn thế làm quyền thần
+      </h1>
+      <div class="novel-meta">
+        <span>Chương 88, ba hợp một</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong87.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong89.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Mười lăm tháng tám, trung thu ngày hội.</p>
+<p>Vệ kinh đã hoàn toàn bình tĩnh trở lại, trọng dịch với Vệ Quốc hoàng cung mở tiệc chiêu đãi trong quân tướng lãnh.</p>
+<p>Từ vệ kinh bị Triệu quân đánh hạ sau, liền đại biểu toàn bộ Vệ Quốc đều hoàn toàn biến thành Triệu quốc lãnh thổ.</p>
+<p>Triệu quốc lần này xuất binh đại hoạch toàn thắng, cụ thể quân công đăng báo còn cần chút thời gian.</p>
+<p>Chờ Hàm Dương bên kia hạch tra định đoạt, dựa theo mỗi người quân công cấp ra phong thưởng, chỉ sợ phải chờ tới cuối năm.</p>
+<p>Nhưng trọng dịch là Hoàng thái tử, vẫn là phá lệ có tiền Hoàng thái tử, hắn tưởng tưởng thưởng đại quân, căn bản là không cần lý do, cũng không cần chờ đợi Hàm Dương cho phép.</p>
+<p>Tống Bội Du phỏng theo hắn từng gặp qua họp thường niên, dùng lúc trước vệ kinh làm tiền Triệu quân vật tư, ở mười lăm tháng tám cùng ngày, với vệ kinh hoàng cung tổ chức cái vô cùng náo nhiệt yến hội.</p>
+<p>Trừ cái này ra, Tống Bội Du còn an bài người, mở rộng ra Vệ Quốc hoàng cung nhà kho, cấp vệ kinh mỗi nhà mỗi hộ đều tặng chén canh thịt.</p>
+<p>Phòng ngừa bá tánh ở có tâm người châm ngòi hạ nghĩ nhiều, Tống Bội Du còn chuyên môn phân phó người đưa hương vị rất nặng canh thịt dê.</p>
+<p>Mỗi chén canh thịt dê trung đều có thể nhìn thấy thịt dê, còn có thường thấy rau dưa, năm khẩu nhà chính mình bị thượng lương khô, cũng đủ ăn no.</p>
+<p>Mười lăm tháng tám sau, Tống Bội Du tống cổ an bình vương mỗi ngày ngồi ở tuần phố xe giá thượng làm linh vật.</p>
+<p>Triệu quân mới vừa tiến vệ kinh thời điểm, Vệ Quốc bá tánh cả ngày đóng cửa không ra.</p>
+<p>Liền trên đường bị vệ hoàng cùng Đại Tư Không thủ hạ người hủy hoại môn mặt cửa hàng, đều là Triệu quân đơn giản thu thập hạ, mặt khác tìm đồ vật trước che đậy.</p>
+<p>Vệ kinh bá tánh không thể không ra cửa thời điểm, nếu không cẩn thận gặp được Triệu quân, không phải giống nhìn đến ác quỷ dường như quay đầu liền chạy, chính là bị dọa đến cả người cứng đờ hô hấp dồn dập, thẳng đến Triệu quân đã cùng bọn họ gặp thoáng qua, mới như ở trong mộng mới tỉnh ngã ngồi dưới đất.</p>
+<p>Tóm lại, vệ kinh bá tánh tuy rằng không thái độ kịch liệt phản kháng Triệu quân, lại trước sau đều biểu hiện đối Triệu quân cực kỳ bài xích.</p>
+<p>Chờ đến mười lăm tháng tám lúc sau, vệ kinh nội lặng lẽ phát sinh thay đổi.</p>
+<p>Đầu tiên là bị đập hư cửa hàng bắt đầu có nhân tu chỉnh, rất nhiều cửa hàng lặng yên không một tiếng động mở cửa.</p>
+<p>Sau đó đầu đường phố đuôi lại lần nữa xuất hiện bày quán a bà cùng chọn gánh người bán hàng rong.</p>
+<p>Liền tính tái ngộ đến Triệu quân, vệ kinh bá tánh cũng sẽ không nhanh chân liền chạy hoặc là cả người xụi lơ, nhiều nhất là cúi đầu chờ đợi Triệu quân đi trước, có chút gan lớn người còn dám cùng Triệu quân nói nói mấy câu.</p>
+<p>Vệ kinh làm Vệ Quốc quyền lực trung tâm, phức tạp trình độ xa xa vượt qua Vệ Quốc mặt khác mười hai cái huyện thành.</p>
+<p>Cẩn thận hiểu biết vệ trong kinh các thế lực lớn sau, Tống Bội Du hung hăng nhẹ nhàng thở ra, thậm chí hận không thể đi Vệ Quốc hoàng lăng thượng mấy chú hương.</p>
+<p>Lão vệ hoàng những cái đó bại gia tử quá cấp lực, không tính Triệu quân đánh vào vệ kinh cùng ngày băng hà ‘ ngụy hoàng ’, 28 nhậm hoàng đế, đem vệ kinh các đại thế gia lê rõ ràng.</p>
+<p>Nguyên bản Vệ Quốc liền nội tình cực thiển, cực nhỏ lại chịu phụng dưỡng ‘ thổ phỉ quân vương ’ thế gia.</p>
+<p>Năm đó lục tục từ nơi khác dời tới vệ kinh thế gia, phần lớn đều là ở nguyên bản địa phương đãi không đi xuống, mới có thể tới đến cậy nhờ Vệ Quốc.</p>
+<p>Nhiều năm như vậy qua đi, này đó thế gia thật vất vả cùng vệ kinh liên lụy càng ngày càng thâm, lại bị 26 nhậm hoàng đế nhổ tận gốc.</p>
+<p>Cho dù có thế gia lấy ra cực đại tính dai, kiên trì trải qua hai vị thậm chí hai vị số hoàng đế, rốt cuộc tìm được sinh cơ, lại không thể tránh khỏi nguyên khí đại thương, căn bản là không có tư bản lại phản kháng Triệu quốc hoặc là cùng Triệu quốc nói điều kiện.</p>
+<p>Triệu quốc không tìm bọn họ phiền toái, bọn họ đều phải đi từ đường thiêu cao hương, cảm tạ tổ tông phù hộ.</p>
+<p>Như thế tính ra, vệ kinh thế nhưng như là bị mạnh mẽ quát đi hoa văn màu trắng gạch men sứ dường như, tùy ý mới đến Triệu quốc theo tâm ý bôi.</p>
+<p>Đây là cái gì bị ông trời chiếu cố vận khí tốt?!</p>
+<p>Tống Bội Du quyết định noi theo lúc trước trọng dịch thế như chẻ tre liền hạ Vệ Quốc huyện thành khi, bảo đảm bị đánh hạ huyện thành, sẽ không ở hắn rời đi khi xuất hiện nhiễu loạn phương pháp.</p>
+<p>Lúc trước trọng dịch là đem huyện nha sở hữu nha dịch cùng đóng quân đều tụ tập ở bên nhau, làm trò mọi người mặt, đem danh sách thiêu hủy, sau đó đem nha dịch cùng đóng quân trung sở hữu đầu mục, vô luận lớn nhỏ đều đưa đến dễ huyện.</p>
+<p>Tống Bội Du tính toán rời đi vệ kinh hồi Triệu quốc thời điểm, đem vệ kinh sở hữu thế gia đều mang đi Triệu quốc.</p>
+<p>Trọng dịch hiện giờ đó là chiếm cứ ở vệ kinh cường long, không phải do này đó thế gia nói nửa cái ‘ không ’ tự.</p>
+<p>Tống Bội Du sửa sang lại ra muốn mang đi thế gia danh sách sau, khiến cho phía dưới người trước tiên cấp này đó thế gia thông khí.</p>
+<p>Hắn hy vọng này đó thế gia có thể nhận rõ chính mình địa vị, đừng rời đi vệ kinh khi còn phải cho vệ kinh bá tánh lưu lại không thể diện ấn tượng.</p>
+<p>10 ngày sau, Vĩnh Hòa Đế thánh chỉ từ Hàm Dương khoan thai tới muộn.</p>
+<p>Vĩnh Hòa Đế chính thức đem U Châu chia làm sầm quận, mạo quận cùng ung quận, cũng sửa Vệ Quốc vì vệ quận.</p>
+<p>Mệnh Hoàng thái tử kiêm nhiệm vệ quận quận thủ, với vệ quận trấn an bá tánh, quét sạch chính sự. Chờ vệ quận hoàn toàn an ổn xuống dưới sau, huề an bình vương hồi Hàm Dương.</p>
+<p>Cùng thánh chỉ đồng thời tới vệ kinh, còn có triều đình chọn lựa kỹ càng tiếp nhận Vệ Quốc quan viên.</p>
+<p>Không hề đánh giặc sau, trọng dịch liền khôi phục ngày xưa lười nhác bộ dáng.</p>
+<p>Tuy rằng vệ kinh không có Tống Bội Du nhưỡng rượu ngon, cũng không có hiếm lạ thú vị thoại bản tử, nhưng vệ kinh cũng có rất nhiều bất đồng với U Châu thú vị ngoạn ý nhi, còn nổi danh vì tiểu điều đặc sắc.</p>
+<p>Trọng dịch mỗi ngày nhìn thấy Tống Bội Du bắt đầu bận rộn sau, ngay lập tức không thấy bóng người, trừ bỏ số ít thời gian là đi tìm Mộ Dung Tĩnh, đại đa số thời gian đều là ở vệ kinh các góc xuất quỷ nhập thần, thường xuyên sẽ mang về tới chút thập phần thú vị tiểu ngoạn ý nhi.</p>
+<p>Ngắn ngủn mấy ngày, hắn cùng Tống Bội Du trong phòng cực có Hàm Dương phong cách bố trí, liền dần dần thiên hướng vệ kinh phong cách.</p>
+<p>Thế cho nên tám tháng sau, Vệ Quốc tân một năm cày bừa vụ xuân hoàn toàn kết thúc.</p>
+<p>Tống Bội Du cùng trọng dịch tính toán rời đi vệ kinh, ở Vệ Quốc tuần tra sau, hồi kỳ hóa thành tu chỉnh, sau đó trực tiếp chạy về Hàm Dương thời điểm, chỉ là này đó luyến tiếc vứt tiểu ngoạn ý nhi liền chiếm cứ hai chiếc xe ngựa to.</p>
+<p>Trọng dịch rời đi vệ kinh, hiện giờ vì gọi Xích huyện giờ địa phương, bày ra nguyên bộ Thái tử nghi thức, mặt sau còn đi theo an bình vương thân vương nghi thức.</p>
+<p>Thịnh thản nhiên hoà bình chương lựa chọn lưu tại quận thủ phủ, bọn họ đem thay thế trọng dịch giám sát quận thủ phủ quan viên cùng vệ quận tình huống, tùy thời dùng chỉ có bọn họ biết được phương thức cấp Hàm Dương truyền tin.</p>
+<p>Đứng ở Xích huyện lại thêm cao một mảng lớn trên tường thành, nhìn mênh mông cuồn cuộn đại quân hoàn toàn đi xa, tâm tư từ trước đến nay tục tằng Bình Chương đột nhiên có chút thương cảm.</p>
+<p>Hắn nhỏ giọng nói, “Chờ chúng ta trở lại Hàm Dương thời điểm, điện hạ sẽ sẽ không quên chúng ta?”</p>
+<p>Lần này phân biệt, bọn họ ít nhất muốn ở vệ quận dừng lại ba năm, mới có thể hồi Hàm Dương.</p>
+<p>“Hẳn là......” Thịnh thản nhiên nghiêng đầu suy nghĩ sẽ, không quá xác định nói, “Sẽ đi.”</p>
+<p>Vốn tưởng rằng thịnh thản nhiên do dự lâu như vậy, sẽ cho ra phủ định đáp án Bình Chương tức khắc dở khóc dở cười, liền phiền muộn đều đặt ở sau đầu.</p>
+<p>Thôi, hắn từ nhỏ đi theo trọng dịch bên người, sao có thể không hiểu biết trọng dịch tính tình.</p>
+<p>Hắn cùng thịnh thản nhiên có thể được đến trọng dịch tín nhiệm, thay thế trọng dịch tọa trấn ở quận thủ phủ, đã là thiên đại thù vinh.</p>
+<p>Nếu là không có việc gì phát sinh, toàn bộ Đông Cung tiểu học đường, trọng dịch chỉ sợ cũng chỉ có thể nghĩ đến lên Tống Bội Du.</p>
+<p>Nhớ tới gần nhất nửa năm, trọng dịch cùng Tống Bội Du càng ngày càng lười đến che giấu thân cận, liền nhìn đối phương ánh mắt đều liếc mắt đưa tình phảng phất lộ ra vô số hàm nghĩa bộ dáng, Bình Chương tức khắc run lập cập.</p>
+<p>Hắn đột nhiên cảm thấy bị lưu tại Xích huyện cũng thực hảo.</p>
+<p>Trong lòng nghĩ này đó có không, Bình Chương rốt cuộc đem đáy lòng chỗ sâu trong phiền muộn đều đè ép đi xuống.</p>
+<p>Thẳng đến hoàn toàn nhìn không tới đại quân thân ảnh sau, trước sau đứng ở trên tường thành dùng ngàn dặm kính nhìn phương xa Bình Chương cùng thịnh thản nhiên mới chuẩn bị hạ tường thành.</p>
+<p>Bọn họ mới vừa xoay người, đã bị trước mắt hình ảnh chấn động sững sờ ở tại chỗ.</p>
+<p>Trên đường phố nơi nơi đều là mặc không lên tiếng Vệ Quốc bá tánh, bọn họ tốp năm tốp ba tụ tập ở trong thành đại thụ hạ, tựa hồ tại tiến hành cái gì thần bí lại long trọng nghi thức.</p>
+<p>Bình Chương cùng thịnh thản nhiên cho dù dùng ngàn dặm kính, cũng nhìn không thấy những người này trên mặt thần sắc, lại có thể thấy được các bá tánh trên tay cơ hồ nhận không ra ‘ Chu Tước kỳ ’ cùng một khác mặt hoàn toàn làm người đoán không ra......‘ như ý kỳ ’?</p>
+<p>Các bá tánh giơ hai mặt tiểu kỳ, đem hết toàn lực hướng bọn họ có thể đến, tận khả năng cao nhánh cây thượng trói.</p>
+<p>Tuy rằng cờ xí đơn sơ, hình ảnh quái dị, nhưng thịnh thản nhiên hoà bình chương đều có thể minh bạch, đây là bá tánh ở tự phát tại cấp trọng dịch cùng an bình vương tiễn đưa.</p>
+<p>Bình Chương không tiền đồ sờ soạng khóe mắt, lẩm bẩm câu, “Tính bọn họ có lương tâm.”</p>
+<p>Dứt lời, như là sợ thịnh thản nhiên chê cười hắn dường như, lập tức bước đi hạ tường thành.</p>
+<p>Thịnh thản nhiên lại ở trên tường thành lập một lát, đem mỗi cái chi tiết đều ghi tạc trong lòng.</p>
+<p>Hắn muốn cho đã rời đi người cũng biết, bọn họ trả giá cũng không có uổng phí.</p>
+<p>Ít nhất Xích huyện bá tánh, cảm nhận được bọn họ dốc hết sức lực, hao hết sở hữu tâm tư làm Xích huyện an ổn vất vả, đồng phát tự nội tâm cảm tạ bọn họ trả giá.</p>
+<p>Nếu không phải lý trí thượng ở, thịnh thản nhiên thậm chí tưởng lập tức phái người ra roi thúc ngựa đem đã xuất phát người đều truy hồi tới, tận mắt nhìn thấy xem một màn này.</p>
+<p>Trọng dịch đám người ở Vệ Quốc vòng suốt hai tháng, rốt cuộc ở tháng sáu thời điểm trở lại kỳ hóa thành.</p>
+<p>Từ năm trước đem toàn bộ Vệ Quốc trừ bỏ vệ kinh ở ngoài địa phương đều bắt lấy sau, kỳ hóa thành liền lặng yên không một tiếng động hủy bỏ phong thành, khôi phục ngày xưa vận tác.</p>
+<p>Hàm Dương thúc giục trọng dịch trở về tin một phong tiếp theo một phong, để lại cho Tống Bội Du thời gian không nhiều lắm.</p>
+<p>Cũng may hắn ở kỳ hóa thành chỉ có một kiện quan trọng sự, sẽ không chậm trễ quá nhiều thời gian.</p>
+<p>Tống Bội Du muốn từ kỳ hóa thành bắt đầu xoá nạn mù chữ.</p>
+<p>Triệu giấy lặng yên không một tiếng động xuất hiện ở kỳ hóa thành chỉ đối nội bộ công nhân cùng đóng quân mở ra cửa hàng trung, cùng Triệu giấy cùng xuất hiện, còn có rất nhiều giá rẻ văn phòng tứ bảo.</p>
+<p>Kỳ hóa trong thành đóng quân tạm thời không nói, quản sự cùng đại chưởng quầy, nhiều ít đều nhận thức chút đơn giản tự, ít nhất muốn đủ ghi sổ dùng.</p>
+<p>Hoàn toàn không biết chữ phần lớn là các nhà xưởng công nhân.</p>
+<p>Tống Bội Du đã trước tiên làm người từ Triệu quốc dùng nhiều tiền thỉnh chút hàn môn học sinh, tới giáo kỳ hóa thành người biết chữ cùng đơn giản tính toán.</p>
+<p>Này đó hàn môn học sinh phần lớn tổ tiên đã từng giàu có quá, hoặc là có mặt khác kỳ ngộ, mới có thể có cơ hội đọc sách, nhưng cũng chỉ thế mà thôi.</p>
+<p>Sinh ra hàn môn dưới tình huống, bọn họ tốt nhất đường ra, chính là tiêu phí tuyệt bút tiền bạc, ở huyện nha tranh đoạt cái tiểu quan lại vị trí.</p>
+<p>Trừ phi có kỳ ngộ, hoặc là cùng đại thế gia có liên quan.</p>
+<p>Nếu không này đó xuất thân hàn môn tiểu quan lại, liền tính cẩn cẩn trọng trọng cả đời, cũng vĩnh viễn không có khả năng trở thành thất phẩm trở lên quan viên.</p>
+<p>Tống Bội Du cấp này đó hàn môn tài tử khai nguyệt bạc cũng đủ cao, hơn nữa thỉnh bọn họ danh mục không phải đến kỳ hóa thành xoá nạn mù chữ, mà là đến kỳ hóa thành cấp Thái tử điện hạ làm việc.</p>
+<p>Ở giấy và bút mực, đặc biệt là giấy giá cả cư cao không dưới, cùng hàng xa xỉ vô dị thời đại.</p>
+<p>Đối với này đó hàn môn tài tử tới nói, có thể ở giấy và bút mực tùy tiện dùng dưới tình huống đồng thời cải thiện trong nhà sinh hoạt, danh mục thượng vẫn là vì Thái tử điện hạ làm việc, so ở huyện thành làm bất nhập lưu tiểu quan lại cường gấp trăm lần không ngừng.</p>
+<p>Bởi vậy kỳ hóa thành thực mau liền lại chuyển đến rất nhiều người gia, nam chủ nhân phần lớn ăn mặc tẩy hơi hơi trắng bệch lại thập phần sạch sẽ to rộng áo choàng, cả ngày ở kỳ hóa bên trong thành đi khắp hang cùng ngõ hẻm.</p>
+<p>Tống Bội Du không chuyên môn trừu thời gian đi gặp này đó hàn môn tài tử.</p>
+<p>Hắn làm người mất công đưa bọn họ mang đến kỳ hóa thành, tự nhiên không phải chỉ nghĩ làm cho bọn họ xoá nạn mù chữ.</p>
+<p>Nhưng trước mắt mới thôi, có thể phó chư thực tiễn sự, cũng chỉ có xoá nạn mù chữ.</p>
+<p>Ít nhất trong khoảng thời gian ngắn, Tống Bội Du tuyệt đối sẽ không ngu xuẩn đi khiêu chiến thế gia uy nghiêm, đối cửu phẩm công chính chế dâng lên không nên có ý niệm.</p>
+<p>Hắn có vượt quá thời đại ánh mắt, biết cửu phẩm công chính chế sớm hay muộn đều sẽ bị khoa cử chế thay thế được.</p>
+<p>Nhưng hắn cũng là tiếp thu mười mấy năm thế gia tinh anh giáo dục thế gia tử, Tống Bội Du rất rõ ràng cửu phẩm công chính chế đối thế gia tới nói đại biểu cái gì.</p>
+<p>Nếu hắn dám đối với cửu phẩm công chính phanh lại tay, tất nhiên sẽ đưa tới sở hữu thế gia hung hăng phản công.</p>
+<p>Đến lúc đó đừng nói hắn cùng trọng dịch có thể hay không khiêng được, chỉ sợ Vĩnh Hòa Đế cùng Tống Cẩn Du cũng khiêng không được.</p>
+<p>Trong tương lai còn không thể xác định dưới tình huống, Tống Bội Du chỉ có phòng ngừa chu đáo tích góp kinh nghiệm.</p>
+<p>Làm công nhân nhóm học văn tự cùng tính toán tuy rằng nghe đi lên không thể tưởng tượng, nhưng kỳ hóa thành vốn chính là không giống bình thường địa phương.</p>
+<p>Hơn nữa kỳ hóa thành so sánh với đã có bốn quận nơi Triệu quốc, thành tiểu nhân thiếu, lại là Đông Cung cấm luyến.</p>
+<p>Cho dù có người phát hiện không thích hợp muốn ngăn cản, cũng không qua được Đông Cung này quan.</p>
+<p>Vô luận thỉnh hàn môn tài tử cấp kỳ hóa thành công nhân nhóm xoá nạn mù chữ chuyện này kết quả là tốt là xấu, đều sẽ không thoát ly Tống Bội Du khống chế.</p>
+<p>Sau này nếu là có cơ hội, Tống Bội Du tự nhiên sẽ lại đề bạt này đó hàn môn tài tử.</p>
+<p>Nhưng này có cái tiền đề, những người này ở dạy học trong quá trình có thể trổ hết tài năng.</p>
+<p>Đến lúc đó, Tống Bội Du tự nhiên sẽ nhận thức bọn họ.</p>
+<p>Bởi vì trước tiên chuẩn bị thời gian đủ lâu, ngắn ngủn ba ngày thời gian, công nhân nhóm liền một lần nữa chia ban.</p>
+<p>Mỗi người mỗi ngày nhiều nửa canh giờ đi học thời gian, này nửa canh giờ đi học thời gian xem như giờ công, nếu nghỉ làm, sẽ bị khấu tiền công.</p>
+<p>Mỗi tháng đều sẽ có khảo hạch, như cũ là không đủ tiêu chuẩn không có tiền thưởng, đạt tới đạt tiêu chuẩn, ưu tú, phân biệt đối ứng tiền thưởng.</p>
+<p>Ba tháng sau, như cũ không có đạt tiêu chuẩn quá người hủy bỏ đi học giờ công, sau này những người khác đi học thời điểm, hủy bỏ đi học giờ công người không cần lại đi đi học, bình thường làm công là được.</p>
+<p>Trừ cái này ra, phụ đạo ban còn có đêm khóa, từ giờ Dậu bắt đầu đến giờ Hợi kết thúc, công nhân nhóm có thể tự nguyện tiến đến đi học.</p>
+<p>Kỳ hóa thành mỗi tháng sẽ cho đi học công nhân phát một phần, cũng đủ làm công ngày mỗi ngày một canh giờ đi học yêu cầu giấy và bút mực.</p>
+<p>Muốn đi thượng phụ đạo ban đêm khóa người, giấy và bút mực không đủ thời điểm, cũng chỉ có thể chính mình tiêu tiền từ kỳ hóa thành mua.</p>
+<p>Chính thức bắt đầu đi học sau, Tống Bội Du còn lôi kéo trọng dịch đi bàng thính quá, kết quả cái gì cũng chưa nghe ra tới.</p>
+<p>Làm đã công tác thật nhiều năm người, lại xem học sinh trung học giáo nhà trẻ, Tống Bội Du chỉ cảm thấy càng nghe càng biệt nữu.</p>
+<p>Xử lý tốt kỳ hóa thành xong việc, trọng dịch nghi thức lại lần nữa xuất phát.</p>
+<p>Trừ bỏ thịnh thản nhiên hoà bình chương bị lưu tại Xích huyện quận thủ phủ, Đông Cung mười suất cũng phần lớn lưu tại vệ quận, bọn họ bị tách ra đánh tới vệ quận các huyện quân coi giữ trung.</p>
+<p>Hai vạn Đông Cung mười suất, cuối cùng chỉ có Hách thạch mang theo hai ngàn nhiều người cùng trọng dịch phản hồi Hàm Dương.</p>
+<p>Mộ Dung Tĩnh ở úy huyện thời điểm, cùng trọng dịch phân biệt, hắn muốn đi mạc huyện đóng giữ đến cuối năm, lại hồi Hàm Dương báo cáo công tác.</p>
+<p>Đáng thương Mộ Dung Tĩnh lúc trước mang theo mười vạn đại quân mênh mông cuồn cuộn tới, hiện giờ đi thời điểm, phía sau lại chỉ có hai vạn đại quân.</p>
+<p>Mười vạn mạc huyện đóng quân, trong đó năm vạn đại quân cũng bị đánh tan đến vệ quận các huyện trung.</p>
+<p>Từng bị trọng dịch dẫn theo đấu tranh anh dũng một vạn kỵ binh đã thay hình đổi dạng, từ diều hâu quân biến thành Chu Tước quân.</p>
+<p>Ở Đông Cung mười suất cực độ thiếu người dưới tình huống, trọng dịch không biết như thế nào thuyết phục Mộ Dung Tĩnh, lại từ Mộ Dung Tĩnh thủ hạ mang đi hai vạn bộ binh, bổ sung Đông Cung mười suất.</p>
+<p>Dựa theo quy củ, phàm là có người huề trọng binh đi trước Hàm Dương, đều phải đi chậm quân lấy kỳ đối Hàm Dương tôn trọng.</p>
+<p>Nói trắng ra chính là cảnh cáo mang binh đi Hàm Dương người, đừng làm ra làm người hiểu lầm hành động.</p>
+<p>Vì thế trọng dịch yên tâm thoải mái xem nhẹ Hàm Dương một phong tiếp theo một phong thúc giục hắn trở về tin, trực tiếp cùng đại quân tách ra, mang Tống Bội Du đi quanh thân du ngoạn.</p>
+<p>Trước khi đi, trọng dịch còn đặc biệt dặn dò Hách thạch, muốn nghiêm khắc dựa theo quy củ, ‘ đi chậm quân ’ đến Hàm Dương.</p>
+<p>Muốn đi theo lại bị trọng dịch cự tuyệt Hách thạch khóc không ra nước mắt, sợ hắn đều đến Hàm Dương ngoại trọng dịch còn không có cái bóng dáng, hận không thể mỗi ngày đều mang theo đại quân dừng chân tại chỗ.</p>
+<p>Lữ Kỷ cùng đám người đã vô pháp khuyên can trọng dịch, lại không thể ném xuống trọng dịch về trước Hàm Dương, chỉ có thể lựa chọn cùng trọng dịch cùng nhau du ngoạn.</p>
+<p>Bọn họ không cái kia lá gan truy ở trọng dịch mặt sau, cũng không nghĩ xem càng ngày càng không hề cố kỵ hai người.</p>
+<p>Liền chính mình chế định lộ tuyến, cùng Hách thạch chào hỏi qua sau, liền mang theo người hầu cùng tư vệ tự hành rời đi.</p>
+<p>Đáng thương Hách thạch giống như là đồng thời tay cầm thật nhiều cái hướng tới bất đồng phương hướng xa phi diều, sợ một cái không chú ý, cái nào diều mặt trên dây thừng liền chặt đứt.</p>
+<p>Hắn lại không có biện pháp cấp này đó diều thu tuyến.</p>
+<p>Này đó diều đều có ý nghĩ của chính mình, hoàn toàn không chịu hắn khống chế!</p>
+<p>Tống Bội Du cùng trọng dịch chỉ mang theo Kim Bảo, Ngân Bảo cùng tới phúc, nhẹ xe giản hành tiến vào thanh huyện.</p>
+<p>Vào thành lộ dẫn sự có tới phúc đi nhọc lòng, Tống Bội Du cùng trọng dịch ở trong xe ngựa chờ vào thành chính là.</p>
+<p>Tống Bội Du đã không nhớ rõ từ trước hắn lui tới Hàm Dương cùng kỳ hóa thành chi gian thời điểm, hay không có trải qua thanh huyện, đây là hắn lần đầu tiên hảo hảo xem này tòa huyện thành.</p>
+<p>Trong bất tri bất giác, Triệu quốc đường xi măng càng ngày càng nhiều.</p>
+<p>Năm trước Tống Bội Du từ Hàm Dương chạy tới kỳ hóa thành thời điểm, còn có chút đoạn đường tìm không thấy cùng đường xi măng có thể đi, chỉ có thể đi từ trước cũ nát lại xóc nảy đường xưa.</p>
+<p>Ngắn ngủn một năm nhiều thời giờ qua đi, Tống Bội Du lại từ kỳ hóa thành hồi Hàm Dương, tình huống đã khác nhau rất lớn.</p>
+<p>Trừ bỏ đại quân trước sau có rộng mở san bằng đại lộ có thể đi, Kim Bảo lái xe thời điểm, còn tìm tới rồi từ đại lộ nối thẳng thanh huyện đường xi măng.</p>
+<p>Tống Bội Du một đường xốc xe ngựa mành, cảm thụ ập vào trước mặt kình phong, đã từng say xe vựng đến chỉ có thể nằm đảo hơi tàn ký ức thế nhưng đã trở nên mơ hồ.</p>
+<p>Tiến vào thanh huyện sau, Tống Bội Du đệ nhất cảm thụ là náo nhiệt.</p>
+<p>Bên đường các màu cửa hàng thế nhưng so đã từng vệ kinh đô muốn nhiều.</p>
+<p>Ăn mặc các màu xiêm y làm các màu trang điểm bá tánh tuy rằng không có Xích huyện nhiều, nhưng thanh huyện các bá tánh trên mặt phát ra từ nội tâm giãn ra, lại là Tống Bội Du cực nhỏ ở Xích huyện bá tánh trên mặt nhìn đến cảm xúc.</p>
+<p>Trọng dịch cùng Tống Bội Du xuống xe ngựa, làm Kim Bảo đám người đi trước thuê cái sạch sẽ sạch sẽ sân, bọn họ tắc theo bên đường tiểu mở ra thủy đi phía trước dạo.</p>
+<p>Tới phúc do dự hồi lâu, không cùng Kim Bảo Ngân Bảo cùng nhau rời đi, mà là lựa chọn rất xa đi theo trọng dịch cùng Tống Bội Du phía sau.</p>
+<p>Hắn cũng không phải không có nhãn lực thấy người, nhưng Thái tử điện hạ như vậy có thể mua đồ vật, tổng không thể làm Tống đại nhân xách theo.</p>
+<p>Này đó tiểu quán thượng phần lớn đều là dùng sắc thái tươi đẹp vải vụn ghép nối khâu vá búp bê vải, hoặc là dùng toái ngọc chế tác khuyên tai, đã có rõ ràng hoa ngân nhìn qua lại còn thực tân chảo sắt, làm công thô ráp lại phân lượng thực đủ đồng thau vòng tay.</p>
+<p>Đa dạng chồng chất, có tân có cũ.</p>
+<p>Trọng dịch nhìn đến mới lạ đồ vật liền tưởng mua, còn không có mại chân liền mặt vô biểu tình cầm lấy a bà sạp thượng khờ đầu khờ não hổ bông, dò hỏi nhìn về phía a bà.</p>
+<p>A bà cười tủm tỉm nói, “Đây là con dâu của ta nhàn hạ không có việc gì làm được vật nhỏ, dùng đều là tốt nhất vải dệt, nếu không phải nàng tổng cùng tiệm vải lui tới, chưởng quầy cũng sẽ không đem tốt như vậy vải lẻ để lại cho nàng.”</p>
+<p>Trọng dịch khó được có kiên nhẫn, không bởi vì a bà trước sau nói không đến trọng điểm mà trực tiếp rời đi, ngược lại ngừng ở tại chỗ nghe a bà khen nàng hiểu chuyện cẩn thận con dâu một hồi lâu.</p>
+<p>Ngược lại là a bà phản ứng lại đây sau ngượng ngùng, liên thanh nói, “Người già rồi hồ đồ, thế nhưng không dứt lên, mất công lang quân nhóm không ghét bỏ lão bà tử.”</p>
+<p>“Cái này hổ bông 200 cái đồng tiền, lang quân nhóm lấy về đi cấp tiểu lang quân chơi, nguyên liệu hảo sẽ không bị thương tiểu lang quân kiều nộn làn da, cũng có thể thảo cái trừ tà tránh bệnh cát lợi.” Lão bà tử cười tủm tỉm nhìn về phía trọng dịch cùng Tống Bội Du, trong miệng lời hay liên tiếp không ngừng.</p>
+<p>Tống Bội Du biết a bà hiểu lầm hắn cùng trọng dịch là huynh đệ hoặc là tỷ phu cùng cậu em vợ, mới có thể vẫn luôn cường điệu hổ bông thích hợp tiểu lang quân chơi.</p>
+<p>Tuy rằng không đến mức làm hắn xấu hổ, nhưng Tống Bội Du vẫn là cảm thấy có chút quái dị, liền duỗi tay kéo kéo trọng dịch tay áo, làm trọng dịch nhanh lên trả tiền.</p>
+<p>Hắn từ trước đến nay không thế nào ra cửa, liền tính vì ra tới chơi cố ý thay đổi điệu thấp quần áo, bên hông túi tiền lại là từ Hàm Dương mang ra tới đồ vật, bên trong chỉ có kim ngọc đá quý.</p>
+<p>Trọng dịch lại đang nghe a bà nói sau, thần sắc càng ngày càng nghiêm túc, còn thấp giọng truy vấn một câu, “Thật sự có thể bảo thể nhược tiểu lang quân bình an?”</p>
+<p>Cái này hổ bông nguyên bản là tiệm vải điểm danh muốn đồ vật, cuối cùng khách hàng lại lâm thời sửa miệng, lại từ bỏ.</p>
+<p>Tiệm vải tuy rằng đem hổ bông lui trở về, lại đem hổ bông nguyên liệu tiền cũng trả lại cho a bà con dâu, còn khuyên a bà con dâu đem hổ bông đặt ở tiệm vải gửi bán.</p>
+<p>A bà con dâu lại cảm thấy, lúc trước tiệm vải điểm danh muốn cái này hổ bông thời điểm, chịu cấp 200 tiền đồng tiền công, hiện giờ làm nàng gửi bán lại chỉ chịu cấp 50 tiền đồng, rõ ràng là ở khi dễ nàng.</p>
+<p>Dưới sự tức giận, liền đem hổ bông lại lấy về gia.</p>
+<p>A bà đã liên tục đem cái này hổ bông mang ra tới nửa tháng, gặp được rất nhiều đối hổ bông tâm động người. Những người này nghe được hổ bông muốn 200 cái tiền đồng sau lại đều sắc mặt đại biến, lập tức chạy lấy người.</p>
+<p>Đó là không lập tức rời đi người, cũng đều dùng hết lý do muốn cho nàng tiện nghi chút.</p>
+<p>Nếu là a bà chính mình làm gì đó, nàng đã sớm bán.</p>
+<p>Rốt cuộc hổ bông lưu tại trong tay, vĩnh viễn đều biến không thành tiền bạc.</p>
+<p>Nhưng đây là con dâu tác phẩm đắc ý, còn bởi vậy cùng tiệm vải chưởng quầy sinh ám khí,</p>
+<p>A bà liền cũng nghẹn một hơi, nói cái gì cũng muốn đem hổ bông lấy 200 cái đồng tiền giá cả bán đi, nếu không nàng tình nguyện không bán, cho nàng tiểu tôn tôn lưu trữ.</p>
+<p>Nhìn thấy đầu phố xuất hiện hai tên khí độ phi phàm lang quân sau, a bà liền cảm thấy nàng cơ hội đến, lập tức đem bao ở tầng tầng mềm bố trung tiểu lão hổ lấy ra tới, bày biện ở nhất thấy được vị trí.</p>
+<p>Nhìn qua càng có khí thế lang quân không chỉ có biểu hiện đối hổ bông thực cảm thấy hứng thú, còn một chút cũng chưa cảm thấy quý!</p>
+<p>A bà đã chịu lớn lao cổ vũ, càng thêm ra sức đẩy mạnh tiêu thụ hổ bông.</p>
+<p>Cái gì xu cát trừ tà, bách bệnh toàn tiêu loại này không cần nghĩ lại, đều biết là lời nói dối cát lợi lời nói há mồm liền tới, cuối cùng còn dạy trọng dịch một đoạn lời nói quê mùa.</p>
+<p>Trọng dịch thống khoái mua cái này hổ bông.</p>
+<p>Bởi vì hắn tổng hướng bên ngoài chạy, tùy thân túi tiền nhất thượng tầng đều là hạt đậu vàng, không chờ a bà tìm cân tìm tiền lẻ, trọng dịch cùng Tống Bội Du đã đi xa.</p>
+<p>Dùng các màu vải lẻ khâu vá tiểu lão hổ đã từ trọng dịch trong tay, chuyển dời đến Tống Bội Du trong tay.</p>
+<p>Tống Bội Du biên đi đường, biên cúi đầu cùng khờ đầu khờ não ngốc lão hổ đối diện, mãn đầu óc đều là mới vừa rồi trọng dịch đem tiểu lão hổ giao cho hắn khi, đầy mặt ngu đần đối hắn nói, a bà giáo đến lời nói quê mùa bộ dáng.</p>
+<p>Đó là cha mẹ đối hài tử nhắc mãi lời nói quê mùa, kỳ vọng hài tử có thể vô bệnh vô tai lớn lên, cũng có làm hổ bông làm thế thân, vì hài tử thế bệnh chắn tai ý tứ.</p>
+<p>Trọng dịch đối hắn niệm là mấy cái ý tứ?</p>
+<p>Hắn mới không tin trọng dịch sẽ tin tưởng loại này dân gian nghe đồn.</p>
+<p>Thanh huyện dù sao cũng là ở Triệu quốc cảnh nội, phong tục thượng cùng Hàm Dương không quá lớn khác biệt, trừ bỏ tiểu lão hổ khờ đầu khờ não còn có đặc thù ngụ ý ở có thể hấp dẫn trọng dịch chú ý, ven đường mặt khác vật nhỏ, cũng vô pháp nhập trọng dịch mắt.</p>
+<p>Hai người thực mau liền xuyên qua rộn ràng nhốn nháo đám người, triều thanh huyện trung tâm chỉnh tề cửa hàng đi đến.</p>
+<p>Cửa hàng cửa tiểu nhị có thể so quán ven đường quán chủ đôi mắt tặc nhiều, không chỉ có nhận quần áo nguyên liệu, còn nhận khí chất.</p>
+<p>Tống Bội Du cùng trọng dịch tuy rằng vì du ngoạn chuyên môn thay đổi quần áo, nhưng đầy người quý khí lại như thế nào đều che lấp không được.</p>
+<p>Mới vừa quẹo vào này phố, liền suýt nữa bị chen chúc tới tiểu nhị bao phủ.</p>
+<p>Thời khắc mấu chốt, trọng dịch lạnh băng ánh mắt nổi lên kỳ hiệu.</p>
+<p>Phàm là đối thượng trọng dịch ánh mắt người, không phải cương tại chỗ, chính là theo bản năng lùi lại vài bước, cuối cùng là không hề ý đồ cùng trọng dịch hoặc là Tống Bội Du có tứ chi tiếp xúc.</p>
+<p>“Hai vị lang quân nhìn lạ mặt, chính là từ kỳ hóa thành tới người?” Có phá lệ cơ linh tiểu nhị đứng ở cùng trọng dịch cùng Tống Bội Du ba bước xa vị trí mở miệng, “Nhà của chúng ta đã có ngọc thạch cũng có tốt nhất thêu thùa, nếu lang quân có thời gian, còn có thể định chế thêu dạng, làm tú nương đẩy nhanh tốc độ.”</p>
+<p>Tống Bội Du đột nhiên dâng lên hứng thú, hỏi mở miệng tiểu nhị, “Vì cái gì sẽ cho rằng chúng ta là kỳ hóa thành tới người?”</p>
+<p>Tống Bội Du từ nhỏ ở Lạc Dương lớn lên, sau lại mới tùy Tống Cẩn Du dọn đi Hàm Dương, há mồm lại là lại tiêu chuẩn bất quá tiếng phổ thông, mặc cho ai cũng vô pháp thông qua khẩu âm kết luận hắn là người ở đâu.</p>
+<p>Tiểu nhị thấy Tống Bội Du chịu đáp lời, tức khắc vui mừng khôn xiết, lại thử thăm dò đến gần chút, mới hồi Tống Bội Du nói, “Từ năm kia kỳ hóa xây thành thành sau, chúng ta nơi này nơi khác thương nhân liền so từ trước nhiều không ít. Đại lộ tu chỉnh sau, thương nhân càng là so từ trước thật tốt vài lần. Này đó thương nhân đều khen chúng ta thanh huyện không chỉ có ngọc thạch so địa phương khác hảo, liền tú nương đều so địa phương khác tú nương càng tâm linh thủ xảo.”</p>
+<p>Tiểu nhị nói lời này, còn ý có điều chỉ nhìn về phía Tống Bội Du trong tay hổ bông.</p>
+<p>Bởi vì hắn tuổi còn nhỏ, đầy mặt kiêu ngạo tự đắc nói ra lời này, không những không làm người cảm thấy phiền chán, ngược lại nhìn qua đáng yêu thực.</p>
+<p>Tống Bội Du theo bản năng muốn từ túi tiền đào đường khối cấp tiểu nhị ngọt miệng.</p>
+<p>Không nghĩ tới Tống Bội Du lấy ra dùng giấy dầu bao đường khối, mới vừa triều tiểu nhị vươn tay, ngay cả tay mang đường bị trọng dịch nắm lấy.</p>
+<p>Trọng dịch mặt không đổi sắc từ chính mình túi tiền lấy ra cái hạt đậu vàng cấp tiểu nhị, liền tính Tống Bội Du đem đường xá cho hắn, cũng chặt chẽ nắm Tống Bội Du tay không bỏ.</p>
+<p>Tống Bội Du tức giận phun trọng dịch một chút, thấy tiểu nhị đầy mặt vui mừng, phảng phất căn bản là chưa thấy được hắn cùng trọng dịch giao nắm ở bên nhau tay, liền cũng không cưỡng cầu trọng dịch buông tay.</p>
+<p>Bởi vì tò mò tiểu nhị nói nơi khác thương nhân, Tống Bội Du liền làm tiểu nhị dẫn đường, nói muốn đi tiểu nhị trong tiệm nhìn xem.</p>
+<p>Tiểu nhị nơi cửa hàng ở toàn bộ phố tận cùng bên trong, chỉ là đi ở trên đường, Tống Bội Du liền nhìn đến vài cái có nơi khác khẩu âm thương nhân. Hắn mặt hướng hiền lành, mới vừa rồi trọng dịch ra tay đánh thưởng cũng phá lệ hào phóng, hơn nữa hai người đều lớn lên cảnh đẹp ý vui, có thể làm người bất tri bất giác buông tâm phòng.</p>
+<p>Tống Bội Du dễ như trở bàn tay từ tiểu nhị trong miệng được đến hắn muốn tin tức.</p>
+<p>Tiểu nhị nói thanh huyện ngoại có hai ba cái loại nhỏ ngọc quặng, từ hắn mới vừa ký sự thời điểm, thanh huyện liền lấy sinh sản các loại phẩm chất ngọc thạch nổi danh.</p>
+<p>Nhưng thẳng đến kỳ hóa xây thành thành sau, bọn họ nơi này nơi khác thương nhân mới dần dần nhiều lên.</p>
+<p>Ngắn ngủn hai năm thời gian, ngọc thạch giá cả đã trướng gần như năm lần, lui tới các thương nhân lại càng ngày càng nhiều.</p>
+<p>Còn như vậy đi xuống, bọn họ liền phải học kỳ hóa thành đối ngoại tới thương nhân hạn mua.</p>
+<p>Tiểu nhị trong lòng hướng về Tống Bội Du cùng trọng dịch, còn cố ý dặn dò bọn họ, nếu là bôn ngọc thạch tới, lần này ngàn vạn muốn nhiều mua chút.</p>
+<p>Tống Bội Du cười ứng tiểu nhị nói, cảm khái nói, “Ta nhớ rõ năm đó đi Hoa Sơn khi, tựa hồ ở thanh huyện tạm thời tu chỉnh quá. Khi đó thanh huyện cùng hôm nay thanh huyện thật là kém rất nhiều.”</p>
+<p>Tiểu nhị kiêu ngạo ưỡn ngực, liên thanh nói, “Ta cha mẹ cũng luôn là nói mấy năm nay thanh huyện biến hóa cực đại, bọn họ ở phía nam trên đường bày cái thức ăn tiểu quán, mang theo ta đại ca đại tẩu bận việc, hai tháng thời gian, là có thể kiếm được từ trước nơi nơi làm công một năm mới có thể tránh đến tiền. Còn có tỷ của ta, bởi vì diện mạo đoan chính tay chân lanh lẹ, bị lựa chọn ở huyện thành tốt nhất khách điếm làm công, chuyên môn hầu hạ gia đình giàu có nữ khách, được đến ban thưởng so tiền công còn nhiều.”</p>
+<p>Tống Bội Du cũng bị tiểu nhị tràn ngập nhảy nhót ngữ khí cảm nhiễm, thuận miệng nói, “Ngươi như vậy cơ linh, nghĩ đến cũng là tiền thưởng so tiền công còn nhiều.”</p>
+<p>Tiểu nhị trên mặt hưng phấn tức khắc biến thành thẹn thùng, ngượng ngùng cúi đầu, qua thật lâu sau, mới nhỏ giọng nói, “Nếu có thể ngày ngày gặp phải ngài cùng ngài huynh trưởng như vậy hào phóng lại hảo tính tình Thần Tài, tự nhiên không thể tốt hơn.”</p>
+<p>Tống Bội Du lại lần nữa mỉm cười.</p>
+<p>Lời này cực dễ dàng làm người sinh ra phản cảm, nhưng từ tiểu nhị trong miệng nói ra lại chỉ có thiên chân cùng hướng tới.</p>
+<p>Trọng dịch nghiêng đầu nhìn mắt Tống Bội Du khóe miệng cười, cũng đi theo cong lên khóe miệng, trực tiếp đem bên hông túi tiền ném cho tiểu nhị.</p>
+<p>Tiểu nhị luống cuống tay chân tiếp nhận bao lì xì, hưng phấn mặt đều đỏ.</p>
+<p>Hắn còn không biết túi tiền có cái gì, vừa rồi trọng dịch thưởng hắn hạt đậu vàng tốc độ quá nhanh, hắn căn bản là không phát hiện hạt đậu vàng là đến từ nào.</p>
+<p>Chỉ là túi tiền dùng liêu cùng tinh mỹ làm công, liền cũng đủ tiểu nhị hưng phấn.</p>
+<p>Hắn nhịn xuống muốn mở ra túi tiền nhìn xem ý tưởng, đem túi tiền thật cẩn thận cất vào cổ tay áo, tiếp tục cấp Tống Bội Du cùng trọng dịch dẫn đường.</p>
+<p>Chờ tới rồi tiểu nhị nơi cửa hàng, Tống Bội Du đã từ tiểu nhị khẩu biết được thanh huyện sở hữu biến hóa.</p>
+<p>Đây là có thể phục khắc biến hóa.</p>
+<p>Hôm nay là phát sinh ở thanh huyện, ngày mai liền có thể là phát sinh ở Triệu quốc mặt khác huyện trấn.</p>
+<p>Tóm lại nửa câu lời nói, nếu muốn phú, nhiều tu lộ.</p>
+<p>Đương vận chuyển phí tổn vô hạn hạ thấp sau, không chỉ có người mua tiết kiệm được đại lượng tiền tài, bán gia cũng có thể đi theo nếm đến ngon ngọt.</p>
+<p>Chuyên môn đi kỳ hóa thành phú thương, mua xong đồ vật sau, đoàn xe thượng còn có rảnh rỗi địa phương dưới tình huống, đại bộ phận người đều nguyện ý theo lưu li lộ chạy tới Triệu quốc, thuận tiện mua chút Triệu quốc đặc sản.</p>
+<p>Tống Bội Du thực vừa lòng ở tiểu nhị nơi này được đến tin tức, liền tưởng thuận tiện ở trong tiệm mua điểm đồ vật.</p>
+<p>Đáng tiếc thanh huyện tuy rằng lấy ngọc thạch nổi danh, chân chính thứ tốt lại sẽ không tại đây loại bên đường cửa hàng nhỏ xuất hiện, Tống Bội Du lại là vô dụng quá kém một chút đồ vật, nhìn một vòng, căn bản là chọn không ra.</p>
+<p>Tiểu nhị đã thừa dịp Tống Bội Du ở chưởng quầy kia xem đồ vật thời điểm, lặng lẽ trốn đi đi coi trọng dịch cho hắn túi tiền đều có cái gì.</p>
+<p>Bởi vì hắn diện mạo ngoan ngoãn mồm mép nhanh nhẹn, xác thật như Tống Bội Du trêu ghẹo như vậy, tiền thưởng so tiền công còn nhiều, từ trước liền gặp được quá phú thương đem túi tiền thưởng cho hắn, túi tiền còn có bạc lỏa tử tình huống.</p>
+<p>Hắn thậm chí gặp được quá một lần, túi tiền trang ba viên hạt dưa vàng chuyện tốt.</p>
+<p>Tiểu nhị đã sớm nặn ra tới, túi tiền đều là hạt châu hình dạng, bởi vậy mở ra túi tiền sau, thấy bên trong hạt đậu vàng khi, tiểu nhị cũng không cảm thấy ngoài ý muốn.</p>
+<p>Quả nhiên là cực đại phương khách nhân, lấy túi tiền trọng lượng, này đó hạt đậu vàng thêm lên ít nhất phải có ba lượng trọng, tương đương với hắn nửa năm tiền công.</p>
+<p>Liền ở tiểu nhị tính toán đem túi tiền phong lên thời điểm, đột nhiên mắt sắc nhìn đến một mạt kim sắc.</p>
+<p>Tiểu nhị tâm hung hăng nhảy hạ, thật cẩn thận đem hạt đậu vàng trảo ra tới chút.</p>
+<p>Hạt đậu vàng phía dưới còn có hạt đậu vàng!</p>
+<p>Tiểu nhị khắc chế muốn tìm một chỗ số tiền thưởng ý tưởng, chưởng quầy nhóm giống nhau đều sẽ không quản bọn họ này đó tiểu nhị từ khách nhân kia được đến tiền thưởng.</p>
+<p>Nhưng này có cái tiền đề, chính là tuyệt đối không thể làm chưởng quầy nhóm phát hiện.</p>
+<p>Nếu vận khí không hảo bị chưởng quầy nhóm phát hiện, chưởng quầy nhóm tất cả đều lấy đi là theo lý thường hẳn là, lưu lại một nửa cho bọn hắn là thiên đại ân tình.</p>
+<p>Tiểu nhị run rẩy tay đem đã trảo ra tới vàng bạc cây đậu thật cẩn thận thả lại đi, kích động dưới, đem túi tiền niết biến hình, lộ ra hạt đậu vàng phía dưới trong sáng màu đỏ.</p>
+<p>Đây là...... Hồng bảo thạch?</p>
+<p>Tiểu nhị đầu óc trống rỗng.</p>
+<p>Hắn như thế nào ban ngày ban mặt liền bắt đầu nằm mơ?</p>
+<p>‘ bang ’</p>
+<p>Đau!</p>
+<p>Tiểu nhị đem túi tiền chặt chẽ cột vào trước ngực, trở lại phía trước, hạ quyết tâm phải hảo hảo chiêu đãi Thần Tài, ít nhất muốn cho Thần Tài ở cửa hàng thời điểm, trước sau bảo trì hảo tâm tình.</p>
+<p>Phát hiện Tống Bội Du đối chưởng quầy lấy ra đồ vật đều không hài lòng, trọng dịch chỉ là an tĩnh nhìn Tống Bội Du, căn bản là không quan tâm chưởng quầy lấy ra đồ vật sau. Tiểu nhị hung hăng cắn chặt răng, chạy chậm đi mặt sau thỉnh đại chưởng quầy.</p>
+<p>Ra tay như vậy rộng rãi Thần Tài, nên cho bọn hắn xem trấn điếm chi bảo, còn lại đồ vật đều là ô uế Thần Tài mắt.</p>
+<p>Liền ở Tống Bội Du hoàn toàn thất vọng, tính toán chạy lấy người thời điểm, cửa hàng đại chưởng quầy đột nhiên xuất hiện.</p>
+<p>Đại chưởng quầy hỏi trước Tống Bội Du là từ đâu ra người.</p>
+<p>Tống Bội Du nói là Hàm Dương người, có việc ra ngoài, đang chuẩn bị hồi Hàm Dương.</p>
+<p>Nhìn ra đại chưởng quầy tựa hồ là muốn cho hắn lấy chân chính thứ tốt, lại có chút do dự ý tứ, Tống Bội Du liền đem quạt xếp thượng phiến trụy cấp đại chưởng quầy xem.</p>
+<p>Phiến trụy nhìn như bình thường, lại có đặc thù hoa văn.</p>
+<p>Chỉ có cùng kỳ hóa thành thành công giao dịch hai mươi vạn lượng bạc trắng ba lần trở lên, thả danh dự tốt đẹp thương nhân, mới có thể đạt được mang theo loại này hoa văn mặt dây.</p>
+<p>Đại chưởng quầy lập tức băn khoăn toàn tiêu, đem Tống Bội Du cùng trọng dịch dẫn đi cách gian, thấp giọng tạ lỗi sau, tự mình đi phủng ba cái hộp trở về.</p>
+<p>Đệ một cái hộp mở ra, là cái dương chi ngọc điêu chế Tống Tử Quan Âm, vô luận là ngọc liêu vẫn là làm công đều không thể bắt bẻ, liền tính là ở duyệt bảo vô số Tống Bội Du trong mắt, cũng có thể coi như trân phẩm.</p>
+<p>Tống Bội Du gật gật đầu, đem quạt xếp điểm ở trên bàn chỗ trống vị trí, “Trước lưu lại, chờ trong nhà gã sai vặt đuổi theo, làm hắn cho ngươi trả tiền.”</p>
+<p>Tuy rằng hắn không dùng được, nhưng thắng ở ngụ ý hảo cũng có thể lấy đến ra tay, là cái không làm lỗi lễ vật.</p>
+<p>Đại chưởng quầy không nghĩ tới Tống Bội Du thế nhưng như thế thống khoái, thậm chí liền giới đều không hỏi, tức khắc đại hỉ.</p>
+<p>Hắn thật cẩn thận đem Tống Tử Quan Âm thả lại trong rương sau, mới lại đi khai cái thứ hai cái rương.</p>
+<p>Cái thứ hai trong rương là cái so mười cân trọng lạnh dưa còn đại đào mừng thọ, chưa bao giờ gặp qua đế vương lục quả đào Tống Bội Du đương trường cười ra tiếng tới.</p>
+<p>Đại chưởng quầy giải thích nói, “Đơn từ nguyên liệu đi lên giảng, này khối ngọc liêu giá trị là mới vừa rồi kia tòa Tống Tử Quan Âm vài lần. Chúng ta nơi này không có dám động này khối nguyên liệu thợ thủ công, chủ tử cũng không cam lòng bị...... Biết này khối nguyên liệu tồn tại, liền chỉ làm thợ thủ công thoáng mài giũa, liền đặt ở bên này nhà kho lạc hôi.”</p>
+<p>Tống Bội Du minh bạch, là sợ bị thanh huyện thế gia biết sau cường ‘ mua ’.</p>
+<p>Hắn lấy phiến che miệng lại ngăn không được đuôi mắt như cũ tồn tại ý cười, “Ngươi khai cái giới.”</p>
+<p>Đại chưởng quầy nói không sai, này khối phỉ thúy nguyên liệu xác thật hơn xa dương chi ngọc Tống Tử Quan Âm.</p>
+<p>Chỉ cần thợ thủ công không ra đại sai, vô luận là làm thành đồ trang sức vẫn là ngọc bội cái chặn giấy, đều có nhiều thế hệ truyền thừa giá trị.</p>
+<p>Đại chưởng quầy thật cẩn thận nhìn Tống Bội Du, thấp giọng nói, “500 lượng hoàng kim, nếu không phải chủ tử muốn kịp thời rời tay, tuyệt đối sẽ không có như vậy thấp giá cả.”</p>
+<p>Tống Bội Du biết đại chưởng quầy nói không sai, hắn trong lòng dự định giá là 550 hai hoàng kim, 600 lượng hoàng kim cũng có thể tiếp thu, bởi vậy một chút cũng không do dự.</p>
+<p>“Cùng Tống Tử Quan Âm đặt ở cùng nhau, quay đầu lại làm nhà ta gã sai vặt cùng ngươi thương nghị như thế nào trả tiền.”</p>
+<p>Đại chưởng quầy mắt thường có thể thấy được nhẹ nhàng thở ra, liên quan trên mặt tươi cười đều rõ ràng rất nhiều, nhìn về phía cái thứ ba hộp gỗ sau, trên mặt lại xuất hiện rõ ràng chần chờ.</p>
+<p>“Xin hỏi các ngươi......” Đại chưởng quầy khó xử nhìn về phía Tống Bội Du cùng trọng dịch, nhỏ giọng nói, “Chính là khế huynh đệ?”</p>
+<p>Tống Bội Du theo bản năng lui về phía sau nửa bước, vừa lúc đánh vào trọng dịch trên người.</p>
+<p>Hắn nghe thấy trọng dịch cơ hồ là ở bên tai hắn vang lên thanh âm.</p>
+<p>“Cái gì là khế huynh đệ?”</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong87.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong89.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "ta-o-loan-the-lam-quyen-than";
+const NOVEL_TITLE = "Ta ở loạn thế làm quyền thần";
+const CHAPTER_TITLE = "Chương 88, ba hợp một";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

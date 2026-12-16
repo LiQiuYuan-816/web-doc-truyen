@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chương 154</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        Ta ở cổ đại làm nghiên cứu khoa học ( hệ thống )
+      </h1>
+      <div class="novel-meta">
+        <span>Chương 154</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong153.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong155.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Hôm nay sáng sớm, trời còn chưa sáng thời điểm, Chu Tước đường cái phụ cận ngõ nhỏ khách điếm liền có động tĩnh.</p>
+<p>Đèn một trản trản sáng lên, mơ hồ có thể nghe được bận rộn tiếng bước chân. Như là ở thi đấu giống nhau, mấy nhà thương đội cửa phòng gần như cùng gian mở ra, mặc chỉnh tề bọn tiểu nhị huấn luyện có tố mà chạy tới hậu viện, đem phía trước dùng tấm bạt đậy hàng cái tốt xe ngựa đuổi ra tới, xếp hàng tập kết siêu Chu Tước đường cái đi.</p>
+<p>Dọc theo đường đi, lại có không ít đoàn xe gia nhập. Tiếng vó ngựa lộc cộc, đạp ở Định An thành một lần nữa quy hoạch đường cái thượng, đã trở thành trong thành bá tánh dần dần thói quen tiết tấu.</p>
+<p>Từ nam chí bắc bất đồng bộ dạng cùng quần áo, lẫn nhau gian gặp được hiểu biết còn sẽ chào hỏi một cái, nhưng mục đích địa lại chỉ có một cái, Chu Tước đường cái cuối kia gia “Ninh thôn xưởng”.</p>
+<p>“Trương lão bản, hôm nay tới sớm a.”</p>
+<p>Một cái đầu đội nỉ mũ phương bắc làm buôn bán thao lược đông cứng mà Định An tiếng phổ thông, cười ha hả mà cùng mặt khác một vị nam địa thương nhân vấn an.</p>
+<p>“Không còn sớm không được a Surrey thôn, lần trước chính là tới chậm, kết quả làm cái loại tiểu nhân này đoạt tiên cơ, đáng tiếc ta như vậy nhiều hảo hạt kê, đều ngay tại chỗ bán Bạch Hổ phố mễ hành.”</p>
+<p>Nam địa thương nhân vẻ mặt oán giận. Hắn nhìn nhìn vài bước xa ngoại người Hồ làm buôn bán, ánh mắt lược cảnh giác.</p>
+<p>“Ta nói Surrey thôn ngươi sao lại tới nữa, lần trước nghe nói ngươi làm đến không ít ngạnh hóa, nhanh như vậy liền ra tay?”</p>
+<p>“Ra tay còn không mau?”</p>
+<p>Surrey thôn giảo hoạt mà cười, duỗi tay chỉ chỉ mặt bắc.</p>
+<p>“Cũng có nữ nhân a, cái nào nữ nhân không thích quần áo? Không thích hoa tạo?”</p>
+<p>“Huống chi này Tây Hải lại đây vải bông lại tế lại mềm, ở thảo nguyên thượng có thể so tơ lụa thực dụng đâu!”</p>
+<p>Thương nhân đều là du tẩu các nơi, nam địa thương nhân đối mặt bắc người yêu thích cũng có điều biết được, đảo cũng không cảm thấy ngạc nhiên.</p>
+<p>Đến nỗi lẫn nhau trận doanh cùng lập trường, vậy càng chưa nói tới. Trên thương trường chỉ nói chuyện làm ăn, từ nam chí bắc nơi nào không phải kiếm tiền? Nói không chừng về sau còn có dùng được đối phương cơ hội đâu.</p>
+<p>“Vậy ngươi chính là đại kiếm một bút lạp.”</p>
+<p>Nam địa thương nhân hơi mang toan khí mà nói.</p>
+<p>Hắn phía trước còn không có đem này vải bông đương hồi sự, rốt cuộc nam địa từ xưa đó là dệt trọng trấn, không thiếu ti ma. Này Tây Hải thương nhân buôn lại đây bố, kia còn có thể có nam địa tơ lụa trân quý hoa lệ?</p>
+<p>Này đây lần đầu tiên vải bông đưa ra thị trường, hắn tuy rằng cũng quan vọng một chút, nhưng cũng không có xuống tay tâm tư, còn nói xấu sau lưng cái kia bao hạ sở hữu vải vóc đại ngốc tử.</p>
+<p>Kết quả không bao lâu, Đỉnh Phong Thành bên kia liền truyền đến tin tức.</p>
+<p>Nguyên lai kia đại ngốc tử là Xiển Ninh Bành gia đại quản sự, Bành gia tam nương tử bởi vì hiến bố có công, bị Đỉnh Phong Thành Quang Thống đế ( Đông Sơn vương ) phong làm Lương phi!</p>
+<p>Hiến bố hiến bố, hiến còn có thể là cái gì bố?!</p>
+<p>Phía trước nghe nói có người cấp Quang Thống đế dâng lên trân quý gấm tơ lụa, bị chính thống đế một đốn đau mắng, ngôn nói nghịch loạn chưa bình núi sông không còn nữa, còn dám can đảm lấy hào hoa xa xỉ chi vật mê hoặc đế vương, ý đồng mưu phản!</p>
+<p>Vì thế kia xui xẻo tiểu tử đương trường hạ ngục, trong nhà tài sản toàn bộ sao không sung công, trong nhà thân thích lưu đày sung quân, to như vậy gia liền tan.</p>
+<p>Máu chảy đầm đìa ví dụ liền bãi ở trước mắt, Xiển Ninh Bành gia tất không có khả năng giẫm lên vết xe đổ.</p>
+<p>Tơ lụa quý trọng, vải bố lại thật sự lấy không ra tay, sau lại Bành gia chủ dâng lên đi chính là này “Tây Hải vải mịn”.</p>
+<p>Nghe nói trong cung Bành tam nương tử dùng Tây Hải bố cho bệ hạ làm một bộ trung y. Tây Hải bố đồ tế nhuyễn thoải mái, Bành tam nương tử lại thượng tấu này bố giá cả vừa phải, giản dị thực dụng, Quang Thống đế đại gia tán thưởng.</p>
+<p>Bệ hạ chính miệng tán quá đồ vật, phía dưới người nào có không noi theo!? Vì thế ở đại quận lập tức nhấc lên một hồi truy phủng Tây Hải bố gió lốc.</p>
+<p>Xuân phong đắc ý Bành gia chủ sợ người khác đoạt hắn nổi bật, vội vàng mệnh lệnh quản sự lại đến Định An thành mua bố, kết quả lúc này đây quản sự tay không mà về, trở về mắng to Tây Hải thương nhân không đạo nghĩa, nói vải mịn trướng giới.</p>
+<p>Trướng giới cũng đến mua! Lương phi phân vị đều cho Bành gia tiểu nương tử, làm hoàng thân có thể nào cho bệ hạ không mặt mũi?!</p>
+<p>Vì thế Bành gia chịu đựng đau mình, nghiến răng nghiến lợi móc tiền mua bố. Cũng may Xiển Ninh thành giàu có, nhất thời nửa khắc đảo cũng chống đỡ đến khởi hắn phùng má giả làm người mập.</p>
+<p>Ha hả, trướng giới.</p>
+<p>Thương nhân nhóm ngầm đều cười lạnh. Bọn họ đối này bộ lý do thoái thác quá quen thuộc, cái gì trướng giới, rõ ràng chính là kia lão tiểu tử lừa gạt chủ gia, đem Tây Hải vải mịn nói được không lắm đáng giá, kết quả hiện tại giấu không được, không thể không cho chính mình tìm dưới bậc thang!</p>
+<p>Bất quá bọn họ cũng rất tò mò, này bố giá cả tuy rằng khoảng cách tơ lụa còn kém một ít, nhưng so bình thường vải bố đáng quý không ít. Kia Bành gia quản sự rốt cuộc là như thế nào giải thích hoa đi ra ngoài những cái đó tiền bạc, chẳng lẽ nơi này còn có cái gì miêu nị?</p>
+<p>Có hay không miêu nị không quan trọng, dù sao Tây Hải vải mịn thanh danh mà đánh ra.</p>
+<p>Hiện tại thiên hạ đều biết này bố giá cả vừa phải, tính chất tinh mịn, là nhất đẳng nhất thực dụng thứ tốt. Chỉ là vải mịn giá cả hạ không tới, này đây đương kia người Hồ quản sự nói muốn làm chút gạo thóc buôn hồi Tây Hải thời điểm, thật nhiều thương nhân đều linh cơ vừa động.</p>
+<p>Tiền bạc giáng xuống không tới, nhưng dùng gạo thóc đổi là có thể khống chế phí tổn nha! Vùng biên cương vốn là lương giới cao, người Hồ chưởng quầy lại chỉ biết giá bán không biết tiến giới, kia nơi này có thể thao tác không gian liền lớn.</p>
+<p>Phải biết, lương buôn đến biên thành, giá cả ít nhất đã phiên một phen, càng đừng nói bán lương mễ hành còn muốn kiếm tiền đâu!</p>
+<p>Trong lúc nhất thời, dùng gạo thóc đổi vải mịn cái này con đường, đi qua hàng năm lui tới ở Chu Tước đường cái hoàng ngưu (bọn đầu cơ) trong miệng truyền ra, nhanh chóng ở thương nhân trung tùy ý len lỏi.</p>
+<p>Trước mắt cái này người Hồ thương nhân đó là chiếm trước đệ nhất khẩu thịt tiên cơ, thừa dịp đại gia còn ở quan vọng tin tức thời điểm trực tiếp xuống tay, thuận lợi từ người Hồ chưởng quầy trong tay đổi được một xe vải mịn!</p>
+<p>Hắn dùng chính là ngô, là bắc địa nhất thường thấy lương thực, năm trước ngô sản lượng cao, giá cả vẫn luôn thực vững vàng. Tuy rằng hồ thương đổi bố lương lượng không ít, nhưng tổng thể tính xuống dưới vẫn là so trực tiếp đào tiền bạc có lời rất nhiều.</p>
+<p>“Lần này chính là không dễ dàng, lão ca.”</p>
+<p>Người Hồ làm buôn bán đè thấp thanh âm, đối nam địa thương nhân nhỏ giọng nói thầm nói.</p>
+<p>“Bành gia cái kia lần này kéo không ít gạo lại đây, nhìn dáng vẻ là muốn đại làm một hồi.”</p>
+<p>“Ca ngươi biết đến, kia Xiển Ninh gạo thiên hạ nổi tiếng, người Hồ chưởng quầy nàng cũng biết hàng a!”</p>
+<p>“Này đây lần này vải mịn ta liền không nghĩ, nhìn xem có thể hay không nhặt điểm khác người dư lại, cũng liền cảm thấy mỹ mãn.”</p>
+<p>Nghe hắn nói như vậy, nam địa thương nhân sắc mặt trở nên thật không tốt.</p>
+<p>Hắn cũng là bôn vải mịn tới, tới phía trước thu không ít gạo thóc, tự giác làm vạn toàn chuẩn bị.</p>
+<p>Chính là trăm triệu không nghĩ tới, lần này thế nhưng tới Xiển Ninh Bành gia cái này cường địch! Hắn một giới thương nhân, tự nhiên so không được Bành gia tài đại khí thô, xem ra lần này vải mịn là không cần suy nghĩ.</p>
+<p>“Vậy ngươi có gì mục tiêu không? Hoa tạo cùng quân tử hộp càng không dễ dàng lấy hóa a!”</p>
+<p>Nam địa thương nhân đuổi theo làm buôn bán hỏi, tưởng từ trong miệng hắn cạy ra điểm hữu dụng tin tức ra tới.</p>
+<p>Đáng tiếc đối phương cũng không phải ngốc tử, có tình báo đâu có thể nào cùng đối thủ cạnh tranh nói, hi hi ha ha vòng tới vòng lui, chính là một chút đứng đắn lời nói cũng chưa thổ lộ.</p>
+<p>Nam địa thương nhân trong lòng sốt ruột, lấy cớ đi ăn cái cơm sáng, hạ bộ quẹo vào một nhà canh bánh cửa hàng.</p>
+<p>Hắn mướn hoàng ngưu (bọn đầu cơ) đang ở này chờ, thấy chủ gia tới, vội vàng đón đi lên.</p>
+<p>“Chưởng quầy, ngài đã tới.”</p>
+<p>“Ta có việc hỏi ngươi.”</p>
+<p>Nam địa thương nhân xả hoàng ngưu (bọn đầu cơ) lại đây.</p>
+<p>“Nghe nói lần này Xiển Ninh Bành gia người tới?”</p>
+<p>Hoàng ngưu (bọn đầu cơ) sửng sốt, sau đó gật gật đầu.</p>
+<p>“Chưởng quầy thu được tin tức?”</p>
+<p>“Ngươi biết?”</p>
+<p>Nam địa thương nhân cười lạnh.</p>
+<p>“Vì sao không báo cho với ta?”</p>
+<p>“Tiểu nhân cũng là đêm qua mới nghe được.”</p>
+<p>Hoàng ngưu (bọn đầu cơ) vẻ mặt ủy khuất.</p>
+<p>“Đêm qua đuổi ở cửa thành lạc khóa đi tới tới, đem cửa thành Hồ đại ca cùng tiểu nhân nói, bọn họ kéo không ít gạo thóc vào thành.”</p>
+<p>“Kia làm sao bây giờ? Ngươi này tin tức cũng đã quá muộn, lão gia ta một chút chuẩn bị đều không có! Mắt thấy một lát liền muốn khai hóa, lần này tám phần lại muốn ngay tại chỗ bán lương!”</p>
+<p>Nam thương nghiến răng nghiến lợi, hắn giương mắt nhìn nhìn hoàng ngưu (bọn đầu cơ).</p>
+<p>“Ngươi không phải hoà giải người Hồ chưởng quầy có bạn cũ sao? Ngươi liền đi nói giúp nói giúp, ta liền không được Bành gia người còn có thể bắt tay duỗi đến Định An thành!”</p>
+<p>“Nói giúp bất quá, lão gia.”</p>
+<p>Hoàng ngưu (bọn đầu cơ) vẻ mặt đau khổ nói.</p>
+<p>“Tiểu nhân cũng không nghĩ tới đại quận bên kia như vậy coi trọng vải mịn, Hồ đại ca trộm cấp tiểu nhân thổ lộ quá, nói Bành gia kia quản sự rất có năng lượng, cùng người Hồ chưởng quầy quan hệ cũng không bình thường, chúng ta sợ là tranh bất quá.”</p>
+<p>Vừa nghe lời này, nam thương tức khắc nổi giận. Hắn duỗi chân đá hoàng ngưu (bọn đầu cơ) một cái té ngã.</p>
+<p>“Kia ta dưỡng ngươi gì dùng?!”</p>
+<p>“Lần này tiền thuê, ngươi đừng nghĩ muốn!”</p>
+<p>Vừa nghe nói không trả tiền, hoàng ngưu (bọn đầu cơ) lập tức sốt ruột.</p>
+<p>“Không không không! Lão gia ngài đừng nóng vội! Ta…… Ta nghĩ cách! Ta nghĩ cách! Ta…… Ta…… Ta có thể tìm được phương pháp!”</p>
+<p>Hắn đè thấp thanh âm, cùng nam thương thì thầm nói.</p>
+<p>“Ta có bên trong tin tức, nghe nói lần này Tây Hải thương đội sẽ vận tới mới mẻ hóa, lão gia nếu có thể ăn xong, thu lợi chưa chắc so với kia Tây Hải bố thiếu.”</p>
+<p>“Mới mẻ hóa?”</p>
+<p>Nam thương chau mày.</p>
+<p>“Cái gì thực phẩm tươi sống? Ngươi cấp lão gia nói đến nghe một chút?”</p>
+<p>Hoàng ngưu (bọn đầu cơ) nghĩ nghĩ, càng thêm đè thấp thanh âm.</p>
+<p>“Nghe nói…… Nghe nói là bạc kính a.”</p>
+<p>Bạc kính?</p>
+<p>Nam thương nghĩ nghĩ, cảm thấy này thật là cái hiếm lạ ngoạn ý.</p>
+<p>Đương thời gương phần lớn là đồng ma, bạc cũng có thể tạo kính?</p>
+<p>Trong lòng nghĩ như vậy, miệng lại còn muốn ghét bỏ một phen.</p>
+<p>“Gương có gì hiếm lạ, lão gia trong nhà liền có gương đồng, sao có thể cùng kia vải mịn so?”</p>
+<p>“Không không không, không giống nhau.”</p>
+<p>Hoàng ngưu (bọn đầu cơ) liều mạng lắc đầu.</p>
+<p>Hắn do dự nửa ngày, cuối cùng cắn răng một cái.</p>
+<p>“Chưởng quầy nếu là tin đến ta, liền theo ta đi một chỗ địa phương, liền có thể chính mắt kiến thức một chút này bạc kính bộ dáng!”</p>
+<p>“Chỉ là cứ như vậy, này gương đổi giới liền phải cao chút, rốt cuộc khơi thông quan hệ còn cần tiền bạc……”</p>
+<p>Nghe hắn nói như vậy, nam thương cũng có chút do dự.</p>
+<p>Không đơn giản là tiền sự. Hắn này phê hóa là kinh thành bên kia quý nhân muốn, Đỉnh Phong Thành đều có bố, kia kinh thành có thể nào khuyết thiếu?</p>
+<p>Trách chỉ trách chính mình khinh địch, cho rằng đối thủ chỉ có làm buôn bán loại này nhà nghèo, chuẩn bị chiến tranh không chu toàn.</p>
+<p>Nhưng lời này nếu là truyền quay lại kinh thành, kia hắn cũng ăn không hết gói đem đi, hiện giờ chỉ có thể tìm lối tắt, nhìn xem có thể hay không làm lại hóa thượng bù.</p>
+<p>Khẽ cắn răng, vỗ đùi.</p>
+<p>“Thôi, liền lại tin ngươi một lần, mang ta tiến đến vừa thấy!”</p>
+<p>“Được rồi.”</p>
+<p>Hoàng ngưu (bọn đầu cơ) một phách bàn tay, dẫn nam thương bảy vặn tám quải, vào một cái hẹp hòi hẻm nhỏ.</p>
+<p>Hắn đi đến một chỗ sơn đen trước cửa gõ tam hạ, môn thực mau bị mở ra, lộ ra một trương mặt vuông dài.</p>
+<p>“Tam ca, ta mang cái chưởng quầy lại đây xem hóa.”</p>
+<p>Hoàng ngưu (bọn đầu cơ) cười mỉa nói.</p>
+<p>Kia mặt vuông dài nhìn chằm chằm hai người nhìn trong chốc lát, nghiêng người đem người làm vào nhà. Viện này thập phần chật chội, phòng ở cũng rách tung toé, vừa thấy liền không giống có thể ở lại người bộ dáng.</p>
+<p>“Xem bạc kính?”</p>
+<p>Kia mặt vuông dài lạnh giọng hỏi.</p>
+<p>Nam thương gật đầu.</p>
+<p>Không biết vì cái gì, hắn tổng cảm thấy này mặt vuông dài có điểm quái. Tuy rằng hắn ăn mặc việc xiêm y, nhưng cả người đều có loại túc sát cảm giác áp bách, rất giống trên chiến trường gặp qua huyết khí binh sĩ.</p>
+<p>Nhưng hắn không dám hỏi.</p>
+<p>Hắn chỉ là cái thương nhân, nào quản được này đó môn đạo liên kết trung nhân vật, xem hóa là chính chương.</p>
+<p>Cũng may hoàng ngưu (bọn đầu cơ) cũng không lừa hắn, kia mặt vuông dài thực mau lấy ra một cái hộp gỗ.</p>
+<p>“Tây Hải bên kia hóa, mua không mua được đến mặc kệ, nhưng khai ta này hộp xem hóa muốn tam thạch hạt kê, như thế nào?”</p>
+<p>Có điểm quý, rốt cuộc chính là liếc mắt một cái sự.</p>
+<p>Nhưng nam thương lại không do dự. Tiểu tử này có thể trước tiên bắt được Tây Hải hàng mới, kia tất nhiên ở thương đội bên trong là có phương pháp, này tam thạch hạt kê bất quá chính là tiền mãi lộ, đến hoa.</p>
+<p>“Thành.”</p>
+<p>Nam thương từ trong lòng sờ ra một quả mộc bài.</p>
+<p>“Đây là Định An thành chương nhớ mễ phường nhận hàng bài, bằng này có thể đề một thạch thóc.”</p>
+<p>Hắn đếm tam cái ra tới, thống khoái mà đưa tới mặt vuông dài trong tay.</p>
+<p>“Còn thỉnh tiểu huynh đệ chiếu cố.”</p>
+<p>Biết điều như vậy, mặt vuông dài tỏ vẻ thực vừa lòng. Đem mộc bài thu vào trong lòng ngực, sau đó mở ra hộp gỗ.</p>
+<p>Ngay sau đó, nam thương hô hấp đều đình trệ!</p>
+<p>Này này này này này này này! Này thiên hạ thế nhưng còn có như vậy thần kỳ gương! Thủy tinh khảm bạc mặt, quang giám khả nhân, bằng phẳng rộng rãi trong sáng, quả thực…… Quả thực……</p>
+<p>Nam thương không biết nên dùng nói cái gì tới biểu đạt tâm tình của mình. Giờ này khắc này hắn trong đầu chỉ có một ý niệm, chính là nhất định phải bắt lấy này mặt gương, bắt lấy nó! Đây là hắn phát tài cơ hội tốt nhất!</p>
+<p>“Này kính…… Này kính muốn nhiều ít gạo thóc?”</p>
+<p>Nam thương nhìn chằm chằm trong gương chính mình so mặt mày dữ tợn mặt, thật cẩn thận hỏi.</p>
+<p>Hắn đã làm tốt bị tàn nhẫn gõ một bút chuẩn bị tâm lý, rốt cuộc loại này gương thế gian hiếm thấy, nhóm đầu tiên tuyệt đối là hiếm lạ ngoạn ý, Tây Hải người không có khả năng bán thành giá thấp.</p>
+<p>Kết quả, đối diện cái kia mặt vô biểu tình mặt vuông dài, một câu liền thiếu chút nữa làm hắn ngất.</p>
+<p>“Xem ngươi muốn bao lớn.”</p>
+<p>Mặt vuông dài bình tĩnh mà nói.</p>
+<p>“Nếu chỉ là loại này bàn tay đại, kia mười thạch hạt kê liền không sai biệt lắm, nếu là phải đợi thân lớn nhỏ, kia liền muốn ấn xe đếm hết.”</p>
+<p>“Cực…… Cái gì?!”</p>
+<p>Nam thương run run rẩy rẩy, lắp bắp hỏi.</p>
+<p>“Còn…… Còn có ngang lớn nhỏ?! Thật…… Thực sự có có thể cùng người giống nhau lớn nhỏ gương sao?”</p>
+<p>“Tự nhiên có.”</p>
+<p>Mặt vuông dài pha không kiên nhẫn địa đạo.</p>
+<p>“Lớn nhất một người cao, đây là Tây Hải có thể vận tới tới đứng đầu hóa, ấn lớn nhỏ lấy tiền, càng lớn tự nhiên càng quý.”</p>
+<p>“Huynh đệ……”</p>
+<p>Nam thương lập tức bắt được mặt vuông dài tay.</p>
+<p>Tiểu tử này bàn tay cực kỳ thô ráp, đầu ngón tay cùng khớp xương chỗ đều chiều dài vết chai, đây chính là trường kỳ nắm binh khí nhân tài sẽ có đặc thù.</p>
+<p>Nhưng nam thương không chút nào để ý, hắn cảm thấy chính mình nắm không phải tay, mà là một cái bình bộ thanh vân, thẳng thượng Cửu Trọng Thiên đại · cơ · ngộ!</p>
+<p>“Huynh đệ, ta liền thích đại, càng lớn càng tốt, không lớn không cần, ngươi có biện pháp, đúng không?”</p>
+<p>“Ngươi xác định ngươi muốn? Ngươi có thể nuốt trôi?”</p>
+<p>Mặt vuông dài nhíu mày hỏi.</p>
+<p>“Có thể có thể có thể! Quá có thể! Ta đặc biệt có thể ăn! Cốc lương ta mang theo mười xe vào thành, nếu là không đủ nói, ta còn có thể tìm khác thương nhân đoái mua.”</p>
+<p>Đều biết lấy lương dễ hóa có lời, này đây rất nhiều thương nhân đều sẽ mang lương vào thành. Nhưng không phải mỗi người đều có thể cướp được vừa lòng đẹp ý hàng hóa, rất nhiều tay không mà về người hơn phân nửa sẽ ngay tại chỗ xử lý lương thực, miễn cho kéo về đi chẳng những có hao tổn, còn bán không thượng giá.</p>
+<p>Lý tưởng nhất người mua tự nhiên là thương nhân, đặc biệt là ăn xong hóa nhưng đồ vật không đủ thương nhân, bán cho những người này còn có thể tiểu kiếm một bút, không thể không có lợi.</p>
+<p>“Uy, hắn đáng tin cậy sao?”</p>
+<p>Mặt vuông dài nghiêng đầu hỏi hoàng ngưu (bọn đầu cơ).</p>
+<p>Hoàng ngưu (bọn đầu cơ) ở nam thương khẩn cầu dưới ánh mắt thập phần cấp lực, đầu điểm cùng chim gõ kiến giống nhau.</p>
+<p>“Đáng tin cậy đáng tin cậy! Là ta lão giao tình, ta dùng đầu đảm bảo, tuyệt đối ngôn ra có tin.”</p>
+<p>“Đúng vậy đúng vậy!”</p>
+<p>Nam thương có nắm lấy mặt vuông dài tay, còn tưởng ra vẻ thân thiết mà cùng đối phương kề vai sát cánh, kết quả bị thực ghét bỏ mà ném ra.</p>
+<p>Mặt vuông dài ý bảo hoàng ngưu (bọn đầu cơ) ở một bên nhìn người, sau đó liền ra tiểu viện môn.</p>
+<p>“Hắn…… Hắn sao đi rồi a?”</p>
+<p>Nam thương vẻ mặt kinh ngạc, suy nghĩ chính mình vừa rồi có phải hay không nói gì đó không được thể nói, đem người cái đắc tội.</p>
+<p>“Không có việc gì.”</p>
+<p>Hoàng ngưu (bọn đầu cơ) cười nói.</p>
+<p>“Tam ca đi cho ngươi lấy hóa.”</p>
+<p>“Tam ca tuy rằng nhìn hung, kỳ thật người khá tốt. Làm bọn họ này hành đều không thể quá trương dương, lão gia ngươi hiểu.”</p>
+<p>Hiểu hiểu hiểu, quá hiểu! Trông coi tự trộm, tư chủ bán gia thứ tốt báo hao tổn, này bộ thủ đoạn hắn cũng chơi qua!</p>
+<p>“Hảo tiểu tử! Nhìn không ra ngươi thật đúng là không khoác lác, thật sự có tài a!”</p>
+<p>Nam thương duỗi tay vỗ vỗ hoàng ngưu (bọn đầu cơ).</p>
+<p>Hoàng ngưu (bọn đầu cơ) được khen ngợi, lập tức thuận thế leo lên.</p>
+<p>“Kia lão gia, ta thù lao……?”</p>
+<p>“Nếu là đồ vật hảo, cho ngươi phiên bội!”</p>
+<p>“Được rồi! Kia ta liền cầu chúc lão gia bình bộ thanh vân lạp, nhiều hơn phát tài lạp!”</p>
+<p>Trong môn người vui mừng lộ rõ trên nét mặt, ngoài cửa mặt vuông dài đứng ở cửa nghe xong trong chốc lát, sau đó xoay người quẹo vào cách vách sân.</p>
+<p>Vốn nên ở cửa hàng Mai đại nương đang ngồi ở trong sân, thấy mặt vuông dài tiến vào, cùng hắn chào hỏi.</p>
+<p>“Trương giáo úy.”</p>
+<p>“Mai đại nương.”</p>
+<p>Mặt vuông dài chắp tay, đem tình huống nói một lần, Mai đại nương gật đầu, đem một trương giới vị đơn đưa cho mặt vuông dài.</p>
+<p>“Liền ấn này mặt trên giá cả, càng nhiều càng tốt.”</p>
+<p>Vì thế, một canh giờ sau, nam thương cùng hoàng ngưu (bọn đầu cơ) lôi kéo một chiếc tấm ván gỗ xe ra ngõ nhỏ, thật cẩn thận mà đi ra ngoài.</p>
+<p>Tuy rằng còn muốn thu chút lương mới có thể bổ túc giới, nhưng hai người trên mặt đều che kín vui mừng, phảng phất nhặt được bầu trời rơi xuống đại bánh nướng giống nhau.</p>
+<p>Bọn họ rời đi sau không lâu, một cái khác trung niên hoàng ngưu (bọn đầu cơ) mang theo một cái đầu đội nỉ mũ hồ thương lén lút mà quẹo vào ngõ nhỏ, lập tức đi đến kia đạo sơn đen trước cửa gõ tam hạ.</p>
+<p>“Tam ca, ta mang cái chưởng quầy lại đây xem hóa.”</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong153.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong155.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "ta-o-co-dai-lam-nghien-cuu-khoa-hoc-he-thong";
+const NOVEL_TITLE = "Ta ở cổ đại làm nghiên cứu khoa học ( hệ thống )";
+const CHAPTER_TITLE = "Chương 154";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

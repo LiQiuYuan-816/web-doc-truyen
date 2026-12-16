@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chương 111, ba hợp một</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        Ta ở loạn thế làm quyền thần
+      </h1>
+      <div class="novel-meta">
+        <span>Chương 111, ba hợp một</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong110.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong112.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Hồng Cầm mang theo lục vận lui ra ngoài sau, Thái hậu lập tức cùng Hiếu Đế kéo ra khoảng cách, nhìn về phía Hiếu Đế trong ánh mắt như cũ không có sợ hãi, phá lệ bình tĩnh ánh mắt nhìn kỹ dưới tràn đầy coi khinh, giống như là đang xem một con đột nhiên cáu kỉnh mèo hoang.</p>
+<p>Hiếu Đế vốn chính là ở thịnh nộ trung đi vào an bình cung, phát hiện Thái hậu không có giống hắn trong dự đoán như vậy, kinh hoảng thất thố khóc thút thít xin tha, ngược lại dùng ‘ hiếu hưng ’ hai chữ trào phúng hắn, càng là tức giận đến tay ở phát run.</p>
+<p>“Tiện nhân! Ngươi làm sao dám như thế làm xằng làm bậy?” Hiếu Đế đỏ ngầu hai mắt rống to.</p>
+<p>Thái hậu trong mắt hiện lên tàn khốc, trên mặt ngược lại có ý cười, “Bệ hạ đây là ý gì? Ngươi liền tính là có không thoải mái cũng không nên tới triều ta phát, hậu cung nhiều như vậy......”</p>
+<p>Hiếu Đế mãnh đến huy kiếm, sắc bén mũi kiếm cơ hồ xoa Thái hậu chóp mũi rơi xuống, đem Thái hậu trên đầu kim trâm hoàn toàn chém xuống đồng thời, cũng làm Thái hậu chải vuốt chỉnh tề búi tóc hoàn toàn tản ra.</p>
+<p>Thái hậu trăm triệu không nghĩ tới, Hiếu Đế thế nhưng thật sự dám đối với nàng động thủ.</p>
+<p>Nàng hai mắt đăm đăm nhìn chằm chằm Hiếu Đế trong tay kiếm, tại chỗ cứng đờ hồi lâu, mới hai chân nhũn ra ngã ngồi dưới đất, liền da đầu đau đớn bất chấp, ngơ ngẩn nhìn trên mặt đất bị chém tới biến hình kim trâm cùng kim trâm thượng quấn quanh tóc đen.</p>
+<p>Rốt cuộc nhìn thấy Thái hậu thất hồn lạc phách bộ dáng, Hiếu Đế trong mắt hiện lên nồng đậm vui sướng.</p>
+<p>Hắn đem trong tay đoản kiếm ném ở Thái hậu bên cạnh người, vươn tay hung hăng bóp Thái hậu cằm, buộc Thái hậu ngẩng đầu xem hắn, nghiến răng nghiến lợi nói, “Ta không phải đã cảnh cáo ngươi, không được đối Tống Bội Du động thủ. Ngươi còn dám thiết kế khu vực săn bắn dã thú bạo động, cõng ta tự tiện điều động đằng xà vệ, ngươi có biết hay không, ngươi cho ta chọc bao lớn phiền toái?”</p>
+<p>Nghe thấy Tống Bội Du tên sau, Thái hậu không có tiêu cự hai mắt mới dần dần khôi phục thần thái, này song dần dần già đi trong ánh mắt như cũ tràn đầy linh động sắc thái, trong đó căm hận cơ hồ muốn theo hốc mắt tràn ra.</p>
+<p>“Đây là ngươi đáp ứng ta!” Đồ xong sơn móng tay đôi tay bắt lấy Hiếu Đế thủ đoạn, móng tay cơ hồ muốn khảm tiến Hiếu Đế da thịt trung, “Là ngươi đáp ứng ta, nhất định sẽ đem Tống thị nhổ tận gốc, ta năm đó mới có thể trợ ngươi bước lên ngôi vị hoàng đế. Nếu ngươi nói không giữ lời, cũng đừng trách ta chính mình động thủ!”</p>
+<p>Hiếu Đế trên tay ăn đau, dùng sức ném ra Thái hậu tay, giơ lên tay liền phải hướng Thái hậu trên mặt đánh.</p>
+<p>Thái hậu lại một chút không sợ hãi, thậm chí chủ động ngẩng mặt, “Như thế nào? Hiện giờ ngươi bước lên ngôi vị hoàng đế không dùng được ta, liền tưởng vi phạm năm đó hứa hẹn?”</p>
+<p>Hiếu Đế cái này bàn tay dám rơi xuống, nàng liền dám để cho khắp thiên hạ biết Hiếu Đế bất hiếu.</p>
+<p>Bàn tay sắp dán lên Thái hậu mặt khi, Hiếu Đế lâm thời thay đổi tư thế, biến thành bắt lấy Thái hậu cổ áo, “Ngươi có phải hay không thật sự cho rằng ta không dám giết ngươi?”</p>
+<p>Bởi vì Hiếu Đế lực đạo, hai bên mặt vô hạn gần sát, liền lẫn nhau hô hấp có thể cảm giác được đến.</p>
+<p>Thái hậu đột nhiên một ngụm phun ở Hiếu Đế trên mặt, “Ngươi không sợ ngươi giết cha đoạt vị, liền phụ phi không buông tha gièm pha thiên hạ đều biết, liền cứ việc giết ta.”</p>
+<p>Thái hậu nói giống như phục thiên nước đá thẳng vào mặt hắt ở Hiếu Đế trên người, không chỉ có làm Hiếu Đế trong lòng lửa giận biến thành sợ hãi, còn thành công gọi hồi Hiếu Đế một chút lý trí.</p>
+<p>Hiếu Đế không hối hận giết cha đoạt vị, cũng không hối hận năm đó tìm tới Thái hậu, lại vô cùng hối hận năm đó mới vừa đăng cơ khi, rõ ràng muốn hoàn toàn giải quyết Thái hậu lấy tuyệt hậu hoạn, ngược lại bị tiện nhân này tính kế đến bắt lấy nhược điểm.</p>
+<p>Thái hậu lập tức phát hiện Hiếu Đế trên mặt đình trệ, nàng đắc ý giơ lên khóe miệng, chủ động vươn đôi tay ôm Hiếu Đế cổ, ở Hiếu Đế bên tai nỉ non, “Làm ai gia ngẫm lại, ngươi đăng cơ sau ngủ ngươi phụ hoàng nhiều ít phi tử, đầu tiên là trần người, sau đó là uyển chiêu nghi...... Thậm chí liền ai gia không buông tha, bệ hạ ở trên giường thời điểm nhớ rõ một ngụm một cái ‘ mẫu hậu ’, như thế nào xuống giường ngược lại không nhận?”</p>
+<p>Hiếu Đế hung hăng nhắm mắt lại.</p>
+<p>Thái hậu nói như là bính sắc bén đao nhọn, không lưu tình chút nào hoa toái hắn vì chính mình tìm sở hữu lý do.</p>
+<p>Vừa mới bắt đầu trần người, xác thật là Thái hậu ở tính kế hắn.</p>
+<p>Nhưng sau lại......</p>
+<p>Lại lần nữa bị Hiếu Đế hung hăng đẩy ra, Thái hậu thậm chí liền tức giận ý niệm nhấc không nổi tới.</p>
+<p>‘ xuẩn nhi tử ’ mười mấy năm qua đi không có bất luận cái gì tiến bộ, nàng cười không kịp, vì cái gì muốn sinh khí?</p>
+<p>Nếu không phải Hiếu Đế đủ xuẩn, nàng sao có thể ở Khánh đế băng hà sau, như cũ tôn vinh vô hạn, hảo sinh sôi sống đến bây giờ?</p>
+<p>Hiếu Đế trên cao nhìn xuống nhìn Thái hậu, “Mấy năm nay, trừ bỏ Tống thị đột nhiên cử tộc rời đi Lạc Dương không hợp tâm ý của ngươi, ngươi còn có cái gì không thỏa mãn? Ngươi tại hậu cung quấy loạn mưa gió động tĩnh, trẫm chưa bao giờ so đo quá.”</p>
+<p>“Ta không tin ngươi không biết tiền triều đám lão già đó nhóm đối Triệu quốc sứ thần coi trọng, trẫm hận không thể có thể đem Kiến Uy cùng Tống Cẩn Du lột da trừu cốt treo ở tường thành phơi khô, có thể nhẫn đến hạ trọng dịch cùng Tống Bội Du, ngươi chẳng lẽ liền không thể vì trẫm hơi làm suy xét?”</p>
+<p>Nói xong lời cuối cùng, Hiếu Đế ngữ khí đã từ phẫn nộ biến thành khó hiểu cùng thương tâm.</p>
+<p>Thái hậu rũ xuống mi mắt, trong đó không những không có động dung, ngược lại tràn đầy trào phúng.</p>
+<p>Nếu không phải Hiếu Đế vô dụng, năm đó làm Tống thị trộm trốn đi, liền không có hôm nay việc.</p>
+<p>Nàng đương nhiên biết tiền triều đám lão già đó nhóm đối Triệu quốc thái độ, nàng còn biết, trước mặt cái này vô dụng xuẩn đồ vật, đã hoàn toàn không có cách nào lại áp chế Triệu quốc.</p>
+<p>Nếu nàng hiện tại không đối Tống Bội Du động thủ, về sau càng sẽ không có cơ hội.</p>
+<p>Ở Thái hậu trong mắt, Hiếu Đế đã là người sắp ch·ế·t.</p>
+<p>Nàng không hề cùng Hiếu Đế tranh luận, không phải bởi vì nàng sợ Hiếu Đế, mà là nàng liền cùng Hiếu Đế tranh luận, cảm thấy là ở lãng phí chính mình thời gian.</p>
+<p>Hiếu Đế cũng phát hiện Thái hậu trầm mặc.</p>
+<p>Nhưng hắn chủ động phóng mềm thái độ, muốn không phải Thái hậu trầm mặc mà là muốn Thái hậu bảo đảm.</p>
+<p>Bảo đảm không hề tự tiện đối Triệu quốc sứ thần động thủ.</p>
+<p>Hiếu Đế bất động thanh sắc hít vào một hơi, nửa ngồi xổm ở Thái hậu trước mặt, duỗi tay đi sờ Thái hậu trên mặt bị hắn nặn ra đại vết đỏ, “Liên Nhi, chúng ta......”</p>
+<p>Thái hậu không chút do dự chụp bay Hiếu Đế tay.</p>
+<p>Nàng bổn không nghĩ cùng Hiếu Đế lại tốn nhiều miệng lưỡi, nhưng Hiếu Đế một hai phải ghê tởm nàng, “Bệ hạ nhưng thật ra không cần khó xử chính mình làm ra như vậy tư thái, ngươi chỉ nói ai gia không chịu vì ngươi suy xét, chẳng lẽ ngươi vì ai gia suy xét quá?”</p>
+<p>Hiếu Đế trong mắt cực nhanh hiện lên vui mừng.</p>
+<p>Hắn cho rằng Thái hậu chịu để ý tới hắn, là thái độ mềm hoá biểu hiện.</p>
+<p>Làm tọa ủng 3000 hậu cung hoàng đế, hắn đương nhiên cho rằng, đương nữ nhân triều hắn oán giận thời điểm, là ở khẩn cầu hắn thiên vị, chẳng qua là phương thức đặc thù chút thôi.</p>
+<p>“Ta như thế nào không vì ngươi suy xét?” Hiếu Đế không cần nghĩ ngợi nói, “Ta nếu không vì ngươi suy xét, sẽ vẫn luôn không lập kế hậu? Sẽ......”</p>
+<p>Thái hậu lập tức đánh gãy Hiếu Đế, “Sau đó ngươi chọn lựa kỹ càng, tuyển cái mẹ đẻ hận không thể đem ai gia nghiền xương thành tro hoàng tử muốn lập vì Hoàng thái tử.”</p>
+<p>“A” Thái hậu khóe miệng trào phúng không chút nào che giấu, “Ta biết ngươi vì cái gì tuyển Ngũ hoàng tử vì Hoàng thái tử, còn muốn tuyển Hiền phi vì sau đó, ngươi muốn cho Hiền phi thế ngươi giết ai gia.”</p>
+<p>Hiếu Đế trên mặt thâm tình nháy mắt đình trệ.</p>
+<p>Thái hậu đem tâm tư của hắn đoán không sai chút nào.</p>
+<p>Qua lúc ban đầu ý loạn tình mê mấy năm, hoặc là nói từ Tống thị cử tộc dọn đi Thái hậu bắt đầu nổi điên sau, Hiếu Đế liền trước sau muốn giết Thái hậu.</p>
+<p>Chỉ cần Thái hậu còn sống, đặc biệt là hành sự càng ngày càng cực đoan Thái hậu tồn tại, hắn làm ra những cái đó sự liền tùy thời có khả năng bị công bố ra tới.</p>
+<p>Nhưng Thái hậu quá mức nhạy bén, ở phát hiện hắn động sát tâm sau, liền rõ ràng nói cho hắn, nàng không chỉ có có hắn giết cha chứng cứ, còn có hắn cưỡng bách làm bẩn phụ phi chứng cứ.</p>
+<p>Nếu nàng có bất trắc gì, này đó chứng cứ liền sẽ lập tức mọi người đều biết.</p>
+<p>Hiếu Đế lúc này mới phát hiện, hắn sai đáng sợ.</p>
+<p>Thái hậu không phải không có đầu óc chỉ biết la lối khóc lóc, chỉ có dựa phụ hoàng dựa hắn mới có thể sống sót nhu nhược nữ nhân. Mà là khoác vô hại bề ngoài, trên thực tế tâm như rắn rết nữ nhân.</p>
+<p>Hiếu Đế thập phần rõ ràng, Thái hậu trong tay những cái đó chứng cứ đối với hắn tới nói có bao nhiêu trí mạng, chỉ có thể một lui lại lui, thậm chí ở Thái hậu cường điệu chính mình không có cảm giác an toàn, sợ hãi ra cung sẽ bị ám sát lại không có hộ vệ có thể kịp thời đuổi tới sau, liền đằng xà lệnh cùng phúc heo lệnh cho Thái hậu.</p>
+<p>Mấy năm nay Thái hậu ở hắn hậu cung quấy loạn mưa gió, làm xằng làm bậy, Hiếu Đế càng là xem đến rõ ràng.</p>
+<p>Không thể không nói, ở bị Thái hậu buộc lấy ra đằng xà lệnh cùng phúc heo lệnh sau, phát hiện Thái hậu lực chú ý chỉ là ngắn ngủi đặt ở kinh giao đại doanh, sau đó liền đem ánh mắt lại phóng tới hậu cung thượng, Hiếu Đế thật sâu nhẹ nhàng thở ra.</p>
+<p>Hắn thậm chí bởi vậy toát ra quá tự đắc, mừng thầm cảm xúc.</p>
+<p>Thái hậu tất nhiên là đối hắn có cảm tình, mới có thể ở hắn không hề bước vào an bình cung sau, bắt đầu khó xử hắn hậu cung phi tần cùng hài tử.</p>
+<p>Cái này làm cho Hiếu Đế tâm không thể ức chế mềm mại xuống dưới.</p>
+<p>Nhất dạ phu thê bách nhật ân, Thái hậu rốt cuộc giúp hắn bắt lấy ngôi vị hoàng đế, hắn làm Thái hậu quá đến tùy ý chút lại làm sao vậy?</p>
+<p>Đúng là bởi vì Thái hậu cùng Hiếu Đế từng người thoái nhượng, nhiều năm như vậy, Hiếu Đế cùng Thái hậu mới có thể nước giếng không phạm nước sông bảo trì cân bằng.</p>
+<p>Thẳng đến quyết định muốn lập Thái tử, Hiếu Đế mới lại lần nữa nghĩ đến xử lý Thái hậu vấn đề.</p>
+<p>Hắn liền tính là lại như thế nào đối Thái hậu mềm lòng, có thể tiếp thu điểm mấu chốt cũng chỉ là làm Thái hậu ở hắn mí mắt phía dưới làm càn.</p>
+<p>Hiếu Đế tuyệt đối không cho phép hắn băng hà sau, Thái hậu như cũ tùy ý làm bậy.</p>
+<p>Ai biết không có hắn đè nặng Thái hậu, Thái hậu sẽ làm ra cái gì gièm pha.</p>
+<p>Vì thế, Hiếu Đế tuyển Ngũ hoàng tử vì Hoàng thái tử, bởi vì Ngũ hoàng tử mẫu thân Hiền phi đối Thái hậu hận thấu xương.</p>
+<p>Chờ hắn băng hà, Ngũ hoàng tử kế thừa ngôi vị hoàng đế, Hiền phi tuyệt đối sẽ không cho phép Thái hậu vẻ vang làm Thái hoàng thái hậu.</p>
+<p>Hiếu Đế kế hoạch này đó thời điểm, chỉ cảm thấy chính mình tính không lộ chút sơ hở.</p>
+<p>Lúc này bị Thái hậu dăm ba câu chi gian không chút khách khí vạch trần, lại làm Hiếu Đế dâng lên ở trước công chúng bị lột sạch quần áo tu quẫn cùng tức giận.</p>
+<p>Hắn rốt cuộc ý thức được, hắn cho tới nay ý tưởng là sai.</p>
+<p>Cái gì ‘ nhất dạ phu thê bách nhật ân ’, là hắn một bên tình nguyện.</p>
+<p>Này cho hắn mang đến tức giận, thậm chí so phát hiện Thái hậu cõng hắn kế hoạch hoàng gia khu vực săn bắn dã thú bạo động, lại tự tiện điều động đằng xà vệ đối Triệu quốc sứ thần ra tay, cùng dăm ba câu đường tắt vắng vẻ phá hắn lựa chọn Ngũ hoàng tử vì Thái tử lý do, càng làm cho Hiếu Đế tức giận.</p>
+<p>Tức giận đến mức tận cùng sau, Hiếu Đế ngược lại càng ngày càng thanh tỉnh.</p>
+<p>Hắn đã thế Thái hậu bối hạ hoàng gia khu vực săn bắn dã thú bạo động, cùng điều động đằng xà vệ đối Triệu quốc sứ thần động thủ tội danh.</p>
+<p>Chính là vì phòng ngừa Thái hậu ở độc kế không thành, ngược lại chính mình bại lộ dưới tình huống, sinh ra nàng không hảo quá liền phải để cho người khác cũng không hảo quá ý tưởng. Không quan tâm đem những cái đó uy hiếp hắn nhiều năm chứng cứ lấy ra tới, đem hắn cũng kéo xuống thủy.</p>
+<p>Nếu đã vì che lại Thái hậu miệng trả giá nhiều như vậy, liền càng không thể thất bại trong gang tấc.</p>
+<p>Chờ đến hắn ngày sinh xong, các quốc gia sứ thần rời đi sau, hắn lại cùng cái này độc phụ hảo hảo tính sổ.</p>
+<p>Hiếu Đế hít một hơi thật sâu, mặt vô biểu tình vươn tay, “Đằng xà lệnh cùng phúc heo lệnh.”</p>
+<p>Hắn nửa cái tự không nghĩ cùng cái này độc phụ nhiều lời.</p>
+<p>Thái hậu thấy Hiếu Đế ánh mắt khôi phục thanh minh, trong lòng cũng nhẹ nhàng thở ra.</p>
+<p>Có thể thiếu cùng ngu xuẩn dây dưa, thật là là kiện làm người nhẹ nhàng sự.</p>
+<p>Nàng từ trên mặt đất đứng lên, thong thả ung dung ngồi ở một bên ghế bập bênh thượng, ngữ khí phá lệ thong thả, mỗi cái tự dị thường rõ ràng, “Đằng xà lệnh cùng phúc heo lệnh không phải ngươi đáp ứng ta, phải cho ta hộ thân dùng đồ vật? Chẳng lẽ ngươi làm đế vương, còn có thể lật lọng?”</p>
+<p>Hiếu Đế gợi lên khóe miệng, ý cười lại không đạt đáy mắt, “Ngươi hiện tại đem đằng xà lệnh cùng phúc heo lệnh trả lại cho ta, chờ Triệu quốc sứ thần rời đi sau, ta còn sẽ đem đằng xà lệnh cùng phúc heo lệnh cho ngươi.”</p>
+<p>Thái hậu nhắm mắt lại nằm ở ghế bập bênh thượng, đừng nói là đáp lời, liền mí mắt không mở, như là hoàn toàn quên trong phòng còn có người thứ hai tồn tại.</p>
+<p>Hiếu Đế đi đến ghế bập bênh sườn biên, trên cao nhìn xuống nhìn Thái hậu, tầm mắt ở Thái hậu yếu ớt cổ chỗ dừng lại phá lệ lâu thời gian.</p>
+<p>Hắn bên cạnh người ngón tay mấy lần mở ra lại khép lại, cuối cùng năm ngón tay co rút lại gắt gao nắm thành nắm tay bối ở sau người, lại mở miệng khi, mới vừa bình tĩnh trở lại không lâu thanh âm đã mang lên rõ ràng không kiên nhẫn.</p>
+<p>“Ngươi nếu là không chịu đem đằng xà lệnh cùng phúc heo lệnh giao cho ta, ta liền lập tức hạ lệnh làm Binh Bộ cùng Lễ Bộ một lần nữa chế tác kinh giao đại doanh mười hai lệnh.”</p>
+<p>Thái hậu ‘ bá ’ đến mở to mắt, ngữ tốc so Hiếu Đế nhanh gấp đôi không ngừng, “Kinh giao đại doanh mười hai lệnh là từ tổ tông lưu truyền tới nay đồ vật.”</p>
+<p>Hiếu Đế hừ cười, “Trẫm là đế vương, trẫm định đoạt. Phụ hoàng ngọc tỷ đến nay không tìm được, phóng nhãn toàn bộ triều đình, còn có ai sẽ đi đề phụ hoàng ngọc tỷ?”</p>
+<p>Thái hậu nhắm mắt lại che dấu trong đó dị sắc.</p>
+<p>Lần này nhắm mắt sau, Thái hậu thần sắc xa không có phía trước bình tĩnh, Hiếu Đế cúi đầu là có thể nhìn đến Thái hậu trên mặt rối rắm.</p>
+<p>Thẳng đến Hiếu Đế hoàn toàn mất đi kiên nhẫn, xoay người hướng tới cửa đi đến, Thái hậu mới mãnh đến ngồi dậy, “Ngươi thật sự nguyện ý đem đằng xà lệnh cùng phúc heo lệnh trả lại cho ta?”</p>
+<p>Hiếu Đế đưa lưng về phía Thái hậu dừng lại bước chân, trên mặt tràn đầy lạnh nhạt, ngữ khí lại mềm đi xuống, “Trẫm khi nào đáp ứng ngươi sự không có làm được?”</p>
+<p>Chính cúi đầu nhìn trên quần áo hoa văn Thái hậu trong mắt hiện lên trào phúng.</p>
+<p>Kia nhưng quá nhiều, căn bản là đếm không hết trình độ.</p>
+<p>Thái hậu trên mặt hiện lên do dự, qua hảo sau một lúc lâu, cảm giác được Hiếu Đế chính quay đầu lại xem nàng thời điểm, nàng mới nhấp nhấp môi, “Hảo đi”</p>
+<p>Thái hậu đứng dậy đi hướng giường Bạt Bộ bên trong, từ đáy giường ngăn bí mật móc ra cái mộc chế cái hộp nhỏ, chậm rì rì hướng đi Hiếu Đế.</p>
+<p>Hiếu Đế khoanh tay đứng ở tại chỗ, ánh mắt bỗng nhiên bắt đầu tả hữu trôi đi, hình như là mới phát hiện Thái hậu trong phòng bố trí không tồi, muốn cẩn thận quan sát.</p>
+<p>Vô luận hắn ánh mắt như thế nào chuyển động, khóe mắt dư quang trước sau tập trung ở Thái hậu trong tay tiểu cái hộp gỗ.</p>
+<p>Thái hậu ở Hiếu Đế trước mặt dừng lại, đôi tay đưa ra hộp gỗ thời điểm, trên mặt do dự càng ngày càng gì.</p>
+<p>Nhìn đến Hiếu Đế tới đón hộp gỗ tay, Thái hậu đột nhiên thu tay lại muốn đem hộp gỗ tàng đến phía sau, liên thủ chỉ bụng bởi vì quá mức dùng sức mà biến thành đỏ thắm sắc.</p>
+<p>Đáng tiếc Thái hậu sức lực không có khả năng so đến quá Hiếu Đế, vẫn là dùng hết toàn lực Hiếu Đế.</p>
+<p>Hiếu Đế bắt được hộp gỗ sau, gấp không chờ nổi mở ra cái nắp.</p>
+<p>Hộp cái đáy lót tầng kim hoàng sắc sa tanh, mặt trên có hai quả bị tế không thể thấy sợi tơ cố định ở sa tanh thượng kim loại thẻ bài.</p>
+<p>Đúng là năm đó Hiếu Đế thân thủ giao cho Thái hậu đằng xà lệnh cùng phúc heo lệnh.</p>
+<p>Hiếu Đế đem kim loại thẻ bài liên quan minh hoàng sắc sa tanh từ hộp xé rách xuống dưới cất vào trong lòng ngực, sau đó đem không hộp tùy ý ném xuống đất.</p>
+<p>Cách quần áo sờ đến trước ngực góc cạnh. Hiếu Đế trên mặt rốt cuộc hiện lên đi vào an bình cung sau, cái thứ nhất phát ra từ nội tâm tươi cười.</p>
+<p>“Liên Nhi, ta còn có chuyện muốn nói cho ngươi.”</p>
+<p>Hiếu Đế đi trở về Thái hậu bên người, duỗi tay liền phải đi ôm Thái hậu eo.</p>
+<p>Thái hậu sau này lui hai bước, đã không còn tuổi trẻ trên mặt đều là sương lạnh.</p>
+<p>Thấy rõ Thái hậu trên mặt nếp nhăn, Hiếu Đế dừng lại bước chân, trong mắt hiện lên mấy không thể thấy ghét bỏ, liên quan nói chuyện thanh âm so với phía trước đứng đắn không ít.</p>
+<p>“Mẫu hậu, nhi thần còn có việc muốn bẩm báo.” Hiếu Đế có nề nếp mở miệng.</p>
+<p>Thái hậu lại từ Hiếu Đế bình tĩnh trong giọng nói, nhận thấy được vượt xa quá Hiếu Đế ở vào phẫn nộ trạng thái khi ác ý, nàng cảnh giác nhìn Hiếu Đế, “Bệ hạ nói thẳng chính là.”</p>
+<p>“Nghĩ đến mẫu hậu đã nghe nói, khu vực săn bắn dã thú bạo động cùng đằng xà vệ ngăn trở, tuy rằng không làm Triệu quốc sứ thần thương vong, Triệu quốc sứ thần lại bị dọa phá lá gan, bỏ chạy đi rời xa Lạc Dương địa phương hạ trại.”</p>
+<p>Hiếu Đế ánh mắt gắt gao nhìn chằm chằm Thái hậu đôi mắt, ngữ tốc càng lúc càng nhanh, “Vì có thể làm Triệu quốc sứ thần an tâm trở lại Lạc Dương, trẫm cùng nhiều vị đại nhân thương nghị sau, ở hôm nay lâm triều trung tuyên đọc lưỡng đạo thánh chỉ.”</p>
+<p>Nghe nói Hiếu Đế nói ‘ không làm Triệu quốc sứ thần thương vong ’ thời điểm, Thái hậu trên mặt liền hiện lên khó có thể che giấu phẫn nộ cùng nan kham, so Hiếu Đế huy kiếm muốn chém nàng thời điểm cảm xúc kích động đến nhiều.</p>
+<p>Biết rõ Hiếu Đế không có hảo ý, Thái hậu vẫn là theo Hiếu Đế nói hỏi đi xuống, “Thánh chỉ gì thế?”</p>
+<p>Hiếu Đế dễ như trở bàn tay phát hiện Thái hậu không rảnh che giấu cảm xúc dao động.</p>
+<p>Hắn lộ ra cái vừa lòng tươi cười, tình nguyện trước ghê tởm chính mình, cũng muốn ghê tởm Thái hậu, “Đệ nhất phong thánh chỉ, Yến quốc sẽ đem Triệu yến biên cảnh mười lăm trấn chuyển giao cấp Triệu quốc.”</p>
+<p>Thái hậu trong mắt hiện lên kinh ngạc, nàng không nghĩ tới ở Triệu quốc sứ thần đội ngũ không có bất luận cái gì tổn thất dưới tình huống, Yến quốc thế nhưng sẽ cắt mười lăm trấn cấp Triệu quốc.</p>
+<p>Kinh ngạc qua đi, Thái hậu cũng không dâng lên bất luận cái gì áy náy hoặc là lo lắng cảm xúc, khóe miệng ngược lại có trào phúng độ cung giây lát lướt qua.</p>
+<p>Cắt đất đền tiền là chiến bại mới có thể phát sinh sự.</p>
+<p>Yến quốc này phó gấp không chờ nổi ở Triệu quốc trước mặt hoạt quỳ bộ dáng, quả thực buồn cười.</p>
+<p>Chính thời khắc chú ý Thái hậu thần sắc biến hóa Hiếu Đế, lập tức bắt giữ đến Thái hậu kinh ngạc lúc sau cảm xúc, mới vừa bình ổn không lâu lửa giận lại lần nữa hừng hực thiêu đốt.</p>
+<p>Hắn cắn mặt sườn mềm thịt, dùng đau đớn bảo trì lý trí, nhìn Thái hậu ánh mắt càng thêm chuyên chú, liền nói chuyện ngữ khí ôn nhu nhẹ nhàng chậm chạp phảng phất tình nhân chi gian lời nói nhỏ nhẹ, “Đệ nhị phong thánh chỉ, trẫm vì Tống Lương Từ sửa lại án xử sai, cũng truy phong Tống Lương Từ vì Hoài Ninh quận vương.”</p>
+<p>Thái hậu đôi mắt mãnh đến trừng lớn, thẳng đến Hiếu Đế trước người, chặt chẽ bắt lấy Hiếu Đế vạt áo trước, “Cái nào Tống Lương Từ?”</p>
+<p>Hiếu Đế phảng phất nghe thấy cái gì phá lệ buồn cười sự, phát ra sang sảng thanh triệt tiếng cười, “Còn có thể là cái nào Tống Lương Từ, đương nhiên là làm ngươi hận thấu xương cái kia Tống Lương Từ.”</p>
+<p>“Không có khả năng!” Thái hậu thanh âm sắc nhọn đến phá âm, ngược lại so với phía trước thiếu nữ thanh thúy thanh âm càng dán sát nàng mặt.</p>
+<p>Hiếu Đế rốt cuộc ở Thái hậu trên người nhìn đến hắn trong tưởng tượng phản ứng, tức khắc tâm tình rất tốt, liên quan nguyên bản cười nhẹ thanh cũng trở nên càng ngày càng hồn hậu.</p>
+<p>Hiếu Đế không chút nào che giấu vui sướng khi người gặp họa làm Thái hậu phản ứng càng thêm điên cuồng, nàng nhón mũi chân, cơ hồ cả người lực đạo tập trung ở đôi tay thượng, “Ngươi gạt ta!”</p>
+<p>“Ngươi gạt ta có phải hay không?” Thái hậu đột nhiên buông ra bắt lấy Hiếu Đế vạt áo tay, đổi thành đi che Hiếu Đế miệng, đồ sơn móng tay móng tay lung tung ở Hiếu Đế trên mặt thổi qua, “Ngươi như thế nào có thể như vậy đối đãi ta!”</p>
+<p>Nhiều năm như vậy qua đi, nàng trước sau nhận định hại ch·ế·t nàng nhi tử người là Tống Lương Từ.</p>
+<p>Tiếp tục đối Tống thị không chịu bỏ qua, thậm chí đối Tống Bội Du ra tay, bất quá là muốn cho Tống Lương Từ ch·ế·t cũng không được an bình.</p>
+<p>Nàng nhi tử chặt đứt hương khói, liền phải làm Tống Lương Từ cũng chặt đứt hương khói.</p>
+<p>Nàng muốn cho Tống Lương Từ tuyệt hậu, liền quá kế không thể nào quá kế!</p>
+<p>Có quận vương tước vị, Tống Lương Từ liền sẽ nhập Thái Miếu.</p>
+<p>Liền tính Tống thị đoạn tuyệt, Yến quốc cũng sẽ ở mỗi năm hiến tế thời điểm mang lên Thái Miếu quần thần.</p>
+<p>Hiếu Đế biết rõ nàng hận ý, nàng quyết tâm, còn cấp Tống Lương Từ sửa lại án xử sai, truy phong quận vương......</p>
+<p>Có phải hay không muốn bức tử nàng?</p>
+<p>Vì cái gì một hai phải cùng nàng đối nghịch!</p>
+<p>Nào đó nháy mắt, Thái hậu đối Tống Lương Từ thù hận xong chuyển dời đến Hiếu Đế trên người.</p>
+<p>Hiếu Đế ăn đau, mãnh đến đem Thái hậu đẩy đến trên mặt đất, vươn ra ngón tay thật cẩn thận ở mặt sườn đau đớn địa phương xẹt qua.</p>
+<p>Màu đỏ nhạt tơ máu treo ở màu vàng nhạt ngón tay thượng, không nhìn kỹ không nhất định có thể xem tới được, lại tức giận đến Hiếu Đế tim đập mãnh đến biến mau.</p>
+<p>Hiếu Đế đằng đằng sát khí nhìn về phía ngã ngồi dưới đất Thái hậu.</p>
+<p>Thái hậu biên phát ra thống khổ nghẹn ngào rên rỉ, biên đôi tay lung tung đấm đánh mặt đất phát tiết cảm xúc, chín móng tay ít nhất nát năm cái, đỏ tươi máu cùng diễm lệ sơn móng tay sớm đã tuy hai mà một.</p>
+<p>Chẳng sợ đối mặt Hiếu Đế huy kiếm uy hiếp không dao động Thái hậu, không bao giờ gặp lại chi gian thong dong, nhìn qua cùng bà điên vô dị.</p>
+<p>Hiếu Đế trong mắt đỏ đậm một chút không thể so Thái hậu thiếu.</p>
+<p>Hắn trước sau lui vài bước cùng Thái hậu hoàn toàn kéo ra khoảng cách, mới oán hận mở miệng, “Nếu không phải Triệu quốc bắt lấy dã thú bạo động cùng đằng xà vệ ám sát Triệu quốc sứ thần chứng cứ, ngươi cho rằng ta nguyện ý hạ như vậy thánh chỉ?”</p>
+<p>Đáng tiếc Thái hậu đã hoàn toàn lâm vào thế giới của chính mình, Hiếu Đế căn bản là vô pháp từ Thái hậu cơ hồ không có biến hóa điên khùng phản ứng trung, phán đoán ra Thái hậu có hay không đem hắn nói nghe đi vào.</p>
+<p>“Trách không được mẫu hậu như thế vui vẻ.” Hiếu Đế thừa dịp Thái hậu không rảnh chú ý hắn, lo chính mình nói làm chính mình tâm tình chuyển tốt lời nói, “Này cũng có thể coi như là mẫu hậu tự mình thế Triệu quốc cầu tới thánh chỉ.”</p>
+<p>......</p>
+<p>Không chờ Hiếu Đế nói nói mấy câu, Thái hậu liền bởi vì vô pháp thừa nhận quá mức kích động cảm xúc ngã trên mặt đất, trong miệng kêu rên cũng biến thành ý nghĩa không rõ nức nở.</p>
+<p>Hiếu Đế ánh mắt từ Thái hậu trên người di động đến trên mặt đất trên đoản kiếm, trong mắt hiện lên tước tước muốn thử thần thái, chậm rãi mại động cước bộ.</p>
+<p>Từ phòng trong truyền ra Thái hậu kêu rên khởi, Thái hậu tẩm điện ngoại người liền càng ngày càng ít, cuối cùng chỉ còn lại có Hồng Cầm cùng mới vừa chạy tới lam vũ.</p>
+<p>Lam vũ ở bên ngoài gấp đến độ xoay vòng vòng, đột nhiên bắt lấy Hồng Cầm cánh tay, “Rốt cuộc là chuyện như thế nào? Bệ hạ vì cái gì đột nhiên tới an bình cung phát lớn như vậy hỏa!”</p>
+<p>“Ta cũng không biết” Hồng Cầm nhịn xuống cánh tay thượng đau đớn, hảo tính tình trả lời lam vũ.</p>
+<p>Lam vũ lại không hài lòng, há mồm liền phải tiếp tục chất vấn, “Nhưng......”</p>
+<p>Hồng Cầm dựng thẳng lên ngón tay đặt ở bên miệng, thấy lam vũ không nói chuyện nữa, mới chỉ chỉ tẩm điện nội.</p>
+<p>Lam vũ cứng đờ tại chỗ, trong mắt hiện lên các loại cảm xúc, oán hận ném ra Hồng Cầm cánh tay, quay đầu đôi mắt chớp cũng không chớp nhìn chằm chằm Thái hậu tẩm điện vị trí.</p>
+<p>Liền ở lam vũ kiên nhẫn lại một lần hao hết, lại muốn tìm Hồng Cầm phiền toái thời điểm, tẩm điện đại môn đột nhiên bị người từ bên trong đẩy ra, Hiếu Đế khoanh tay từ bên trong đi ra, sải bước từ quỳ trên mặt đất lam vũ cùng Hồng Cầm bên người trải qua.</p>
+<p>Lam vũ chưa thấy được Hiếu Đế vừa rồi nổi điên bộ dáng, không chờ Hiếu Đế tiếng bước chân hoàn toàn biến mất, liền gấp không chờ nổi từ trên mặt đất bò dậy, hướng tới Thái hậu tẩm điện mở rộng ra cửa phòng chạy tới.</p>
+<p>Hồng Cầm cố ý nhiều đợi một chút, không nghe ra Hiếu Đế bước chân dừng lại, mới cũng dẫn theo váy đuổi theo lam vũ chạy tiến tẩm điện.</p>
+<p>Trước một bước tiến vào tẩm điện lam vũ, chính ngồi dưới đất nửa ôm cả người run rẩy Thái hậu.</p>
+<p>Trên mặt nàng nước mắt nhiều đến giống như là mới vừa bị nước mưa cọ rửa quá dường như, ngay cả cầm dược bình tay ngăn không được đang run rẩy.</p>
+<p>Hồng Cầm thấy thế, lập tức đi tìm nước ấm, sau đó từ lam vũ trong tay đoạt lấy dược bình đem bên trong thuốc viên trong nước ấm hóa khai, cầm cái muỗng thật cẩn thận đút cho Thái hậu.</p>
+<p>Chờ đem nửa cái chung trà nùng khổ nước thuốc cho Thái hậu uy đi xuống, Hồng Cầm mới quay đầu, ôn thanh đối lam vũ nói, “Chúng ta trước đem Thái hậu dọn đến trên giường đi, ngươi cho Thái hậu sửa sang lại hạ dung nhan, ta thu thập hạ trong phòng, lại làm cung nhân tiến vào hầu hạ.”</p>
+<p>Lam vũ biên khụt khịt biên gật đầu, Hồng Cầm một cái mệnh lệnh, nàng một cái hành động, đầy mặt thất thần cùng nghĩ mà sợ.</p>
+<p>Thái hậu lần này run rẩy thời gian xa so lần trước trường, trung gian thậm chí ngất xỉu hoàn toàn mất đi ý thức.</p>
+<p>Thẳng đến ngày hôm sau, Thái hậu mới ở hôn mê một ngày một đêm sau tỉnh lại, liền đôi mắt lại so với từ trước hỗn độn rất nhiều, nàng quay đầu nhìn về phía bên cạnh người thủ Hồng Cầm, “Ta ngủ bao lâu?”</p>
+<p>“Hồi nương nương nói, hiện tại đã là ngày hôm sau buổi chiều.” Hồng Cầm rũ xuống lông mi, từ Thái hậu mở to mắt sau, liền đã nhận ra Thái hậu trên người sôi trào lửa giận.</p>
+<p>“Hôm qua Hoàng thượng cùng ai gia nói, hắn ở ngày hôm qua đại triều hội trung hạ lưỡng đạo thánh chỉ...... Tê” Thái hậu khi nói chuyện bất tri bất giác đè lại dưới thân giường đệm, tác động đến bị băng bó ngón tay, đau đến hít hà một hơi.</p>
+<p>Hồng Cầm lại không ở trước tiên đi quan tâm Thái hậu ngón tay, mà là không tiếng động quỳ trên mặt đất, cúi đầu chuyên chú nhìn bên hông hoa văn.</p>
+<p>Thái hậu cũng không quan tâm chính mình ngón tay, nàng nhìn đến Hồng Cầm phản ứng sau, không tiếng động nhắm mắt lại, trong suốt nước mắt theo khóe mắt không tiếng động chảy xuống</p>
+<p>Kia phong thánh chỉ là thật sự, không phải nằm mơ.</p>
+<p>Hiếu Đế thật sự hạ chỉ vì Tống Lương Từ sửa lại án xử sai, còn truy phong Tống Lương Từ vì Hoài Ninh quận vương.</p>
+<p>Thật lâu sau sau, trên giường mới lại lần nữa vang lên Thái hậu khàn khàn thanh âm, “Lục vận đâu?”</p>
+<p>Hồng Cầm nắm khăn ở trên mặt ấn ấn, muộn thanh nói, “Lục vận tỷ tỷ đi.”</p>
+<p>Thái hậu từ đứng dậy, ánh mắt thâm trầm nhìn Hồng Cầm, “Ngươi tới”</p>
+<p>Hồng Cầm đầu gối hành tới gần Thái hậu, ngẩng đầu nhìn Thái hậu trong ánh mắt tràn đầy thuận theo cùng lo lắng, cùng hôm qua đột nhiên xông tới Hiếu Đế muốn rút kiếm chém người, Hồng Cầm lại không chịu rời đi khi nhìn Thái hậu ánh mắt giống nhau như đúc.</p>
+<p>Thái hậu đột nhiên liền mất đi vô nghĩa tâm tình, nàng nhìn về phía đối diện giường Bạt Bộ bàn gỗ, đối Hồng Cầm nói, “Đem ta trên tay nhẫn ấn ở bàn gỗ phần lưng ao hãm, ngươi mang theo bên trong lệnh bài ra cung, đi lộng vân ngõ nhỏ đếm ngược đệ tam hộ gõ cửa, nói là từ vùng sông nước tới thăm người thân người.”</p>
+<p>Hồng Cầm tiếp nhận Thái hậu ném lại đây nhẫn, cẩn thận đem Thái hậu nói ghi tạc trong lòng.</p>
+<p>Thấy Hồng Cầm ngoan ngoãn lại nghiêm túc, Thái hậu ngữ tốc càng lúc càng nhanh.</p>
+<p>Từ trước là lục vận thế nàng liên hệ nhà mẹ đẻ người, hiện giờ lục vận không có, theo lý mà nói, nàng hẳn là dùng lam vũ mới là, nhưng Thái hậu ghét bỏ lam vũ xúc động dễ giận, sợ lam vũ hỏng rồi nàng đại sự.</p>
+<p>Trừ bỏ làm Hồng Cầm phân biệt đi mấy cái địa phương dùng bất đồng phương thức kêu cửa, Thái hậu còn làm Hồng Cầm truyền ra nàng bị bệnh tin tức, cấp nào đó phủ đệ đi tin, làm đương gia phu nhân tiến cung thỉnh an.</p>
+<p>Hồng Cầm đem Thái hậu công đạo mỗi cái tên chặt chẽ ghi tạc trong lòng, trừ bỏ chiêu cùng đại trưởng công chúa chờ thường xuyên cùng an bình cung lui tới người, còn có chưa bao giờ cùng an bình cung từng có lui tới phu nhân.</p>
+<p>Mới vừa trở lại khánh sơn hành cung, Tống Bội Du sẽ biết an bình cung đã phát sinh hết thảy.</p>
+<p>Đối với hoàng thất khu vực săn bắn dã thú bạo động cùng đằng xà vệ ám sát đầu sỏ gây tội là Thái hậu, Tống Bội Du sớm có suy đoán.</p>
+<p>Ở đều không phải là có huyết hải thâm thù dưới tình huống, Hiếu Đế còn không đến mức đối hắn cùng trọng dịch dùng ra đả thương địch thủ 800, tự tổn hại phiên bội chiêu số.</p>
+<p>Ngược lại là đối hắn hận thấu xương, lại bắt chẹt Hiếu Đế nhược điểm, còn vì Hiếu Đế tìm kiếm hảo thay thế phẩm Thái hậu, dùng ra bậc này một hòn đá ném hai chim kế sách thập phần hợp lý.</p>
+<p>Đến nỗi Hiếu Đế cùng Thái hậu chi gian hỗn loạn quan hệ, Tống Bội Du chỉ có thể nói là ứng câu kia cách ngôn.</p>
+<p>Rồng sinh rồng, phượng sinh phượng, lão thử hài tử sẽ đào thành động.</p>
+<p>Không biết Khánh đế năm đó cùng chiêu cùng đại trưởng công chúa cẩu thả thời điểm, hay không có đoán trước đến, hắn băng hà sau, hắn hậu cung phi tần sẽ bị nhi tử ‘ kế thừa ’.</p>
+<p>Trước sau đem Yến quốc hành trình đương thành du ngoạn, đối Yến quốc việc không chút nào quan tâm trọng dịch, ở nghe được an bình cung xong việc, bỗng nhiên đối yến cung có càng nhiều hứng thú, còn chuyên môn tìm cá nhân cho hắn giảng Yến quốc hoàng thất chuyện xưa.</p>
+<p>Tuy rằng không có Khánh đế cùng chiêu cùng đại trưởng công chúa, Hiếu Đế cùng Thái hậu kính bạo, nhưng thắng ở hiếm lạ cổ quái, so thoại bản tử còn tống cổ thời gian.</p>
+<p>Tống Bội Du có nhàn thời điểm, cũng đi cùng trọng dịch cùng nhau nghe chuyện xưa, trang bị trên tay hắn tên càng ngày càng nhiều danh sách, thường thường có thể đạt được thập phần không tồi hiệu quả.</p>
+<p>Ở khoảng cách Hiếu Đế sinh nhật chỉ còn lại có nửa tháng thời điểm, nguyện ý tiếp thu Yến quốc mời quốc gia sở phái ra sứ thần phần lớn tới Yến quốc, cũng lục tục trụ đã đơn giản sửa chữa xong khánh sơn hành cung.</p>
+<p>Trong đó Sở quốc cùng Tây Lương bổn không nghĩ phó tiến Yến quốc mời, lại ở thu được Vĩnh Hòa Đế tin sau, thay đổi chủ ý.</p>
+<p>Sở quốc sứ thần là Tống Bội Du cùng trọng dịch lão người quen, Sở quốc Tương Vương.</p>
+<p>Tây Lương sứ thần còn lại là Lương vương bản nhân.</p>
+<p>Lương vương tới Hàm Dương sau sau đó không lâu, liền từ Hàm Dương xuất phát thẳng đến Yến quốc, trong lúc cơ hồ ngày đêm kiêm trình, chỉ ở Triệu yến biên cảnh mạc huyện dừng lại ba ngày.</p>
+<p>Duyện Châu cùng Thanh Châu làm Yến quốc lão hàng xóm, cũng phái tới sứ thần, thả so đường xa mà đến Tương Vương cùng Lương vương tới càng sớm.</p>
+<p>Chỉ có Lê quốc cùng Trần Quốc sứ thần còn chưa tới.</p>
+<p>Tống Bội Du đã biết, Lê quốc lâm thời thay đổi chủ ý, sẽ không lại phái sứ thần tới Yến quốc.</p>
+<p>Lê hoàng đã ở nửa tháng trước băng hà, toàn bộ Lê quốc lâm vào hỗn loạn, so với năm đó lão vệ hoàng giá băng hậu vệ quốc hỗn loạn không chút nào kém cỏi.</p>
+<p>Năm đó lão vệ hoàng giá băng sau, Vệ Quốc ba lượng thiên liền đổi một đời hoàng đế.</p>
+<p>Hiện giờ Lê quốc, lại là từ lê hoàng giá băng sau, liền rốt cuộc không tuyển ra tới hoàng đế.</p>
+<p>Các thế gia còn tại giằng co trung, ai cũng không thể thuyết phục ai.</p>
+<p>Dù sao quyền lực tại thế gia trong tay, không có hoàng đế Lê quốc cũng làm theo vận chuyển, dứt khoát làm các hoàng tử trước giữ đạo hiếu ba tháng, lại quyết định do ai kế thừa ngôi vị hoàng đế.</p>
+<p>Ở cái này thời điểm mấu chốt, Lê quốc thế gia sở hữu tinh lực đặt ở quốc nội ngôi vị hoàng đế thượng, ai không muốn phân thần cùng Yến quốc xã giao.</p>
+<p>Đến nỗi Trần Quốc sứ thần......</p>
+<p>Không chỉ có Tống Bội Du thực quan tâm còn chưa tới Trần Quốc sứ thần, trọng dịch so Tống Bội Du càng quan tâm còn chưa tới Trần Quốc sứ thần.</p>
+<p>Cụ thể biểu hiện làm trọng dịch cố ý làm tới phúc đi tìm không có đánh dấu phi tiêu tới, còn tự mình cấp tân phi tiêu lần thứ hai mài bén.</p>
+<p>Tiết Lâm dám đến Yến quốc, trọng dịch liền dám giống sát ‘ Tiết Lâm ’ dường như, sạch sẽ lưu loát giết Tiết Lâm.</p>
+<p>Lại đợi năm ngày, Trần Quốc sứ thần cũng khoan thai tới muộn, tới khánh sơn hành cung, trọng dịch cùng Tống Bội Du như cũ không có thể chờ đến Tiết Lâm.</p>
+<p>Bởi vì Tiết Lâm đột nhiên bị bệnh, Trần Quốc sứ thần từ Tiết Lâm mang đội biến thành từ Tiết Lâm đường đệ, Nam Dương quận vương mang đội.</p>
+<p>Trần Quốc sứ thần dọn nhập khánh sơn hành cung ngày ấy, toàn bộ khánh sơn hành cung náo nhiệt cực kỳ.</p>
+<p>Nguyên nhân vô hắn, người nhiều.</p>
+<p>Trọng dịch quang minh chính đại đứng ở Triệu quốc sứ thần đặt chân cung điện nóc nhà nhìn Trần Quốc sứ thần phương hướng, chỉ liếc mắt một cái phải ra kết luận, “2500 người.”</p>
+<p>Tống Bội Du cầm Lương vương cho hắn lễ gặp mặt quạt xếp, nhẹ nhàng nện ở lòng bàn tay, cười nói, “Lúc trước điện hạ mang kẻ hèn 600 người tới, Yến quốc còn ra sức khước từ, muốn cho điện hạ đem 500 kỵ binh khiển hồi Triệu quốc. Hiện giờ lại chịu làm Trần Quốc sứ thần mang năm lần cùng Triệu quốc kỵ binh số lượng trần quân tiến vào Yến quốc cảnh nội, có thể thấy được yến hoàng đối Thái hậu hiếu tâm.”</p>
+<p>Đồng dạng đứng ở nóc nhà Tương Vương cùng Lương vương hai mặt nhìn nhau, tổng cảm thấy Tống Bội Du lúc này biểu tình thập phần vi diệu, lại nói không nên lời cụ thể là không đúng chỗ nào.</p>
+<p>Trần Quốc sứ thần cũng trụ tiến khánh sơn hành cung ngày hôm sau, Lạc Dương Hiếu Đế cũng mang theo tiền triều hậu cung trụ tiến khánh sơn hành cung.</p>
+<p>Lúc này, khoảng cách Hiếu Đế ngày sinh còn có cuối cùng ba ngày.</p>
+<p>Khánh sơn hành cung yến thần đột nhiên biến nhiều, Tống Bội Du cũng đi theo bận rộn lên, mỗi ngày có vô số thiệp đưa đến Triệu quốc sứ thần ở tạm cung điện, mời Tống Bội Du đi các nơi tiểu tụ.</p>
+<p>Đối với như vậy thiệp, Tống Bội Du ai đến cũng không cự tuyệt, mỗi lần muốn ở trong yến hội lặp lại Trần Quốc sứ thần vào ở khánh sơn hành cung cùng ngày, hắn đối Tương Vương cùng Lương vương nói qua nói.</p>
+<p>‘ yến hoàng đối Thái hậu hiếu tâm đáng khen. ’</p>
+<p>Đại bộ phận người nghe xong Tống Bội Du nói mặt sau lộ xấu hổ, lại là bởi vì Tống Bội Du trong lời nói Yến quốc đối Triệu quốc sứ thần cùng Trần Quốc sứ thần khác nhau đối đãi.</p>
+<p>Chỉ có cực nhỏ bộ phận người, sau khi nghe xong Tống Bội Du nói sau sẽ lộ ra như suy tư gì biểu tình.</p>
+<p>Hiếu Đế ngày sinh trước một ngày, Tống Bội Du đối ứng Ngô thị mời đi dự tiệc, ở trong yến hội lại nói giống nhau như đúc nói.</p>
+<p>Rượu quá ba tuần sau, Tống Bội Du liền lấy cớ ngày mai chính là Hiếu Đế ngày sinh, hắn phải đi về sớm làm chuẩn bị mà cáo từ.</p>
+<p>Tống Bội Du đi rồi, Ngô kim phi từ trưởng tôn đỡ đi hoa viên tán mùi rượu, hỏi cùng Tống Bội Du tuổi xấp xỉ trưởng tôn, “Ngươi cảm thấy Tống Bội Du như thế nào?”</p>
+<p>Ngô nhạc khang trầm tư một hồi, giữa mày hiện lên đáng tiếc, “Cả ngày xen lẫn trong lối buôn bán trung cùng thương nhân tính toán chi li, có thất thế gia tử phong độ.”</p>
+<p>Ngô kim phi vuốt râu mà cười, ý bảo Ngô nhạc khang tiếp tục nói.</p>
+<p>“Đã nhiều ngày ta tổng nghe người ta nói, hắn gặp người liền oán giận Triệu quốc Thái tử chỉ dẫn theo 600 người tới, Trần Quốc Nam Dương quận vương lại mang theo 2500 người......” Ngô nhạc khang lắc lắc đầu.</p>
+<p>Ngô nhạc khang có thể lý giải Tống Bội Du khó chịu, lại không thể lý giải Tống Bội Du gặp người oán giận hành vi.</p>
+<p>Đại trượng phu ăn mệt, còn lấy nhan sắc đó là, như là hậu trạch ăn không ngồi rồi bà ba hoa dường như nơi nơi oán giận là chuyện như thế nào?</p>
+<p>Sợ người khác không biết chính mình vô năng?</p>
+<p>Liền tính Tống Bội Du là bởi vì cùng Thái hậu cũ thù, mới gắt gao bắt lấy Thái hậu nhà mẹ đẻ Trần Quốc không chịu buông tay, cũng chỉ sẽ có vẻ Tống Bội Du không chỉ có tính toán chi li còn không có lòng dạ đáng nói.</p>
+<p>Ai không biết Tống thị mới vừa ở cùng Thái hậu giằng co trung chiếm hết thượng phong.</p>
+<p>Hoài Ninh quận vương sinh sôi đem Thái hậu khí đến nằm trên giường không dậy nổi.</p>
+<p>Ở chiếm hết thượng phong dưới tình huống, như cũ bắt lấy không đau không ngứa sự tình theo đuổi không bỏ.</p>
+<p>Quả thực đem thương nhân liền cực nhỏ tiểu lợi không buông tha bản sắc, thể hiện vô cùng nhuần nhuyễn.</p>
+<p>Nếu Tống Bội Du là bắt lấy có thể đem Thái hậu hoàn toàn đánh ch·ế·t sự không bỏ, Ngô nhạc khang ngược lại muốn xem trọng Tống Bội Du.</p>
+<p>Ngô kim liếc mắt đưa tình trung hiện lên ngoài ý muốn, “Tống Bội Du không phải lần đầu tiên nói chuyện này?”</p>
+<p>Ngô nhạc khang đầy mặt một lời khó nói hết.</p>
+<p>Bởi vì Ngô kim phi vẫn luôn ở trước mặt hắn các loại khen Tống Bội Du, còn cố ý dặn dò hắn nhiều cùng Tống Du bội lui tới.</p>
+<p>Xuất phát từ nào đó khó có thể nói rõ cảm xúc, từ tới khánh sơn hành cung sau, Ngô nhạc khang vẫn luôn đang âm thầm chú ý Tống Bội Du.</p>
+<p>Kết quả chính là hoàn toàn thất vọng.</p>
+<p>Có lẽ Tống Bội Du là cái ưu tú thương nhân, có thể một tay chế tạo kỳ hóa thành truyền kỳ, còn có thể không ngừng phục khắc cái này truyền kỳ.</p>
+<p>Nhưng cũng gần là cái thương nhân thôi.</p>
+<p>Ngô kim phi lại không bởi vì Ngô nhạc khang phiến diện chi từ, liền lập tức thay đổi đối Tống Bội Du cái nhìn.</p>
+<p>Hắn cẩn thận hồi tưởng Tống Bội Du nói này khởi Trần Quốc sứ thần khi thần sắc cùng ngữ khí, giữa mày nếp uốn càng ngày càng khắc sâu, bỗng nhiên nói, “Là ai đi nghênh đón Triệu quốc sứ thần cùng Trần Quốc sứ thần tới?”</p>
+<p>Ngô nhạc khang sửng sốt, hắn không nghĩ tới Ngô kim phi sẽ cẩn thận hồi tưởng chuyện này, miệng lại so với đầu óc mau, “Là chiêu cùng đại trưởng công chúa trưởng tôn Trần Ngôn Chu tự mình đi nghênh đón.”</p>
+<p>Ngô kim phi nheo lại đôi mắt, cẩn thận cân nhắc chuyện này.</p>
+<p>Chiêu cùng đại trưởng công chúa nguyên bản chỉ là cái không chớp mắt thứ nữ, thẳng đến Khánh đế đăng cơ sau, bọn tỷ muội phong hào là thanh hà, an dương chờ địa danh, chỉ có không chớp mắt chiêu cùng đại trưởng công chúa được đến ‘ chiêu cùng ’ như vậy hảo ngụ ý phong hào.</p>
+<p>Cái này không chớp mắt thứ nữ, mới tiến vào triều thần tầm mắt.</p>
+<p>Ngô kim phi nhớ rất rõ ràng, năm đó chiêu cùng trưởng công chúa mới vừa định ra phong hào khi, từng có nhiều danh đồng liêu thượng thư phản đối, trong đó liền bao gồm bạn tốt Tống Lương Từ.</p>
+<p>Nhưng Khánh đế tại đây sự kiện thượng lại hết sức cố chấp, chính là đỉnh quần thần áp lực, đem chiêu cùng đại trưởng công chúa phong hào tạp thật.</p>
+<p>Từ đây lúc sau, chính là chiêu cùng đại trưởng công chúa phong cảnh vô hạn nửa đời, đem nàng sở hữu cùng cha khác mẹ tỷ muội ép tới không dám ngẩng đầu.</p>
+<p>Tuy rằng rất nhiều người cho rằng chiêu cùng đại trưởng công chúa thâm đến Khánh đế sủng ái là mượn Quý phi quang, bởi vì từ Trần Quốc mà đến Quý phi cùng chiêu cùng đại trưởng công chúa phá lệ hợp ý, Khánh đế mới có thể chú ý tới chiêu cùng đại trưởng công chúa.</p>
+<p>Nhưng Ngô kim phi tổng cảm thấy cái này cách nói thập phần không khoẻ.</p>
+<p>Ít nhất ở chiêu cùng đại trưởng công chúa được đến ‘ chiêu cùng ’ cái này phong hào thời điểm, Quý phi còn ở Trần Quốc.</p>
+<p>Thái hậu cùng chiêu cùng đại trưởng công chúa quan hệ thân mật người phi thường có thể đạt được cũng là sự thật.</p>
+<p>Chiêu cùng đại trưởng công chúa trưởng tôn ở đối mặt Triệu quốc sứ thần cùng Trần Quốc sứ thần khi, là bất đồng thái độ......</p>
+<p>Trừ bỏ chiêu cùng đại trưởng công chúa ở ngoài, có thể hay không còn có những người khác cũng sẽ bị Thái hậu ảnh hưởng, bất tri bất giác thân cận Trần Quốc?</p>
+<p>Này không phải cái hảo dấu hiệu.</p>
+<p>Ngô kim phi gục xuống trong ánh mắt hiện lên khinh thường.</p>
+<p>Triệu quốc cùng Yến quốc vốn là cùng căn cùng nguyên, Dực Châu rất nhiều thế gia ở U Châu có phần chi, phản chi cũng thế.</p>
+<p>Phá lệ thân cận cũng là hẳn là.</p>
+<p>Trần Quốc là chút thứ gì?</p>
+<p>Ở Man tộc thiết kỵ tàn sát bừa bãi khi, không biết thủ vệ non sông, chỉ biết bỏ gia bỏ nghiệp khó thoát ngoạn ý nhi.</p>
+<p>Phi!</p>
+<p>“Xuẩn tiểu tử, ngươi kém xa!” Ngô kim phi tức giận ở Ngô nhạc khang trên đầu chụp hạ, cũng không hề yêu cầu Ngô nhạc khang đỡ, xoay cái phương hướng, bước đi như bay rời đi.</p>
+<p>Sắc trời thượng sớm, hắn muốn đi tìm đại tư mã cùng Đại Tư Không kia hai cái lão đông tây tâm sự.</p>
+<p>Ngô nhạc khang che lại bị chụp đầu, lòng tràn đầy không phục, đi nhanh đuổi theo Ngô kim phi.</p>
+<p>Hắn hôm nay thế nào cũng phải lộng minh bạch, hắn đến tột cùng cùng tính toán chi li, toàn vô thế gia phong độ Tống Bội Du kém ở nơi nào.</p>
+<p>Ba ngày thời gian giây lát lướt qua.</p>
+<p>Hiếu Đế ngày sinh cùng ngày, Tống Bội Du cố ý xuyên thân thêu kim sắc ám văn hồng y phục.</p>
+<p>Liền tính bắn thượng vết máu, cũng sẽ không thực rõ ràng.</p>
+<p>Tác giả có lời muốn nói Cảm ơn “Đằng nguyên đồng tịch”, “Lâm 柍” dinh dưỡng dịch</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong110.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong112.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "ta-o-loan-the-lam-quyen-than";
+const NOVEL_TITLE = "Ta ở loạn thế làm quyền thần";
+const CHAPTER_TITLE = "Chương 111, ba hợp một";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

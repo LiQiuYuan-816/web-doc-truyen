@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chương 19, Hàm Dương</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        Ta ở loạn thế làm quyền thần
+      </h1>
+      <div class="novel-meta">
+        <span>Chương 19, Hàm Dương</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong18.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong20.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>“Sáo khôi?” Tống Bội Du theo bản năng nắm chặt Tống Cẩn Du góc áo, không rõ sự tình như thế nào đột nhiên bắt đầu triều thần quái phương hướng phát triển.</p>
+<p>Một lần nữa đầu thai sau, Tống Bội Du rất khó không đối chuyện quỷ thần phát lên kính sợ tâm.</p>
+<p>Tống Cẩn Du thật lâu không nghe thấy Tống Bội Du đáp lời, cảm thấy kỳ quái quay đầu đi xem, mới phát hiện Tống Bội Du sắc mặt lại lần nữa tái nhợt xuống dưới, chính liều mạng hướng trên người hắn dựa. Tống Cẩn Du tức khắc dở khóc dở cười, từ trong tay áo nhảy ra cái bàn tay đại, phảng phất là ngọc bội dường như cây sáo cấp Tống Bội Du xem, “Ta nói chính là sáo khôi là dùng đặc thù thủ pháp dưỡng tử sĩ, ngươi suy nghĩ cái gì?”</p>
+<p>Tống Bội Du nắm chặt Tống Cẩn Du góc áo ngón tay dần dần khôi phục huyết sắc, ánh mắt lên án nhìn Tống Cẩn Du, “Là ngươi nói nữ hài kia đã sớm đã ch·ế·t, ta sao có thể không hướng địa phương khác tưởng.”</p>
+<p>“Nàng cùng đã ch·ế·t lại có cái gì khác nhau.” Tống Cẩn Du lạnh giọng nói, “Ngươi xem kia nữ hài năm sáu tuổi bộ dáng, trên thực tế cốt linh đã vượt qua hai mươi, so nguyên bản ôm nàng phụ nhân còn muốn lớn tuổi.”</p>
+<p>Tống Bội Du nhớ lại cùng ngày tình cảnh, xác định nữ hài đối phụ nhân nhụ mộ chi tình làm không được giả, một ít thiên chân trĩ ấu phản ứng cũng vô cùng tự nhiên, trong lòng hoảng sợ, khô khốc mở miệng, “Kia nàng như thế nào sẽ biến thành như vậy.”</p>
+<p>Tống Cẩn Du liếc Tống Bội Du khó coi sắc mặt, không hề giấu giếm đem sáo khôi bồi dưỡng quá trình nói cho Tống Bội Du.</p>
+<p>Tìm kiếm tuổi không đến bảy tuổi hài tử, làm cho bọn họ tập võ đồng thời phối hợp chỉ định chén thuốc, như vậy những cái đó hài tử sẽ không bao giờ nữa hội trưởng đại, còn sẽ ở chén thuốc ảnh hưởng hạ dần dần mất đi ký ức cùng tự hỏi năng lực.</p>
+<p>Cái này quá trình sẽ làm đại lượng nội tâm cảm xúc quá mức mẫn cảm người trực tiếp lâm vào điên cuồng, chỉ có thiếu bộ phận nhân tài có thể ở dược vật dưới tác dụng trở thành giấy trắng.</p>
+<p>Nhưng mà mặt sau quá trình chỉ biết càng khó ngao.</p>
+<p>Sáo khôi, tự nhiên là chịu cây sáo thao tác con rối.</p>
+<p>Có thể làm đã biến thành giấy trắng thả mất đi tự hỏi năng lực người biến thành nghe lời con rối phương thức, chỉ có thâm nhập linh hồn trừng phạt. Cho dù điên rồi, này đó sáo khôi vẫn là sẽ bởi vì thống khổ mà đem tiếp nhận mệnh lệnh biến thành bản năng.</p>
+<p>Ngày thường vô luận cỡ nào vô hại, thậm chí tàn tật sáo khôi, một khi nghe thấy tiếng sáo liền sẽ nháy mắt biến thành nhất kh·ủ·ng b·ố sát thủ. Bọn họ chỉ có một cái mục đích, đó chính là đem mục tiêu một kích mất mạng.</p>
+<p>Bọn họ thậm chí không cần v·ũ kh·í, bởi vì bọn họ tự thân chính là nhất sắc bén v·ũ kh·í.</p>
+<p>“Tiền triều khai quốc hoàng đế cho rằng sáo khôi phương thức huấn luyện có nghịch thiên cùng, hạ lệnh không được bất luận cái gì thế gia lại bồi dưỡng sáo khôi, cũng đem sở hữu cùng sáo khôi có quan hệ tư liệu phá hủy, không nghĩ tới khi cách 300 năm, sáo khôi vẫn là không có diệt sạch.” Tống Cẩn Du khép hờ đôi mắt, bên miệng châm biếm không biết là đối tiền triều khai quốc hoàng đế, vẫn là đối như cũ ở bồi dưỡng sáo khôi người.</p>
+<p>Tống Bội Du an tĩnh tiêu hóa Tống Cẩn Du trong lời nói tin tức, chỉ vào Tống Bội Du trong tay xanh biếc cây sáo nói, “Chính là một khi thao tác sáo khôi người bắt đầu thổi sáo, không phải tất cả mọi người biết có sáo khôi xuất hiện, yêu cầu phòng bị sao?”</p>
+<p>Tống Cẩn Du tay lại đi phía trước duỗi hạ, “Ngươi thổi thổi là cái gì thanh âm.”</p>
+<p>Tống Bội Du liên tục lui về phía sau, trong mắt tràn đầy ghét bỏ.</p>
+<p>Tống Cẩn Du thấy thế cũng không miễn cưỡng, ngược lại đem cây sáo đặt ở chính mình bên miệng.</p>
+<p>Cùng ngày tìm được cây sáo đã sớm tiêu hủy, Tống Cẩn Du trên tay cái này bất quá là Vĩnh Hòa Đế sai người phỏng chế đồ dỏm.</p>
+<p>Tống Cẩn Du thổi nửa ngày, Tống Bội Du lại không nghe thấy bất luận cái gì thanh âm, nếu không phải hai người gần trong gang tấc, Tống Bội Du đều phải hoài nghi Tống Cẩn Du có phải hay không ở giả thổi sáo đậu hắn.</p>
+<p>“Này......” Tống Bội Du trong đầu linh quang hiện lên, “Sáo khôi có thể nghe thấy chúng ta nghe không thấy thanh âm?”</p>
+<p>Tống Cẩn Du mắt lộ ra tán thưởng, khẳng định Tống Bội Du suy đoán, “Ngày ấy Dương huyện thích khách trung, chỉ có tiểu nữ hài là sáo khôi, phụ nhân cùng thao tác tiểu nữ hài người là tử sĩ, mặt khác đều là bị kích động thật lưu dân. Bệ hạ người tuy rằng ở Tam hoàng tử nhắc nhở hạ kịp thời tìm được rồi thao tác tiểu nữ hài người, cũng đoạt hạ cây sáo, lại không có thể ngăn cản người nọ uống thuốc độc. Trước mắt chỉ có chứng cứ chỉ hướng chiếm cứ ở Giang Nam Trần Quốc, ngược lại làm bệ hạ tâm sinh nghi lự, không hảo dễ dàng làm khó dễ.”</p>
+<p>Tống Bội Du nhanh chóng hồi tưởng có quan hệ với Trần Quốc tin tức.</p>
+<p>Năm đó Đột Quyết nam hạ, tiền triều vừa đánh vừa lui, một đường chạy tới Giang Nam, đem phương bắc thổ địa chắp tay nhường cho Đột Quyết.</p>
+<p>Tiền triều lại không bởi vậy liền an ổn xuống dưới, ngắn ngủn 20 năm thay đổi 40 vị hoàng đế, nhưng phàm là hoàng tộc nam đinh, vô luận 70 lão ông vẫn là sinh ra chỉ có ba ngày trẻ mới sinh đều ngồi trên quá đế vị.</p>
+<p>Lại qua mười năm, tiền triều cuối cùng một vị hoàng đế băng hà, thế nhưng rốt cuộc tìm không ra một người có tiền triều huyết mạch nam đinh, tiền triều như vậy hoàn toàn huỷ diệt.</p>
+<p>Hiện giờ từ, dương nhị châu xưng Trần Quốc, hoàng đế xuất từ nguyên bản Dương Châu thế gia Tiết thị.</p>
+<p>Trần Quốc cùng Yến quốc cùng Triệu quốc đều ít nhất cách hai cái quốc gia, ám sát Vĩnh Hòa Đế vô luận thành công cùng không, đối bọn họ tới nói đều không có ích lợi nhưng lấy, ngược lại có khả năng lớn mạnh nước láng giềng, trách không được Vĩnh Hòa Đế sẽ do dự.</p>
+<p>“Như thế, ngươi tổng không cần lại đối việc này nhớ mãi không quên, quá lâu như vậy còn sẽ làm ác mộng đi?” Tống Cẩn Du thấp giọng nói.</p>
+<p>Tống Bội Du sửng sốt mới phản ứng lại đây Tống Cẩn Du là đang nói hắn vừa rồi cái khó ló cái khôn nói ra lời nói dối. Sờ sờ cộm đến hắn phía sau lưng sinh đau cái rương, Tống Bội Du ngây ngô cười cầu Tống Cẩn Du bồi hắn dùng bữa tối.</p>
+<p>Hắn mới vừa phiên cái thuyền lớn, cũng không thể lại phiên thuyền nhỏ.</p>
+<p>Bằng không chính là hắn ch·ế·t đi thân cha sống lại, hôm nay cũng thế nào cũng phải ai phạt không thể.</p>
+<p>Tống Cẩn Du vốn là không tính toán lại dùng thiện, nề hà hắn ở cung yến thượng xã giao chiếm đa số, cơ bản đều ở uống rượu, thấy Tống Bội Du ăn thơm ngọt, cũng nhịn không được thêm chén cơm.</p>
+<p>Huynh đệ hai người chính là làm phòng bếp nhỏ bỏ thêm thứ đồ ăn mới thỏa mãn buông chiếc đũa.</p>
+<p>Lấp đầy bụng, một ngày mệt mỏi cũng dũng đi lên, Tống Cẩn Du thay quần áo thời điểm đã đơn giản tắm gội rửa mặt đánh răng quá, lúc này cũng lười đến lại hồi chính mình sân, dù sao Tống Bội Du cũng là trang bệnh, sẽ nghỉ ngơi ở Tống Bội Du này.</p>
+<p>Xác định trên giường cái rương đã dọn đi Tống Bội Du thập phần hoan nghênh Tống Cẩn Du ngủ lại, Tống Cẩn Du mới vừa nói sáo khôi thời điểm hắn một không cẩn thận não bổ xa, đến nay còn có điểm phía trên, đang nghĩ ngợi tới đợi lát nữa đưa Tống Cẩn Du hồi đại phòng là, thuận tiện đem Tống cảnh trạch ôm trở về □□.</p>
+<p>Tống Cẩn Du chịu lưu lại, tự nhiên không thể tốt hơn.</p>
+<p>Hôm sau, Tống Cẩn Du sáng sớm liền phải đi thượng triều, Tống Bội Du dứt khoát cũng đi theo rời giường, vũ bộ kiếm pháp cường thân, tinh thần phấn chấn đi cấp Tống lão phu nhân thỉnh an cọ cơm sáng.</p>
+<p>Này vừa đi, thẳng đến buổi trưa cũng chưa có thể trở về.</p>
+<p>Thẳng đến Tống lão phu nhân thân thể mệt mỏi, muốn nghỉ trưa, Tống Bội Du mới có thể rảnh rỗi thoát thân.</p>
+<p>Trở lại Thiên Hổ cư, Tống Bội Du thu được Tống Cẩn Du khiến người truyền quay lại tới tin tức.</p>
+<p>Tống Cẩn Du đã thế hắn uyển cự trở thành Tam hoàng tử thư đồng, Tam hoàng tử bản nhân đối này không có bất luận cái gì cái nhìn, Vĩnh Hòa Đế tuy rằng tiếc nuối lại cũng không bắt buộc, chuyện này liền tính là đi qua.</p>
+<p>Nhưng không làm Tam hoàng tử thư đồng, không đại biểu Tống Bội Du còn có thể tại gia tiếp tục ăn không ngồi rồi.</p>
+<p>Tới cấp Tống Bội Du truyền tin râu dê từ trong tay áo móc ra trương gấp tốt giấy đưa cho Tống Bội Du, “Bệ hạ tuyển bảy vị cùng Tam hoàng tử tuổi tương đương thiếu niên cùng Tam hoàng tử cộng đồng đi học. Gia chủ làm ta cẩn thận cho ngài nói nói này bảy vị lai lịch, ngày sau ngài cùng bọn họ không thể thiếu gặp mặt giao tế.”</p>
+<p>Tống Bội Du ngón tay linh hoạt mở ra trang giấy, ánh mắt dừng lại ở nhất phía cuối ‘ Ngụy Trí Viễn ’ thượng, tổng cảm thấy có điểm vi diệu quen thuộc cảm.</p>
+<p>Râu dê cảm tạ Tống Bội Du ban tòa cùng nước trà điểm tâm, thoải mái hào phóng ngồi ở Tống Bội Du đối diện, từ danh sách trên cùng tên bắt đầu giới thiệu.</p>
+<p>“Lữ thị đã ở U Châu hưng thịnh tam triều, mặc dù là đối bệ hạ, sớm chút thâm niên thái độ cũng là chẳng quan tâm chỉ nguyện ý hành cái phương tiện. Thẳng đến bệ hạ chính thức xưng đế, Lữ thị thái độ mới hơi có hòa hoãn, cho phép tộc nhân cùng môn nhân vì bệ hạ hiệu lực. Lữ Kỷ cùng so thất gia lớn tuổi một tuổi, là Lữ thị gia chủ đích ấu tử, từ nhỏ bị chịu sủng ái, Lữ Kỷ cùng cũng khó tránh khỏi bởi vậy tâm cao khí ngạo.”</p>
+<p>“Lạc Dũng là nguyên hậu tam đệ, Kiến Ninh tướng quân ấu tử. Từ nhỏ dưỡng ở Thừa Ân hầu vợ chồng dưới gối, tuy rằng tập võ thiên phú tùy Kiến Ninh tướng quân, xúc động dễ giận tính tình lại hoàn toàn không giống Kiến Ninh tướng quân. Từ Kiến Ninh tướng quân tùy bệ hạ trở lại Hàm Dương, Lạc Dũng đã ăn không ít đánh, Thừa Ân hầu vợ chồng mỗi lần đều phải vì tôn tử cùng Kiến Ninh tướng quân nháo thượng một hồi, liền gia chủ cũng có điều nghe thấy.”</p>
+<p>......</p>
+<p>Tống Bội Du càng nghe càng cảm thấy chính mình cự tuyệt trở thành Tam hoàng tử thư đồng, là cái phi thường chính xác quyết định.</p>
+<p>Mỗi người không phải đích ấu tử chính là đích trưởng tử, nếu không chính là Yến quốc thế gia tiểu công tử.</p>
+<p>Thân phận kém cỏi nhất Bình Chương, phụ thân là vì cứu Vĩnh Hòa Đế ch·ế·t trận, chính mình từ nhỏ liền đi theo Tam hoàng tử bên người.</p>
+<p>Tống Bội Du thậm chí cảm thấy, nếu những người này tính tình thiếu chút nữa, hơn nữa Tam hoàng tử cái kia tính tình, vung tay đánh nhau thậm chí là huyết bắn đương trường cũng không phải hoàn toàn không có khả năng.</p>
+<p>“Cuối cùng là kiến xa tướng quân con một Ngụy Trí Viễn, hắn nhân duyên thực không tồi, ngày xưa ở trong quân doanh, phàm là cùng hắn ở chung quá người đều thập phần thích hắn, thất gia nhưng thật ra không cần lo lắng cùng Ngụy Trí Viễn ở chung không tới.” Râu dê cười nói.</p>
+<p>Tống Bội Du rũ xuống lông mi, ngón tay thon dài cung lên, một chút một chút nhẹ gõ cái bàn, đây là hắn tâm tình bực bội khi mới có động tác.</p>
+<p>Hắn tổng cảm thấy có thập phần quan trọng tin tức bị hắn xem nhẹ, lại trước sau đều tìm không thấy trọng điểm.</p>
+<p>Loại này ở giữa không trung nửa vời cảm thụ thật là làm người vô pháp nhẹ nhàng xuống dưới.</p>
+<p>Râu dê không phát hiện Tống Bội Du dị thường, uống ngụm trà tiếp tục nói, “Trừ cái này ra, Đại công chúa cùng Huệ Dương huyện chủ cũng sẽ ở học đường bàng thính. Đại công chúa là Túc Vương cùng Túc Vương phi trưởng nữ, Huệ Dương huyện chủ là phò mã nữ nhi.”</p>
+<p>Tống Bội Du thu hồi đặt ở trên bàn tay, cả người oa ở ghế dựa, muộn thanh nói, “Huệ Dương huyện chủ tên huý là cái gì.”</p>
+<p>Dò hỏi khuê các nữ tử tên huý là tối kỵ, râu dê lại liền lông mày cũng chưa động một chút, ngón tay dính nước trà ở trên bàn viết xuống ba chữ.</p>
+<p>Thôi tiên nghi</p>
+<p>Râu dê rời đi thư phòng sau, Tống Bội Du thống khổ che lại đầu.</p>
+<p>Hắn nhớ tới Ngụy Trí Viễn tên này vì cái gì như thế quen thuộc, còn có Huệ Dương huyện chủ thôi tiên nghi, tất cả đều là hắn xuyên qua trước xem đến kia bổn tiểu thuyết trung pháo hôi.</p>
+<p>Tác giả có lời muốn nói Tống Bội Du Thống khổ mặt nạ.jpg</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong18.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong20.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "ta-o-loan-the-lam-quyen-than";
+const NOVEL_TITLE = "Ta ở loạn thế làm quyền thần";
+const CHAPTER_TITLE = "Chương 19, Hàm Dương";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

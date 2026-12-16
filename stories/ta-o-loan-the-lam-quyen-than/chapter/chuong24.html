@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chương 24, Hàm Dương</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        Ta ở loạn thế làm quyền thần
+      </h1>
+      <div class="novel-meta">
+        <span>Chương 24, Hàm Dương</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong23.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong25.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Trọng dịch vừa ly khai, đầy người mùi rượu Túc Vương liền từ thiên điện lại đây, trong mắt đều là ý mừng, “Đại ca! Vân Dương bá đệ đệ đem Đông Cung mấy người kia mua trở về an trí. Ở tỷ tỷ trong phủ, ta tận mắt nhìn thấy đến Chu Tước đối Vân Dương bá đệ đệ nhìn với con mắt khác.”</p>
+<p>Vĩnh Hòa Đế hướng tới đệ đệ vẫy tay, trong mắt ý cười tỉ trọng dịch ở khi ngoại phóng đến nhiều, đem trọng dịch lấy nguyện ý thượng triều điều kiện đổi lấy Tống Bội Du làm hắn thư đồng sự tình nói cho Túc Vương.</p>
+<p>Cao hứng qua đi, Túc Vương mới hướng càng sâu tưởng, “Vân Dương bá rõ ràng uyển chuyển từ chối Tống Bội Du cấp Chu Tước làm bạn đọc sự, Tống Bội Du rồi lại chính mình tìm tới Chu Tước, bọn họ huynh đệ chính là có cái gì xấu xa.”</p>
+<p>Vĩnh Hòa Đế xua tay, khẽ cười nói, “Vân Dương bá cùng ta nhắc tới quá việc này, nói hắn kia đệ đệ còn nhỏ lại không định tính, làm hắn hiểu sai ý tư. Chỉ là ta không dự đoán được, hắn đệ đệ cư nhiên có bản lĩnh làm Chu Tước thay đổi ý tưởng.”</p>
+<p>“Là Chu Tước động tâm tư muốn bảo hạ kia bốn người, Tống Bội Du vừa vặn đụng phải đi cũng không nhất định.” Túc Vương thuận miệng suy đoán, không có quá để ở trong lòng.</p>
+<p>Với hắn mà nói, chỉ cần trọng dịch nguyện ý thay đổi ý tưởng chính là thiên đại hỉ sự. Đến tột cùng là vì kia bốn cái nô tài, vẫn là vì Tống Bội Du cũng không quan trọng.</p>
+<p>Túc Vương ở trưởng công chúa phủ uống lên không ít rượu, men say phía trên lại là ở Vĩnh Hòa Đế cung điện, phảng phất dỡ xuống trên người gông xiềng, nói chuyện âm điệu đều so ngày thường ngẩng cao, “Chu Tước nơi nào đều hảo, chính là không duyên cớ nhiều chút thiên chân cố chấp, hắn là ca ca duy nhất hài tử, trừ phi ta kỳ lân có thể ch·ế·t mà sống lại, nếu không hắn tương lai không kế vị liền chỉ có đường ch·ế·t có thể đi.”</p>
+<p>Nhớ tới năm đó ch·ế·t trận trưởng tử, Túc Vương bất tri bất giác rơi lệ đầy mặt, đem lòng tràn đầy bi thương chuyển thành đôi trọng dịch thương tiếc, khuôn mặt mạch vặn vẹo lên, “Đều do Mục thị kia tiện phụ, dung túng nàng phụ huynh làm ra như vậy đại nghịch bất đạo việc, chẳng những không biết hối cải còn làm trầm trọng thêm, quả thực uổng làm mẹ người!”</p>
+<p>Trên bàn ấm trà bị Túc Vương quét đến trên mặt đất, biến thành đầy đất mảnh nhỏ.</p>
+<p>Vĩnh Hòa Đế nắm chặt đệ đệ tay, mặt mày cũng thấy bi thương, “Phong cùng còn có nửa tháng liền sẽ trở về, nếu là năm đó kỳ lân...... Cũng cùng Mục thị thoát không ra quan hệ, ta tất yếu đem Mục thị mãn môn bầm thây vạn đoạn.”</p>
+<p>Túc Vương khuôn mặt ngược lại bình tĩnh trở lại, cười khổ nói, “Sẽ không cùng Mục thị tương quan, nếu không cũng sẽ không nửa điểm dấu vết cũng chưa lưu lại, đại ca đừng vì không phát sinh sự rối loạn nhiều năm ẩn nhẫn.”</p>
+<p>Năm đó Mục thị nữ sinh sản nháo ra như vậy đại nhiễu loạn, bọn họ huynh đệ đều có phán đoán, lại ngại với hình thức khẩn trương, trong lòng biết rõ ràng thả chạy bị bí mật vận nhập tướng quân phủ đứa bé kia.</p>
+<p>Mục thị nếu không phải chột dạ, lại như thế nào sẽ cho phép hắn ca đem Mục thị mới 4 tuổi đích trưởng tử Mục Thanh mang theo trên người.</p>
+<p>Chờ đến Chu Tước năm tuổi, bọn họ không nghĩ đem Mục Thanh thả lại Mục thị, cũng chỉ có thể đem Chu Tước từ tỷ tỷ bên người tiếp trở về, đưa về tướng quân phủ mẹ đẻ bên người.</p>
+<p>Lúc ấy, bọn họ suy nghĩ bất quá là làm Mục Thanh cùng Chu Tước hảo sinh bồi dưỡng cảm tình, chờ đến bọn họ lớn lên, tướng quân phủ cùng Mục thị quan hệ tự nhiên sẽ chân chính thân mật lên.</p>
+<p>Chỉ là bọn hắn tỷ đệ cũng chưa nghĩ đến, Mục thị nữ thế nhưng đối Chu Tước không có nửa phần từ ái chi tâm.</p>
+<p>Túc Vương gọi người cầm thành đàn rượu mạnh tới, một mình uống vui sướng.</p>
+<p>Bên kia Vĩnh Hòa Đế lại trước sau bảo trì thanh tỉnh, hắn cũng suy nghĩ hậu cung Mục quý phi cùng trọng dịch, buộc chính mình hồi tưởng kia đoạn không muốn lại nhớ đến ký ức, đó là trong đời hắn số lượng không nhiều lắm liên tiếp làm ra quyết định ngu xuẩn trải qua.</p>
+<p>Vĩnh Hòa Đế kinh không được Mục quý phi cầu xin đem trọng dịch tiếp hồi tướng quân phủ thời điểm, cố nhiên là từ tướng quân phủ cùng Mục thị tương lai làm suy xét, trong đó lại sao có thể không có thương tiếc Mục quý phi tư tử sốt ruột ý tứ ở.</p>
+<p>Mặc dù trọng dịch mới vừa hồi tướng quân phủ thời điểm, Vĩnh Hòa Đế đi Mục quý phi chỗ coi trọng dịch, trọng dịch uể oải nói cho Vĩnh Hòa Đế, Mục quý phi bởi vì hắn không nghe lời liền không cho hắn cơm ăn, làm Vĩnh Hòa Đế tức giận, lại cũng nguyện ý tin tưởng Mục quý phi lý do ‘ là bởi vì trọng dịch bất hòa nàng thân cận, thương tâm nôn nóng dưới mới mất đi đúng mực. ’</p>
+<p>Từ kia lúc sau, Vĩnh Hòa Đế vô luận nhiều vội, chính là không có thời gian đi hậu viện, cũng muốn mỗi ngày phái người đi đem trọng dịch mang tới tiền viện hỏi hắn hay không có ăn đói mặc rách.</p>
+<p>Mục quý phi lại như là nghĩ thông suốt, không còn có làm ra làm người thất vọng buồn lòng hành động, phàm là có thứ tốt đều phải cầm đi cấp trọng dịch.</p>
+<p>Thật sự như là cái toàn tâm toàn ý bồi thường nhi tử hảo mẫu thân.</p>
+<p>Hơn nữa khi đó U Châu hình thức càng ngày càng khẩn trương, Vĩnh Hòa Đế không thể không đem càng nhiều tinh lực đặt ở ngoại sự thượng, phân cho hậu viện tâm tư tự nhiên càng ngày càng ít.</p>
+<p>Thẳng đến vừa mới đại hôn trọng tông ch·ế·t trận, Túc Vương bệnh nặng. Vĩnh Hòa Đế một cây chẳng chống vững nhà, cần thiết muốn cho trọng dịch lộ diện nói cho mọi người cho dù không có trọng tông hắn cũng còn có người thừa kế ở, ổn định quân tâm thời điểm, mới phát hiện Mục thị độc phụ đem trọng dịch dưỡng thành bộ dáng gì.</p>
+<p>Mười hai tuổi tướng quân phủ tiểu lang quân, binh pháp chưa bao giờ đọc quá, Diễn Võ Trường cơ hồ không có đi qua, thậm chí còn không bằng Mục Thanh mười hai tuổi thời điểm. Văn thải mặt trên càng vô pháp đề, liền Thiên Tự Văn đều có thể đọc được một nửa đúng lý hợp tình nói nào đó tự không quen biết.</p>
+<p>Dạ dày mảnh mai chỉ có thể ăn đi xuống bước đi phức tạp, nấu đến thối nát đồ ăn.</p>
+<p>Vĩnh Hòa Đế ý đồ thay đổi trọng dịch ăn cái gì thói quen, đã cố ý công đạo phòng bếp đem đồ ăn làm mềm lạn chút, trọng dịch vì lấp đầy bụng không thể không chịu đựng ghê tởm ăn xong sau, vẫn là sẽ hộc máu.</p>
+<p>Hỏi trọng dịch, như vậy tham hưởng lạc, tương lai như thế nào có thể hoàn thành nãi phụ chi chí. Trọng dịch trả lời chính là đem hấp hối bệnh trung Túc Vương đều tức giận đến từ trên giường bò xuống dưới.</p>
+<p>Trọng dịch nói, ta có ông ngoại cùng cữu cữu giúp ta.</p>
+<p>Vĩnh Hòa Đế lặp lại nhắc nhở chính mình trọng dịch một chạm vào liền đảo, mới khắc chế không một chân đá ra đi, cắn răng nói, “Ngươi ông ngoại cùng cữu cữu khẳng định sẽ ch·ế·t ở ngươi phía trước, đến lúc đó ngươi làm sao bây giờ?” Trọng dịch ánh mắt đảo qua Vĩnh Hòa Đế so đỡ tường mới miễn cưỡng ổn định thân hình Túc Vương còn khó coi sắc mặt, bên người nha hoàn bà tử hằng ngày nhắc mãi nói há mồm liền tới, “Còn có Mục Thanh cùng mục cùng ở, bất quá Mục Thanh ở phụ thân bên người lớn lên, quá mức nghiêm khắc bản khắc, không bằng mục cùng với ta cùng tuổi, không chỉ có thông tuệ mưu lược hơn xa cùng ta, còn toàn tâm toàn ý vì ta suy nghĩ.”</p>
+<p>Túc Vương màu đỏ tươi con mắt ngửa mặt lên trời thét dài, rút đao liền phải nhằm phía Mục phủ.</p>
+<p>Vĩnh Hòa Đế lại ở lúc ban đầu tức giận sau, đem Túc Vương ngăn cản xuống dưới, lại lần nữa lựa chọn ẩn nhẫn.</p>
+<p>Có thể làm Vĩnh Hòa Đế bảo trì cuối cùng lý trí nguyên nhân là hắn phát hiện trọng dịch sinh hoạt thói quen, tài học tích lũy bị Mục thị nữ ảnh hưởng, tính cách lại không có.</p>
+<p>Trừ bỏ toàn tâm toàn ý trầm mê với ăn nhậu chơi bời, căn bản là không nghĩ kế thừa hắn hùng tâm tráng chí. Trọng dịch thông tuệ, nhạy bén, thiên phú càng ở trọng tông phía trên, tâm cũng không hoàn toàn thiên hướng Mục thị.</p>
+<p>Vĩnh Hòa Đế thậm chí cảm thấy, trọng dịch từ lúc bắt đầu liền biết hắn mẹ đẻ làm ra những việc này ra sao rắp tâm, chỉ là bởi vì quá mức coi trọng thân tình mới có thể ra vẻ không biết.</p>
+<p>Cuối cùng Vĩnh Hòa Đế trừ bỏ đem trọng dịch bên người hầu hạ người toàn bộ rửa sạch biến, lưu trọng dịch ở quân doanh không được hắn lại tự mình cùng Mục thị gặp mặt, cũng không có đem chuyện này nháo đại.</p>
+<p>Hắn sẽ không đi động Mục thị, U Châu hắn chiếm năm phần, lấy Lữ thị cầm đầu thế gia chiếm tam phân, Mục thị độc chiếm hai phân.</p>
+<p>Chung có một ngày hắn muốn cho dám can đảm liên tiếp đối hắn Chu Tước xuống tay người trả giá thảm thống đại giới, lại sẽ không cho phép Mục thị trong tay kia hai phân lại đến người khác trong tay. Chu Tước ăn như vậy nhiều khổ, này hai phân chính là đối Chu Tước tốt nhất bồi thường.</p>
+<p>Cho nên Vĩnh Hòa Đế tiếp tục dường như không có việc gì đem Mục Thanh dưỡng tại bên người, đối hắn coi như con mình. Xưng đế sau chịu đựng đem trọng dịch ghi tạc nguyên hậu danh nghĩa ý tưởng, không chỉ có bóp mũi cấp Mục thị nữ phong Quý phi, còn cấp Mục quý phi phụ thân phong bá.</p>
+<p>Đối Mục thị, Vĩnh Hòa Đế có trăm ngàn loại thủ đoạn, lại lấy căn bản là không nghĩ kế thừa ngôi vị hoàng đế trọng dịch không có nửa điểm biện pháp.</p>
+<p>Phát ngoan tìm lấy cớ đem trọng dịch bên người chỉ có cùng Mục thị có liên hệ nô bộc đuổi ra Đông Cung, là Vĩnh Hòa Đế bất đắc dĩ dưới thử.</p>
+<p>Đây là Vĩnh Hòa Đế cùng trọng dịch chi gian cho tới nay ăn ý, bọn họ trong lòng đều rõ ràng, có điều vô hình tuyến vẫn luôn tồn tại.</p>
+<p>Ở cái kia tuyến bên trong, chẳng sợ trọng dịch muốn bầu trời ánh trăng, Vĩnh Hòa Đế đều sẽ tìm mọi cách thỏa mãn trọng dịch.</p>
+<p>Ở cái kia tuyến ngoại, trọng dịch muốn, phải trả giá đại giới mới được.</p>
+<p>Vĩnh Hòa Đế cố ý tìm cái cùng tiền triều có quan hệ lý do, xử lý kia mấy cái hầu hạ trọng dịch mười mấy năm nô bộc, chính là tưởng bức trọng dịch chủ động đi phía trước đi.</p>
+<p>Hiện giờ xem ra, vô luận có phải hay không trời xui đất khiến, đều là cái thực tốt bắt đầu.</p>
+<p>Vĩnh Hòa Đế đem đã say đến xụi lơ Túc Vương khiêng đến long sàng thượng, công đạo gác đêm cung nhân chuẩn bị hảo canh giải rượu, lại gọi người đi Túc Vương phủ cấp Túc Vương phi báo tin, trên mặt treo đã lâu nhẹ nhàng ý cười đi thiên điện đi vào giấc ngủ.</p>
+<p>Tống Bội Du tắc trằn trọc đến hừng đông, sớm liền đỉnh quầng thâm mắt rời giường rửa mặt đánh răng. Ngày mai chính là trong cung tiết học khai giảng nhật tử, Tam hoàng tử có hay không thực hiện hứa hẹn toàn xem hôm nay hay không có kết quả.</p>
+<p>Chờ đến trưa, Tống Bội Du tâm tình càng ngày càng bực bội, thiêu than điều ở trên tờ giấy trắng hoa tuyến tống cổ thời gian.</p>
+<p>Kim Bảo bỗng nhiên đầy mặt vui mừng từ thư phòng ngoại tiến vào, “Gia chủ kêu tử mặc tới truyền lời, làm chủ tử mau đi, trong cung nội giám mang theo bệ hạ khẩu dụ tới.”</p>
+<p>Tống Bội Du mãnh đến từ trên ghế lên, nhấc chân liền phải ra cửa, bị cầm ướt khăn tay chạy tới Ngân Bảo gọi lại, “Chủ tử trước đừng đi, ta cho ngài lau lau trên tay hắc hôi!”</p>
+<p>Lão nội giám khẩu thuật Vĩnh Hòa Đế công đạo, cười đi đỡ Tống Bội Du lên, “Bệ hạ suy xét đến ngài bạch trên người triều không khỏi đột ngột, cố ý thưởng tư trị Thiếu Doãn huân quan, đánh giá chính thức ý chỉ cùng triều phục buổi chiều mới có thể đến, lão nô gấp không chờ nổi làm cái này báo tin vui điểu, cố ý sớm tới thảo thưởng đâu.”</p>
+<p>Tuy là Tống Bội Du đối thư đồng việc sớm có chuẩn bị, cũng bị đột nhiên tạp đến trên đầu từ tam phẩm tạp hôn đầu.</p>
+<p>Vĩnh Hòa Đế rõ ràng là cái đối tước vị cùng tán quan, huân quan cực kỳ bủn xỉn người, thế nhưng như thế dễ dàng liền ban hắn từ tam phẩm viên chức, liền tính không có thực quyền cùng cụ thể chức vụ chỉ có thể lãnh cái bổng lộc, đối hắn tương lai con đường làm quan cũng là khó lường thêm thành.</p>
+<p>Nếu hắn tương lai dựa theo thế gia tử phổ biến quỹ đạo, lấy lục phẩm quan thực chức vào triều. Trên người hắn có cái từ tam phẩm huân quan, liền đại biểu hắn người lãnh đạo trực tiếp, thậm chí người lãnh đạo trực tiếp người lãnh đạo trực tiếp, viên chức đều không bằng hắn.</p>
+<p>Hắn nhị ca đã quan bái Lễ Bộ thị lang, cũng chỉ là chính tam phẩm.</p>
+<p>Tống Cẩn Du đồng dạng bị tạp ngốc, nhưng hắn rốt cuộc thấy qua sóng to gió lớn, giây lát liền phục hồi tinh thần lại, lôi kéo lão nội giám vào nhà uống trà, đem bãi ở Đa Bảo Các thượng bát bảo ngọc như ý đưa cho lão nội giám, mỹ danh rằng là dính không khí vui mừng.</p>
+<p>Lão nội giám cũng bất hòa Tống Cẩn Du nhiều khách khí, diệu ngữ liên châu nói rất nhiều cát tường lời nói, vui tươi hớn hở tự mình phủng như ý đi rồi.</p>
+<p>Chờ thư phòng liền dư lại huynh đệ hai người, Tống Cẩn Du đối khó được ở cười ngây ngô Tống Bội Du nói, “Ngươi trong lòng nhưng có ý tưởng?”</p>
+<p>Tống Bội Du không chút nào bủn xỉn giơ lên khóe miệng, “Ta có từ tam phẩm viên chức, bệ hạ thật hào phóng.”</p>
+<p>Tống Cẩn Du buông chưa kịp uống chung trà, tức giận đến cười ra tiếng tới, “Ta là hỏi ngươi, đối điện hạ có tám đồng học, chỉ có ngươi là thư đồng còn vớt tới rồi huân quan, có cái gì ý tưởng?”</p>
+<p>Tống Bội Du khóe miệng tươi cười đình trệ trụ, ngữ khí bỗng nhiên chuyển cấp, “Cái gì kêu chỉ có ta là thư đồng?”</p>
+<p>Tác giả có lời muốn nói Cảm ơn “Hảo toan nga” dinh dưỡng dịch</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong23.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong25.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "ta-o-loan-the-lam-quyen-than";
+const NOVEL_TITLE = "Ta ở loạn thế làm quyền thần";
+const CHAPTER_TITLE = "Chương 24, Hàm Dương";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

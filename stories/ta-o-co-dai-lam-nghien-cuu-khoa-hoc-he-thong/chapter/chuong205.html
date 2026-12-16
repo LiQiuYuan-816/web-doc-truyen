@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chương 205</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        Ta ở cổ đại làm nghiên cứu khoa học ( hệ thống )
+      </h1>
+      <div class="novel-meta">
+        <span>Chương 205</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong204.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong206.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>“Đó là như vậy.”</p>
+<p>Phong Khải đứng ở thân cha thư phòng, sắc mặt bình tĩnh.</p>
+<p>“Sưởng Uyển tâm ý đã quyết, cũng rõ ràng này đi đối mặt cục diện, việc này không nên nháo đến quá lớn, bằng không sợ là dẫn người lòng nghi ngờ.”</p>
+<p>“Rốt cuộc, thế nhân xem này cọc hôn sự, vẫn là chúng ta trèo cao Lục gia.”</p>
+<p>Nghe hắn nói như vậy, Phong Đại đô hộ gật gật đầu.</p>
+<p>“Nếu như vậy, kia liền không thể làm kia bà nương về Vương gia, phóng nàng ở bên ngoài khả năng sẽ chuyện xấu, không bằng trực tiếp đưa đi từ đường tĩnh dưỡng, sai người hảo hảo xem trụ, mạc làm nàng lại lăn lộn mù quáng.”</p>
+<p>“Nhị Nha đầu rốt cuộc vẫn là niệm nàng nương, cấp kia người đàn bà đanh đá để lại một con đường sống. Bằng không liền cái kia lụi bại Vương gia, kia bà nương sao có thể rơi vào đến hảo?!”</p>
+<p>Nói tới đây, Phong Đại đô hộ lại thở dài.</p>
+<p>“Nhị Nha đầu cùng lão tam giống nhau, làm người làm việc tổng tưởng nhớ người khác, chính mình ăn nhiều ít khổ chịu nhiều ít tội cũng không sao để ý.”</p>
+<p>“Lúc trước lão tam cũng là như thế này, Phong Bỉnh Qua cái kia đồ nhu nhược túng bao lâm trận bỏ chạy, ném xuống lão tam một cái thư sinh lãnh lão nhược cùng thương binh thủ thành, một ngày một đêm ở đầu tường, xuống dưới thời điểm nửa cái mạng cũng chưa.”</p>
+<p>“Sau lại cưới kia ủ rũ bà nương, muốn cho kia bà nương cao hứng liền ngày đêm khổ đọc, thân mình hỏng rồi không nói, còn làm Vân Phù sơn đám kia cẩu tặc vương bát dẫm thể diện, buồn bực mà chết. Lão tam cả đời này, chính là quá để ý người khác, nếu là đổi thành lão tử, có thể quá phải hảo hảo quá, không thể quá nhân lúc còn sớm cấp lão tử lăn, thiếu tới tai họa chúng ta Phong gia!”</p>
+<p>Nói tới đây, hắn rốt cuộc vẫn là nhắc mãi mất sớm tam đệ, nhịn không được dặn dò nhi tử.</p>
+<p>“Ngươi thuộc hạ có người, cũng phái hai cái đắc lực đi theo Nhị Nha đầu. Kia bà nương chúng ta mặc kệ, nhưng ngươi tam thúc năm đó đối với ngươi vẫn là không tồi, nhiều ít coi chừng điểm.”</p>
+<p>Nghe hắn nói như vậy, Phong Khải gật đầu.</p>
+<p>“Cha yên tâm, tự nhiên là muốn đưa người quá khứ.”</p>
+<p>“Lục gia muốn thăm chúng ta đế, chúng ta cũng không thể buông tha cơ hội, Kỳ Giang thành Lục phủ bị Lục Đào kinh doanh ống sắt giống nhau, lần này nhưng thật ra chủ động khai một phiến cửa sau.”</p>
+<p>Tính kế người khác đồng thời, chính mình cũng sẽ lộ ra khe hở, chỉ xem trận này đánh giá ai càng có thể kỹ cao một bậc.</p>
+<p>“Bất quá cứ như vậy, có một số việc cũng muốn sớm làm chuẩn bị, để ngừa Lục gia bên kia sinh ra biến cố.”</p>
+<p>Thấy thân cha vẻ mặt không rõ biểu tình, Phong đại công tử cười cười.</p>
+<p>“Diêm trường, ngạn pháo, bao gồm phía trước chúng ta ở Tây Hồ nháo đến kia một hồi, này đó Lục gia sớm hay muộn sẽ biết.”</p>
+<p>“Cùng với vẫn luôn dấu dấu diếm diếm, không bằng mau chóng tồn trữ thực lực chuẩn bị đối kháng. Chúng ta cùng Lục gia chung có một trận chiến, bất quá là hoặc sớm hoặc vãn, không gì khác biệt.”</p>
+<p>“Lục gia trội hẳn lên ở thủy thượng, chỉ cần chúng ta làm ra ngạn pháo cố thủ bờ sông, Lục gia ở vũ lực thượng liền tạm thời uy hiếp không đến chúng ta. Đến nỗi thương lộ……”</p>
+<p>Phong Khải dừng một chút.</p>
+<p>“Thiên hạ sụp đổ, Lục Đào tay duỗi đến lại trường chỉ có thể khống chế nam giang Cổ Thủy Đạo. Chỉ cần Bạch Lộ Khẩu diêm trường kiến thành, lại biên luyện hảo ngạn pháo doanh đội, liền có thể cố thủ bờ biển, từ đây thoát khỏi Lục thị muối biển kiềm chế.”</p>
+<p>“Huống chi nhi phía trước thu được tin tức, Đông Sơn vương tập hợp mười vạn đại quân, hoả lực tập trung liệt trận ở bằng phẳng vùng. Hôm qua tiên phong Thạch Sùng tiến suất quân chủ động đánh bất ngờ cao bộ, hai quân hiện giờ chiến đấu kịch liệt chính hàm, đã là cắt đứt từ Định An thành đến Kỳ Giang thành quan đạo.”</p>
+<p>“Biên trấn đến Nam Quận, nếu là không đi quan đạo, kia liền chỉ có thể từ thủy thượng đưa gả nghênh thú. Thủy chính là âm mạch, dựa theo Nam Quận tập tục, thủy thượng đưa gả chính là kết âm thân, đó là Lục gia lang quân không ngại, ta Phong thị nhất tộc cũng đoạn vô nhận lời chi lễ.”</p>
+<p>“Hai quân hiện giờ mới vừa kéo ra tư thế, thượng ở bài binh bố trận bên trong, chiến sự tất nhiên muốn lề mề, nhị muội này cọc thân có thể hay không làm thành, vẫn là cái không biết chi số.”</p>
+<p>Phong Đại đô hộ nhìn trưởng tử liếc mắt một cái, càng thêm cảm thấy tiểu tử này sáng sớm liền có an bài.</p>
+<p>Hừ, chó con nhưng thật ra ánh mắt hảo, một ngụm liền ngậm tới một cái bớt lo hồi oa. Ninh tiểu tử chẳng những không trộn lẫn làm nháo, còn có thể mang tài vượng gia, cũng không biết là đi rồi cái gì cứt chó vận.</p>
+<p>Loại này phủng sợ rớt, ngậm sợ tan đại bảo bối, cũng khó trách hắn muốn bốn phía quyển địa bàn. Chỉ có đem người phóng tới an toàn phía sau, hảo hảo mà khán hộ trụ, nếu không thật không thể an tâm.</p>
+<p>Ha hả, nói cái gì cùng Lục gia tất có một trận chiến, hơn phân nửa là ở Tây Hồ người địa bàn xông cái gì tai họa, gấp rống rống mà trở về muốn tìm về bãi. Mệt hắn phía trước còn vẻ mặt nghiêm túc mà nói cái gì Nhị Nha đầu không ngã lão tam uy danh, kết quả sáng sớm liền tính toán hảo dùng “Kéo” tự quyết ổn định Lục gia, chờ đến ngạn pháo ruộng muối hoàn thành, lại cùng Lục gia phản bội trở mặt.</p>
+<p>Cứ như vậy, Nhị Nha đầu sự liền có xoay chuyển đường sống, ra cái gì biến cố hủy bỏ hôn ước, đối Nhị Nha đầu tổn hại cũng có thể hàng đến thấp nhất.</p>
+<p>Chỉ là chuyện này cũng không thể làm kia bà nương biết.</p>
+<p>Nghe hạ nhân tới báo, Vương thị tự đắc biết nữ nhi đến gả, lúc này chính vui vô cùng mà đi trước từ đường, phỏng chừng một đoạn thời gian đều phải đắm chìm ở hy sinh chính mình vì nữ mưu lộ vui sướng trung, chỉ cần tin tức không tiết lộ, Vương thị liền không quá khả năng nhảy ra đa dạng.</p>
+<p>Thôi, con cháu tự có con cháu phúc.</p>
+<p>Hắn Phong Bá Thịnh cả người sức lực đều dùng ở trên chiến trường, này đó âm mưu dương mưu hắn có thể minh bạch, nhưng so không được chó con chơi đến như vậy tinh thông.</p>
+<p>Hắn đây là đã yên ổn nội viện, lại củng cố ngoại địch, thiên lại đồ vật đại chiến cho hắn mưu hoa tranh thủ thời gian.</p>
+<p>Có đầu óc, có vận khí, tay đủ hắc, cùng hắn nhìn trúng Ninh tiểu tử không sai biệt lắm.</p>
+<p>Ninh tiểu tử tính kế Xương Châu Tiết gia, sinh sôi đem cái nhất đẳng thế gia làm đến thân bại danh liệt, hai bên đều không phải người. Này thật đúng là không phải người một nhà không tiến một gia môn, này hai cái đều hư mạo thủy.</p>
+<p>Ninh Phi cũng không biết chính mình đã là bị đại đô hộ xác định vì người trong nhà, hắn hiện tại tâm tình bực bội, chính sứt đầu mẻ trán mà xử lý trong khoảng thời gian này đọng lại công tác.</p>
+<p>Đi ra ngoài một tháng rưỡi, hiện giờ Cửu Lăng Hồ đã tiến vào giữa hè thời tiết. Ngưu Bối Sơn địa chấn lúc sau hạ hai ngày mưa to, lúc sau đó là tích vũ chưa lạc, đại địa liên tục ở vào khô hạn trạng thái.</p>
+<p>Này kịch bản ninh cưa quá chín. Tục ngữ có nói “Đại úng lúc sau tất có đại hạn”, tuy rằng thông thường ý tứ là nói năm kia phát đại hồng thủy lúc sau năm thứ hai đại khái suất sẽ khô hạn, nhưng hiện giờ là tiểu băng hà kỳ, khí hậu biến động kịch liệt, phát sinh cái gì đều không kỳ quái.</p>
+<p>Đại úng đại hạn, thổ nhưỡng trung hơi nước biến động kịch liệt, làm không hảo còn khả năng phát sinh nạn châu chấu. Cũng may Mặc tông vẫn luôn có dưỡng gà lấy trứng, đem một oa oa gà hoa lau phóng tới ngoài ruộng ăn luôn trùng trứng, tuy rằng so không được hóa học thuốc thử tiêu sát, nhưng cũng có chút ít còn hơn không.</p>
+<p>Kho hàng có nhóm đầu tiên thu hoạch khoai tây, tích lương nhiệm vụ chỗ hổng đã không phải rất lớn. Nhưng ninh cưa vẫn là lòng tham mà muốn đệ nhị quý được mùa. Lần này hắn loại bắp cùng khoai lang đỏ, đều là phía trước ở hệ thống đổi sơ cấp lương loại, Ninh Phi đối này rất có chờ mong.</p>
+<p>Rốt cuộc, ai sẽ ghét bỏ trong tay tồn lương nhiều đâu?</p>
+<p>Thác Ngưu Bối Sơn nông chính quy phúc, trữ phân bón cùng mương tưới đã là ở Ung Tây Quan toàn cảnh mở rộng mở ra. Tuy rằng không phải mỗi cái địa phương đều có thể giống Cửu Lăng Hồ giống nhau kiến tạo mộc long xe chở nước, nhưng chỉ cần xem điền quân truân cần mẫn một ít, đại để vẫn là sẽ không làm thu hoạch hạn chết.</p>
+<p>Mọc tốt nhất tự nhiên vẫn là Ô Tri Hà dọc tuyến quân điền.</p>
+<p>Lão quân truân xoa xoa trên trán mồ hôi, đem cái ở trên đầu mũ rơm lôi kéo, tâm tình nhẹ nhàng thích ý.</p>
+<p>Làm ruộng cả đời, này đại khái là hắn bận rộn nhất nửa năm, chẳng những muốn xới đất đẩy lũng, còn muốn thi ủ phân đào mương tưới, trung kỳ bón thúc làm cỏ, thỉnh thoảng còn muốn chú ý mương tưới mực nước, nhất vội thời điểm chân đánh cái ót.</p>
+<p>Nhiên mà hết thảy này đều là đáng giá.</p>
+<p>Mắt thấy ngoài ruộng mầm từng ngày cất cao, lớn lên lại thô lại tráng, xanh mướt vừa thấy chính là có kính đạo, mắt thấy được mùa mùa màng.</p>
+<p>Thật tốt, thật tốt a.</p>
+<p>Lão quân truân toét miệng.</p>
+<p>Mà lớn lên hảo, mùa đông đại gia liền sẽ không đói bụng, nhà hắn cũng có thể đa phần chút lương thực.</p>
+<p>Đến lúc đó, hắn lưu đủ chính mình đồ ăn, liền đem dư lại đưa đi Cửu Lăng Hồ cấp Quỳnh Chi. Kia hài tử hiện giờ đã vào dệt vải phường công tác, nghe nói việc làm được rất là nhanh nhẹn, bổn nguyệt còn có hy vọng bắt được khen thưởng.</p>
+<p>Ai có thể nghĩ đến đâu? Vẫn luôn thành thật yếu đuối Quỳnh Chi ở Cửu Lăng Thành đứng vững vàng gót chân, có phân có thể nuôi sống chính mình tay nghề, còn rất là bị người coi trọng.</p>
+<p>Mấy ngày trước đây đại cháu gái nghỉ tắm gội trở về, tiến thôn liền kinh ngạc hảo những người này.</p>
+<p>Nha đầu này đại bao tiểu bọc xách không ít đồ vật, người nhìn lại trắng nõn lại tinh thần, một đường đi tới, trong thôn tiểu tử ngốc đều tưởng trong thành tới cô nương, ai cũng chưa nhận ra, nàng chính là phía trước trong thôn cái kia điếc nha đầu.</p>
+<p>“Ông nội, ta cho ngươi mua tân thức ăn, đều là phường tỷ muội thử qua, lại ăn ngon lại dễ dàng tiêu hoá, ngươi nếm thử.”</p>
+<p>Quỳnh Chi thanh âm thanh duyệt lảnh lót, lộ ra bừng bừng sinh cơ. Nàng một hồi gia liền tay chân lanh lẹ mà thu thập phòng ở, quét tước vệ sinh, một bên làm việc còn một bên cùng ông nội nói lên ở phường vải thú sự, tính tình so với phía trước rộng rãi rất nhiều.</p>
+<p>Trong thôn thím đại nương đều tò mò mà vây lại đây, ngươi một lời ta một ngữ mà hỏi thăm trong thành sự, Quỳnh Chi tự nhiên hào phóng, cũng không giấu giếm, có thể nói đều nói cho đại gia, đã chịu mọi người liên thanh khích lệ.</p>
+<p>Quế Chi ở một bên buồn không hé răng, hai chỉ mắt nhìn từ trên xuống dưới giống như tân sinh a tỷ, trong lòng hơi có chút hụt hẫng.</p>
+<p>Trước kia thím đại nương nhóm khen đều là nàng, nàng lại thông minh miệng lại ngọt, a tỷ một con lỗ tai điếc, căn bản đáp không thượng lời nói.</p>
+<p>Không nghĩ tới đi ra ngoài này mấy tháng, như là hoàn toàn thay đổi cá nhân, không còn có trước kia nàng quen thuộc bộ dáng.</p>
+<p>A tỷ trên người xuyên chính là nàng chưa thấy qua nguyên liệu, cũng không biết là sao sinh cắt may, nhìn chính là cùng trong thôn vẫn thường hình thức không giống nhau.</p>
+<p>A tỷ mặt cũng so trước kia trắng nõn mượt mà, còn mua này rất nhiều thức ăn về nhà.</p>
+<p>Không phải nói dệt vải phường mỗi ngày cắt lượt ngày đêm không ngừng sao? Làm sao còn có thể như thế dễ chịu?</p>
+<p>Nghĩ đến đây, Quế Chi lại có chút hối hận.</p>
+<p>Này dệt vải phường việc, nguyên bản là ông nội phải cho nàng đi, kết quả bị a tỷ đỉnh.</p>
+<p>Lúc ấy nếu nàng không buông khẩu, kia hôm nay mặc tốt ăn được người, chính là nàng Quế Chi?</p>
+<p>Tâm niệm vừa động, nhưng ngay sau đó lại bị đánh mất.</p>
+<p>Nàng nếu là có thể gả cho Vương Lý thôn Vương gia đại ca, kia không phải cũng có thể ăn được mặc tốt, còn không cần làm việc kế?</p>
+<p>Đầu thai thành cái tiểu nương tử còn học cái gì tay nghề, chờ gả chồng là được rồi. Gả cái hảo nam nhân, tự nhiên có người thế ngươi kiếm ăn kiếm uống, hà tất như vậy vất vả?</p>
+<p>Một nghĩ đến đây, Quế Chi tâm lại cân bằng.</p>
+<p>Tuy rằng nhìn a tỷ quần áo giày như cũ đỏ mắt, nhưng tưởng tượng đến nàng thật lớn tuổi hôn sự còn không có tin tức, lỗ tai lại là cái nửa điếc, lập tức lại cảm thấy vẫn là chính mình tương lai sinh hoạt tương đối tốt đẹp.</p>
+<p>Quế Chi bĩu môi, đang chuẩn bị rời đi, lại chợt nghe có trong thôn thím hỏi Quỳnh Chi.</p>
+<p>“Các ngươi nơi đó còn nhận người không? Nhà ta có nha đầu cũng muốn đi làm công, ngươi cấp hoà giải một chút bái?”</p>
+<p>Quỳnh Chi sửng sốt, ngay sau đó cười lắc đầu.</p>
+<p>“Thím, ta nhưng không không có cái kia bản lĩnh.”</p>
+<p>“Bất quá ta nhưng thật ra biết trong thành có tân xưởng muốn chiêu một ít công, thu nữ oa làm đều là tinh tế sống. Chiêu nam đinh đều là đào quặng cùng làm nghề nguội, đều là muốn khảo thí, một khi thượng công liền phải lưu tại trong xưởng, giống ta như vậy, nghỉ tắm gội ngày mới có thể ra tới.”</p>
+<p>“Thím trong nhà nếu là có người muốn đi, sơ năm thời điểm có thể đi Thạch Đà sườn núi, nói không chừng liền trúng lý, ấn nguyệt lấy tiền công!”</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong204.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong206.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "ta-o-co-dai-lam-nghien-cuu-khoa-hoc-he-thong";
+const NOVEL_TITLE = "Ta ở cổ đại làm nghiên cứu khoa học ( hệ thống )";
+const CHAPTER_TITLE = "Chương 205";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

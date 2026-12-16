@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chương 73</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        Ta ở cổ đại làm nghiên cứu khoa học ( hệ thống )
+      </h1>
+      <div class="novel-meta">
+        <span>Chương 73</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong72.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong74.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Tháng 11 sơ, Ung Tây Quan một đường Định An thành, Vĩnh Bình cùng Hám Châu đồng thời xuất binh. Ba đường binh mã phân ba phương hướng, Phong đại công tử đi trung lộ phó Sư Tử Khẩu, phó tướng Đường Đông Nhạc tây tiến lão biên mương, phó tướng Lưu văn bân với đông lộ phối hợp tác chiến nhị tuyến nhân mã, đối 祡 Lĩnh Tây tuyến Hồ Kỵ bàn cứ địa hành thanh chước chi thế.</p>
+<p>Sư Tử Khẩu dễ thủ khó công, là Hồ Kỵ nam hạ tuyến đầu điểm tựa, cũng là lần này tiến binh chỗ khó.</p>
+<p>Thời trẻ nơi này là Nghiệp triều thổ địa, Lưu thị Thái hậu loạn chính mười năm, biên thành thổ địa không ngừng bị Hồ Kỵ nuốt chửng tằm ăn lên, Sư Tử Khẩu cũng rơi vào Hồ Kỵ khống chế dưới.</p>
+<p>Sư Tử Khẩu luân hãm sau, Hồ Kỵ vì tiết kiệm trong thành tiêu hao, giết sạch rồi tuổi già thể nhược diệp ân, sau đó đem nữ nhân cùng tiểu hài tử kéo đi Mạc Bắc tháp nạp thành bán đi, nam đinh ngay tại chỗ liền nhập phụ nô quân, làm tiền tuyến chiến đấu pháo hôi.</p>
+<p>Vì thế êm đẹp một tòa biên thành, hiện giờ đã lưu lạc thành đóng giữ ổ bảo. Trong thành không có bất luận cái gì thương nghiệp hoạt động, chỉ có người Hồ kỵ binh chiếm cứ tại đây, ỷ vào địa lợi chi tiện, tùy ý nam hạ cướp bóc.</p>
+<p>Phía trước ở Thạch Đà Lĩnh tàn sát bừa bãi rải rác Hồ Kỵ, phần lớn cũng là đến từ chính Sư Tử Khẩu. Nhiên nơi đây tới gần 祡 lĩnh, mùa đông khốc hàn, Hồ Kỵ hơn phân nửa cuộn tròn với trong thành sưởi ấm, gần nhất nhưng thật ra càng thêm không có động tĩnh.</p>
+<p>Bọn họ cũng ngược lại yên tâm, biết Ung Tây Quan Nghiệp nhân cũng sẽ không tới. Nghiệp nhân thủ thành lại là không bằng Hồ Kỵ cơ động, chiếm liền phải ai đông lạnh một mùa đông, trong thành người bị đông chết cũng là thực bình thường sự.</p>
+<p>Chờ đến năm sau xuân về hoa nở, bọn họ lại phái đại quân nam hạ, dễ như trở bàn tay là có thể đối phó những cái đó bị đông lạnh đến chết khiếp quân coi giữ.</p>
+<p>Đầu tường mũi tên như mưa xuống, tiếng kêu rung trời.</p>
+<p>Sư Tử Khẩu tường thành năm lâu thiếu tu sửa, đã có bao nhiêu chỗ tổn hại, cửa thành lung lay sắp đổ.</p>
+<p>Dưới thành là đen nghìn nghịt Hắc Giáp Quân, hoàn toàn không thua Hồ Kỵ lực đánh vào, làm chiếm cứ ở Sư Tử Khẩu người Hồ chỉ đánh một cái đối mặt liền lui về trong thành, muốn mượn dùng hiểm yếu địa thế chống lại Nghiệp nhân tiến công.</p>
+<p>Nhưng như vậy dựa vào nơi hiểm yếu chống lại cũng không thể kiên trì bao lâu, Hắc Giáp Quân mũi tên đều mang theo hỏa bình, rơi vào trong thành liền sẽ hừng hực thiêu đốt, trong thành nơi nơi khói đen cuồn cuộn, căn bản thấy không rõ tình huống.</p>
+<p>Dưới thành, thủy triều giống nhau Hắc Giáp Quân liệt trận chậm đợi, một khi tiên phong phá thành, ngay sau đó liền sẽ toàn viên xuất kích, sát tiến Sư Tử Khẩu.</p>
+<p>Bọn họ trung rất nhiều người, trong nhà cha mẹ thê nhi chết vào Hồ Kỵ gót sắt dưới, cửa nát nhà tan trôi giạt khắp nơi. Rơi vào đường cùng đi bộ đội từ ngũ, không đơn giản là vì cầu một ngụm cơm ăn, càng là trong lòng bị đè nén huyết cừu, nghĩ một ngày kia trở về quê cũ, nhất định phải tìm cơ hội giết mấy cái hồ binh, hảo báo đến toàn gia già trẻ tám ngày huyết oán, an ủi người nhà trên trời có linh thiêng.</p>
+<p>Hiện giờ, rốt cuộc chờ tới rồi phát tiết cơ hội.</p>
+<p>Biên thành khổ Hồ Kỵ từ lâu, tháng sáu Hồ Kỵ nam hạ khấu biên, đây là Nghiệp triều tướng sĩ lần đầu tiên chủ động xuất kích, toàn quân sĩ khí đều tăng vọt xé trời.</p>
+<p>Phong Khải biết trong thành đã là không có Nghiệp nhân, đơn giản buông ra tay chân làm dưới trướng binh sĩ phá hư, xe ném đá hỏa bình đổi tới, một chút đều không cần lưu thủ.</p>
+<p>Tả hữu Sư Tử Khẩu cũng là muốn trùng kiến, mấy đổ phá tường lạn phòng nào so được tướng sĩ tánh mạng.</p>
+<p>Đầu tường người Hồ bị này một đợt mãnh tấn công đến đầu óc choáng váng, mắt thấy Hắc Giáp Quân dọn ra hủy đi tường thành cự mộc, Sư Tử Khẩu quân coi giữ sợ tới mức một đầu mồ hôi lạnh, cấp báo đầu lĩnh hãn đạt.</p>
+<p>“Hãn đạt tô ni, dưới thành Nghiệp nhân nâng ra cự mộc, muốn đỉnh phá tường thành!”</p>
+<p>Hãn đạt kinh hãi.</p>
+<p>“Nghiệp nhân muốn phá thành? Sao có thể?!”</p>
+<p>Vị này người Hồ toàn thân giáp trụ, trong tay nắm đồng thau cái vồ, kinh ngạc biểu tình bị râu quai nón che lấp, nhưng một đôi mắt lại không tự chủ được mà trừng lớn.</p>
+<p>“Nghiệp nhân điên rồi sao?! Bọn họ như vậy đánh, liền tính dẹp xong thành cũng không nhưng trú đóng ở a!”</p>
+<p>Hắn tức giận đến thẳng dùng đồng cái vồ tạp địa.</p>
+<p>“Đều điên rồi sao? Đều điên rồi sao!? Lập tức liền phải hạ tuyết, này đàn Nghiệp nhân liền phòng ở đều không có, đều phải chờ đông chết sao?!”</p>
+<p>“Kia không bằng liền đơn giản làm cùng bọn họ đi, tô ni! Một tòa phế thành mà thôi, chúng ta tùy thời đều có thể chiếm trở về!”</p>
+<p>Hắn phó tướng tròng mắt chuyển động, để sát vào kiến nghị nói.</p>
+<p>Hãn đạt trừng mắt nhìn hắn liếc mắt một cái.</p>
+<p>Hắn cái này phó tướng là Nghiệp nhân quy phục, Nghiệp nhân quỷ kế đa đoan, hiện tại khuyên hắn làm thành, chẳng lẽ là có cái gì âm mưu?</p>
+<p>“Thiên thần dũng sĩ chỉ có thể xung phong, vĩnh không lùi lại, ngươi đây là muốn cho ta làm đào binh?!”</p>
+<p>Nghe hắn nói như vậy, phó tướng vội vàng lắc đầu.</p>
+<p>“Tô ni chớ nên hiểu lầm, nơi nào là tiểu nhân làm tô ni làm đào binh? Đây là địch tiến ta lui chiến thuật!”</p>
+<p>Hắn dừng một chút loát loát râu cá trê.</p>
+<p>“Tô ni thỉnh xem, nơi này chính là trạm kiểm soát pháo đài dễ thủ khó công. Nhưng dễ thủ khó công cũng muốn có thành nhưng thu.”</p>
+<p>“Hiện giờ Ung Tây Quan đại binh tiếp cận, nhân số so trong thành dũng sĩ muốn nhiều thượng rất nhiều, mặc dù dựa vào nơi hiểm yếu, ta chờ cũng là kiên trì không được bao lâu.”</p>
+<p>“Hiện giờ xem dưới thành đấu pháp, rõ ràng chính là nếu không kế đại giới. Nếu ta chờ cùng người đánh bừa, bạch bạch chôn vùi dũng sĩ tánh mạng không nói, thành chung quy vẫn là thủ không được!”</p>
+<p>“Không bằng thừa dịp vây quanh còn chưa hình thành, ta chờ đi trước lui lại, đi phía trước đem thành trì đốt quách cho rồi. Quá hai ngày liền phải có tuyết, trong thành vô phòng vô tường, Nghiệp nhân tên lính chỉ có thể ăn đói mặc rét, một hồi tuyết xuống dưới không biết muốn đông chết nhiều ít?! Đến lúc đó chúng ta lại sát trở về, này thành không phải dễ như trở bàn tay?”</p>
+<p>Nghe tựa hồ rất có đạo lý, nhưng hãn đạt không dám tẫn tin.</p>
+<p>Nghiệp nhân xảo trá, người này lại là hàng tướng, thiên thần biết hắn có thể hay không cùng Ung Tây Quan nội ứng ngoại hợp cùng nhau lừa hắn!</p>
+<p>Đang do dự, dưới thành lần nữa nổi lên biến hóa.</p>
+<p>Hãn đạt bước lên thành lâu, chính nhìn đến một đầu đen nhánh tuấn mã càng ra quân trận, lập tức là một thân hắc y hắc giáp tuổi trẻ võ tướng, phía sau đi theo là trên dưới một trăm danh thân quân kỵ binh.</p>
+<p>Thân binh trung có người giơ lên cao một mặt màu xanh lơ đại kỳ, thượng thư một cái thật lớn “Phong” tự. Hắc y võ tướng dừng ngựa với trước trận, vòng eo thon chắc thẳng, giương cung cài tên nhắm ngay hãn đạt phương hướng. Ngay sau đó, màu đen kình phong đập vào mặt tới, hãn đạt còn không kịp phản ứng, màu đen mũi tên liền hắn ngực.</p>
+<p>Hãn đạt miệng phun máu tươi, cố nén đau nhức mới không có ngã xuống. Phó tướng bản năng muốn chạy, lại cũng chỉ tới kịp xoay người, mặt khác một con mũi tên liền trát trúng hắn sau lưng, trực tiếp thấu ngực mà ra, xác chết rơi xuống đất, nháy mắt không có tiếng động.</p>
+<p>Hãn đạt thân binh xông về phía trước trước, đỡ nhà mình đầu lĩnh hạ tường thành, ở Hắc Giáp Quân rung trời hét hò trung, từ cửa thành trốn ra Sư Tử Khẩu.</p>
+<p>Bọn họ cũng không dám đi đại lộ, ỷ vào sai nha chạy trốn tới mạc nam thảo nguyên, chính gặp gỡ một liệt hướng bắc tiến lên thương đội.</p>
+<p>Thân binh vốn định cướp bóc một phen, lại thình lình ở thương đội thủ lĩnh trong tay thấy được nanh sói lệnh bài.</p>
+<p>Đây chính là thượng kinh Cốc Lễ Vương tín vật, Cốc Lễ Vương thống lĩnh nam hạ đông lộ đại quân, bọn họ thống lĩnh hãn đạt liền ở Cốc Lễ Vương dưới trướng hiệu lực, làm một cái chưởng quản trăm người kỵ đội tô ni.</p>
+<p>“Ta chờ vì Cốc Lễ Vương vận chuyển muối thiết, còn thỉnh chư vị dũng sĩ chớ có bị thương người một nhà.”</p>
+<p>Dẫn đầu Nghiệp nhân cười nói.</p>
+<p>Hắn tự nhiên cũng thấy được trọng thương hãn đạt, liền chủ động đưa ra thương đội có tật y có thảo dược, có thể hỗ trợ cứu trị người bị thương.</p>
+<p>“Các ngươi là nơi nào tới?”</p>
+<p>Thân binh nghi hoặc hỏi.</p>
+<p>Hắn nghiệm xem qua xe ngựa, mặt trên phóng quả nhiên là muối ăn cùng thiết khí, đều là nhất đẳng nhất thứ tốt.</p>
+<p>Này đó Nghiệp nhân khẩu âm cùng biên quan kém rất lớn, mềm như bông điệu, nhưng thật ra có điểm giống phía trước đầu ở tô ni trướng hạ phó tướng.</p>
+<p>Kia phó tướng nói chính mình là Xương Châu người, từ nhỏ đọc đủ thứ thi thư, vẫn là cái tiểu thế gia xuất thân, so Ung Tây Quan Phong gia còn muốn cao một đầu.</p>
+<p>Nghe hắn hỏi như vậy, thương đội đầu lĩnh lộ ra một mạt kiêu căng tươi cười.</p>
+<p>“Bậc này cơ mật sự ngươi liền chớ có hỏi. Ta chờ chính là từ Trung Nguyên phồn hoa nơi mà đến, nhà ta chủ nhân cùng Cốc Lễ Vương có ước định, cung cấp vật tư trợ ngươi công phá tây tuyến biên trấn chư thành.”</p>
+<p>“Các ngươi nếu là vào được quan nội, cần phải nghe theo nhà ta chủ nhân hiệu lệnh. Nhà ta chủ nhân chính là thế gia đại tộc, huyết mạch cao khiết, so biên quan Phong gia không biết quý giá nhiều ít.”</p>
+<p>“Ngươi giống như là nghe lời, về sau tự nhiên không lo hưởng không được phồn hoa, Cốc Lễ Vương có thể nhanh chóng công phá Hân Châu một đường, đó là ta chủ cho đại đại chỗ tốt.”</p>
+<p>Chậc.</p>
+<p>Thân binh phỉ nhổ.</p>
+<p>So Phong gia cao một đầu lại như thế nào, không phải là không dám cùng nhân gia xé rách mặt?!</p>
+<p>Ít nhất Phong gia không ai đầu hàng, đánh đến cuối cùng một người cũng không đầu hàng, đông chết đói chết cũng không đầu hàng, điểm này thực hợp bọn họ thiên thần dũng sĩ tính nết!</p>
+<p>Cao không cao không biết, nhưng trong mắt hắn, Phong gia là so này đó Trung Nguyên nhân càng đáng giá tôn kính tồn tại. Nếu là không có Phong gia, thiên thần dũng sĩ nơi nào còn sẽ bị vây ở này khổ hàn thảo nguyên, đã sớm có thể tẫn hưởng Trung Nguyên giàu có và đông đúc nơi phồn hoa thịnh cảnh!</p>
+<p>Phong Khải mang theo thân quân xung phong liều chết vào thành, trong tay Tàng Cương kiếm trực tiếp đương khảm đao dùng, vũ đến ra hư ảnh, mỗi một chút đều phải thu gặt một cái sinh mệnh.</p>
+<p>Giờ phút này nam nhân, không còn có phía trước thanh lãnh đoan túc, đúng như cùng sát thần giống nhau, cả người tắm máu, dũng không thể đương.</p>
+<p>Hãn đạt trọng thương đào tẩu, trong thành Hồ Kỵ liền như ruồi nhặng không đầu mọi nơi chạy trốn, thực mau đã bị công đi lên Hắc Giáp Quân ôm bao sủi cảo.</p>
+<p>Sư Tử Khẩu đã thành một mảnh phế tích, trong thành không có một tòa thảo phòng là hoàn chỉnh, nơi nơi đều có ngọn lửa ở thiêu đốt, khói đặc sặc đến người không mở ra được mắt. Phong Khải làm người đi rửa sạch thi thể, thu trị thương viên, tính toán chiến tổn hại, một phen an bài qua đi, sắc trời đã hoàn toàn đen xuống dưới.</p>
+<p>Phong Khảng là lần đầu tiên thượng chiến trường, bắt đầu còn kích động đến nhiệt huyết sôi trào, nhưng nhìn đến trước mắt thi hoành khắp nơi, thành hủy tường đảo cảnh tượng, cả người đều bị kinh sợ đến nói không nên lời lời nói.</p>
+<p>Này một trận chiến, Hắc Giáp Quân đại thắng, nhưng cũng trả giá không nhỏ đại giới.</p>
+<p>Nguyên lai…… Chiến tranh thế nhưng là cái dạng này.</p>
+<p>Tựa hồ xem đã hiểu tâm tư của hắn, Phong Khải dùng nhiễm huyết tay vỗ vỗ đệ đệ bả vai.</p>
+<p>“Đúng vậy, chiến tranh chính là như vậy, mặc kệ ai thua ai thắng, đều sẽ chết rất nhiều người.”</p>
+<p>Hắn chỉ chỉ cách đó không xa vài tên bị chém thương binh sĩ.</p>
+<p>“Còn có những cái đó, bọn họ thương thực trọng, có thể hay không sống sót liền phải xem thiên ý, nếu hỏng rồi tay chân, kia liền không thể trở lên chiến trường, muốn giải giáp về quê.”</p>
+<p>“Về quê? Kia bọn họ dựa cái gì sống?”</p>
+<p>Phong tiểu đệ lẩm bẩm nói.</p>
+<p>Tay chân cũng chưa, liền tính có thể giữ được tánh mạng, kia cũng còn không phải là một phế nhân sao?</p>
+<p>Thế đạo này, người tốt đều không nhất định có thể sống sót, huống chi là cái tay tàn phế người, còn không phải là về nhà chờ chết?</p>
+<p>“Trong quân sẽ có trợ cấp.”</p>
+<p>Nửa câu sau lời nói, Phong Khải không có nói, hắn cảm thấy lấy mười hai lang đầu óc, hẳn là có thể nghĩ đến ra kết quả.</p>
+<p>“Cho nên cha bổng lộc mới có thể tổng không đủ hoa……”</p>
+<p>Phong Khảng ánh mắt có chút tan rã.</p>
+<p>“Như thế nào đủ dùng đâu? Như vậy nhiều người, triều đình lại phát không được đầy đủ lương hướng cùng trợ cấp, nên như thế nào sống……”</p>
+<p>Hai anh em thở dài một tiếng, ai cũng chưa nói chuyện. Chính lúc này, Lộ Dũng tiến lên hồi báo, nói theo sau quân cùng nhau lại đây Sư Tử Khẩu Mặc tông công trình tổ tới rồi.</p>
+<p>Phong Khải ánh mắt vừa chuyển.</p>
+<p>Đây là hắn cùng Phi đệ thương lượng sau đạt được trợ giúp.</p>
+<p>Mặc tông ra một cái công trình tổ, trợ giúp chỉ đạo Hắc Giáp Quân xây dựng qua đông công sự. Nhưng có cái tiền đề, nhất định phải bảo đảm Mặc tông đệ tử an toàn. Này đây lần này tuy rằng là thượng chiến trường, nhưng Mặc tông lại trước sau ở vào an toàn nhất sau quân, tùy thời có đội nhân mã bảo hộ này rút lui.</p>
+<p>“An bài đi xuống, đại quân chỉnh đốn và sắp đặt ba ngày tức phản hồi Ung Tây Quan. Sư Tử Khẩu bên này lưu sau quân tuần giới, không luân chuyển tuần giới quân tốt ấn Mặc tông yêu cầu san bằng thổ địa, ngay tại chỗ xây diêu, mau chóng ở lạc tuyết trước đem tường thành cùng ổ bảo xây cất hảo, chớ có chậm trễ thủ thành đại sự.”</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong72.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong74.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "ta-o-co-dai-lam-nghien-cuu-khoa-hoc-he-thong";
+const NOVEL_TITLE = "Ta ở cổ đại làm nghiên cứu khoa học ( hệ thống )";
+const CHAPTER_TITLE = "Chương 73";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>
