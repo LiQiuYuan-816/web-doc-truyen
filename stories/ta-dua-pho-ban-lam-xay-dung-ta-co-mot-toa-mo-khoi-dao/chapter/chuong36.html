@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chương 36 module đảo</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        Ta dựa phó bản làm xây dựng / Ta có một tòa mô khối đảo
+      </h1>
+      <div class="novel-meta">
+        <span>Chương 36 module đảo</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong35.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong37.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Ngày hôm sau hơi nước lễ mừng so ngày đầu tiên còn muốn náo nhiệt, phố mỹ thực thượng xuất hiện rất nhiều mang theo cao mũ dạ phế thổ người, bọn họ thần sắc kiêu căng, vĩnh viễn ngẩng cao đầu, xem đều không xem một cái chung quanh người chơi.</p>
+<p>“Đều là bôn mười bảy hào đi.”</p>
+<p>Con thỏ “Cô nương” nhíu mày nói.</p>
+<p>Ngày hôm qua thành công dựa vào “Sắc đẹp” bắt được tặng phân, hôm nay con thỏ “Cô nương” chính là có tỉ mỉ trang điểm. Đầy đặn “Bộ · ngực” cơ hồ muốn trướng phá cổ áo, chuẩn bị mượn này lại đánh sâu vào một đợt thông quan đánh giá.</p>
+<p>Bất quá hiện tại hắn cảm thấy chính mình là uổng phí tâm tư, rõ ràng này đó phế thổ người là có mục đích mà đến, tiến phố mỹ thực liền bôn tận cùng bên trong đi.</p>
+<p>Bọn họ thậm chí không nghĩ nhấm nháp một chút nhất hào cửa hàng tác phẩm.</p>
+<p>“A? Kia làm sao bây giờ?”</p>
+<p>Con thỏ đồng bạn có điểm phát sầu.</p>
+<p>“Mệt chúng ta hôm nay còn dùng hồng thịt cùng dã mạch phấn, còn mạo nguy hiểm trộm hắc trứng chim! Ta trên đùi thịt đều bị xé xuống một tảng lớn, còn tưởng rằng lần này nhất định có thể lấy cái cao phân, kết quả……”</p>
+<p>“Không có việc gì, không cần phải gấp gáp.”</p>
+<p>Con thỏ “Cô nương” kỳ thật cũng thực nóng lòng.</p>
+<p>Hắn cái này đồng đội thập phần thiếu kiên nhẫn, hơi có gió thổi cỏ lay liền tâm thái băng, nếu không phải xem ở cùng tộc phân thượng, hắn căn bản sẽ không cùng đối phương kết minh.</p>
+<p>Hiện tại loại tình huống này, trông chờ đồng bạn là giúp không được gì, chỉ có thể chính mình tĩnh tâm, quan vọng một chút tình thế phát triển.</p>
+<p>“Ngươi xác định không nhìn lầm, bọn họ vô dụng mỡ vàng?”</p>
+<p>Đệ không biết bao nhiêu lần, con thỏ “Cô nương” cùng đồng bạn xác nhận nói.</p>
+<p>“Ta không nhìn lầm, ta tận mắt nhìn thấy bọn họ phiếu hoa bánh kem, thật không có mỡ vàng!”</p>
+<p>Đồng bạn chỉ hận không thể chỉ thiên chỉ địa thề.</p>
+<p>Hắn hôm nay ngồi canh ở mười bảy hào phụ cận, đầy đủ phát huy Gasol người thị lực tốt chủng tộc ưu thế, toàn bộ hành trình giám sát bánh kem chế tác quá trình.</p>
+<p>Kia hai cái tiểu tử làm tới rồi hồng thịt, nhưng tuyệt đối không có mỡ vàng!</p>
+<p>Hô ——</p>
+<p>Con thỏ “Cô nương” hơi hơi thở dài nhẹ nhõm một hơi, khẩn thật cơ bắp chợt lỏng.</p>
+<p>“Nào liền không có gì hảo lo lắng. Cái kia tiểu tử hôm nay khinh địch, bọn họ có thể tìm được người khác cũng có thể tìm được.”</p>
+<p>“A, chờ coi đi. Những cái đó phế thổ người còn sẽ trở về.”</p>
+<p>Phố mỹ thực bên kia, mười bảy hào cửa hàng hôm nay sinh ý quả thực hảo đến nổ mạnh.</p>
+<p>Tuy rằng ngày hôm qua duy nhất thực khách đề đề lần nữa cổ động, nhưng hôm nay hắn đã không có đặt bao hết cơ hội, vô số đại tệ ở vài phút nội liền lấp đầy tiền rương.</p>
+<p>Đám người đem cửa hàng vây đến trong ba tầng ngoài ba tầng, lui tới vẻ mặt ảo não, thử cùng mặt khác thực khách thương lượng chuyển nhượng, đều không ngoại lệ đều bị cự tuyệt.</p>
+<p>Đứng ở nhất vòng đều là giống Ashtar đức giống nhau cao mũ dạ thân sĩ, áo mũ chỉnh tề, nhìn qua cùng chân chính nhân loại cũng không khác nhau. Bọn họ bề ngoài chính là địa vị tượng trưng, đáng giá mặt khác phế thổ người nhường ra vị trí tốt nhất.</p>
+<p>“Quý dương tạp, ngươi nói chính là này hai cái loại kém người?”</p>
+<p>Trong đó có một cái mang theo tơ vàng mắt kính phế thổ quý tộc hỏi.</p>
+<p>“Đúng vậy ba ba la á đại nhân, là ta tận mắt nhìn thấy đến, ngày hôm qua cái kia thợ mỏ cũng có thể làm chứng.”</p>
+<p>Cao mũ dạ thân sĩ Ashtar đức cung kính mà trả lời.</p>
+<p>Kerry đặc · hạ Ballard mễ lặc · Constantine · ba ba la á là cải tiến phái khôi thủ, đảm nhiệm phế thổ thành Xu Mật Viện đệ nhất đại thần nhiều năm, ngay cả thành chủ cũng muốn kính hắn ba phần.</p>
+<p>Cải tiến phái chủ trương tích cực thăm dò trên mặt đất thế giới, tuần hoàn đại kỹ sư nại lâm ý nghĩ, tìm kiếm thu hoạch hơi nước cùng gắn bó bích chướng tân con đường, cùng cây gậy trúc nam Gia Nạp Tư nơi truyền thống phái có rất sâu chính kiến khác nhau.</p>
+<p>Nhưng lại như thế nào quyền cao chức trọng, trên mặt đất thành chấp chính quan vẫn là truyền thống phái tới làm, này đã thực thuyết minh thành chủ thái độ.</p>
+<p>“Ân.”</p>
+<p>Ba ba la á gật gật đầu.</p>
+<p>“Nại lâm thiết tưởng cũng không tất cả đều là vớ vẩn, công dân đích xác tự sản hơi nước tồn tại khả năng.”</p>
+<p>“Chỉ cần bắt được chứng cứ, chúng ta liền có thể đưa ra chương trình nghị sự, thuyết phục thành chủ cùng Xu Mật Viện, làm này đó phế thổ người bắt đầu làm công.”</p>
+<p>Hắn nói cho hết lời, hàng phía trước vài tên thân sĩ lập tức rất có tiết chế mà vỗ tay.</p>
+<p>Ashtar đức tiến lên một bước, dùng văn minh trượng gõ gõ mười bảy hào cửa hàng đại môn, không từ không hoãn, tổng cộng tam hạ.</p>
+<p>Giống hắn như vậy thân phận thân sĩ, như vô tất yếu không lý do cùng loại kém người trước chào hỏi, gõ cửa đã ở tỏ vẻ lễ phép.</p>
+<p>Một môn chi cách trong tiệm.</p>
+<p>“Cái kia mũ tối cao gia hỏa hình như là cái đại nhân vật a……”</p>
+<p>Tần Tiểu Lộc ghé vào cửa sổ thượng nhìn trong chốc lát, sau đó đi trở về đến công tác đài.</p>
+<p>Bọn họ bánh kem ở một giờ trước ra lò, trải qua làm lạnh định hình, sau đó điền nhập chưng tốt cua thịt nát.</p>
+<p>Biến dị cua hương vị dị thường thơm ngon, thịt chất non mềm đạn nha, căn bản không cần bất luận cái gì gia vị.</p>
+<p>Vì không phá hư nguyên liệu nấu ăn khẩu cảm, Tần Lục lựa chọn an toàn nhất hấp, ra tới hiệu quả lệnh người kinh diễm.</p>
+<p>“Ân, cái này hương vị so chúng ta phía trước ở trong biển vớt đến muốn ăn ngon quá nhiều nha! Đáng tiếc không thể mang về……”</p>
+<p>Hắn đem cua thịt nát đều đều mà bôi trên bánh kem bôi thượng, áp thượng một tầng bánh thể, sau đó lại tiếp tục.</p>
+<p>“Lại xối thượng mỡ vàng liền hoàn mỹ.”</p>
+<p>Tạng Tạng ở một bên tiếp lời nói.</p>
+<p>Tần Lục nhìn hắn một cái, lắc đầu.</p>
+<p>“Mỡ vàng liền không bỏ, thứ tốt chính chúng ta ăn.”</p>
+<p>Hi Tiểu Nhận nói gạch cua du không hảo làm, nhưng thứ này thật là đỉnh cấp hảo vật, chẳng những dầu trơn nở nang vào miệng là tan, hương vị cũng so cua thịt thơm ngon gấp trăm lần, chỉ cần tiểu hỏa xào chế một chút, ra nồi hương vị là có thể làm người thăng thiên.</p>
+<p>Đáng tiếc không có cơm, bằng không một chén mỡ cua liền đủ để khiếp sợ phế thổ thành.</p>
+<p>“Tới, một người một phần, ăn xong chuẩn bị khởi công.”</p>
+<p>Tần Tiểu Lộc đem ba chén gạch cua đặt lên bàn, chính mình ăn trước một ngụm, hạnh phúc đến nheo lại đôi mắt.</p>
+<p>Gạch cua như hòa tan dầu trơn, vào miệng là tan, nùng liệt tiên vị thấm vào vị giác, không hề xâm lược tính, nhưng lại làm người căn bản vô pháp cự tuyệt.</p>
+<p>Tần Lục cảm giác chính mình bị ôn nhu sóng biển vây quanh, trong thân thể mỗi một tế bào đều tràn ngập thanh thản. Đắm chìm trong kim sắc hoàng hôn hạ, gió biển thổi đến lười biếng, cứ như vậy nằm ở Bản Lật đảo trên bờ cát chậm rãi ngủ.</p>
+<p>“A, thật tốt, là hải hương vị nha……”</p>
+<p>Hi Nhận không nói chuyện, nhưng nhìn ra được hắn phi thường vừa lòng.</p>
+<p>Này liền đúng rồi.</p>
+<p>Tiểu Phó Tòng khó khăn hào phóng một lần, không cần thấp kém phẩm tống cổ hắn cơm thực.</p>
+<p>Trước nay không bị chậm trễ Hi Tiểu Nhận đối lần trước tôm hùm cùng du cam canh cánh trong lòng. Tuy rằng tiểu cái đầu tôm hùm cùng có tỳ vết du cam bị nấu nướng cũng thực mỹ vị, nhưng hắn luôn là nhịn không được suy nghĩ, nếu là càng tốt nguyên liệu nấu ăn, kia lại sẽ là cái cái gì hương vị.</p>
+<p>Hiện tại, hắn đã biết.</p>
+<p>Biến dị gạch cua so mới mẻ thêm cát cá còn muốn mỹ vị gấp trăm lần, cao cấp nguyên liệu nấu ăn quả nhiên không giống nhau!</p>
+<p>“Di, Tạng Tạng, ngươi không ăn sao?”</p>
+<p>Nhìn duy nhất một mâm không nhúc nhích quá gạch cua, Tần Lục tò mò hỏi.</p>
+<p>Vừa rồi hắn rõ ràng nhìn đến Tạng Tạng nuốt một ngụm nước miếng, ánh mắt hoàn toàn không thể từ gạch cua chén thượng thoát ly, nhưng thẳng đến hai người ăn xong, Tạng Tạng còn ngồi ngay ngắn ở trước bàn, vẻ mặt lên án biểu tình.</p>
+<p>“Các ngươi như thế nào có thể chính mình ăn luôn?!”</p>
+<p>Tạng Tạng vô cùng đau đớn.</p>
+<p>“Gạch cua du là chỉ…… Như vậy đồ tốt, chẳng lẽ không nên thêm tiến bánh kem sao!”</p>
+<p>“Chính là bởi vì hảo, cho nên mới muốn chính mình ăn luôn a.”</p>
+<p>Tần Tiểu Lộc dùng cái muỗng móc xuống cuối cùng một chút mỡ vàng, quý trọng mà bỏ vào miệng.</p>
+<p>“Buổi tối thời điểm ta đi đánh quan sát qua, mặt khác tiểu tổ đều không có mỡ vàng, có liền trứng cùng bột mì đều không có, chúng ta hôm nay ổn.”</p>
+<p>“Đã có, kia vì cái gì không làm được tốt nhất?!”</p>
+<p>Tạng Tạng nóng nảy.</p>
+<p>“Như vậy mỹ vị, làm càng nhiều người nếm đến, không phải càng tốt sao? Hồng thịt cùng mỡ vàng, đây là hoàn mỹ nhất phối hợp, làm cho bọn họ biết…… Nếu có thể, vì cái gì không làm?!”</p>
+<p>Liên châu pháo giống nhau vấn đề, Tần Lục đào đào lỗ tai.</p>
+<p>Hắn duỗi tay đem cuối cùng một chén gạch cua đẩy cho Hi Tiểu Nhận, ở Tạng Tạng lên án trong ánh mắt, bình tĩnh mà mở miệng nói.</p>
+<p>“Biến dị cua liền ở năm khu, đi vào là có thể bắt được, dễ như trở bàn tay hoàn mỹ phối hợp, vì cái gì phế thổ người chính mình không làm?”</p>
+<p>Hắn nói như vậy, Tạng Tạng không nói.</p>
+<p>Hắn trầm khuôn mặt ngồi trong chốc lát, phát hiện thật sự tìm không thấy có thể phản bác lý do.</p>
+<p>Chính lúc này, môn bị nhẹ nhàng gõ vang lên tam hạ.</p>
+<p>Thịch thịch thịch ——</p>
+<p>Tạng Tạng bỗng dưng đứng dậy, cũng không biết là ở cùng ai giận dỗi, thở phì phì mà chạy.</p>
+<p>“Hắn là không nghĩ gặp người vẫn là thật sinh khí?”</p>
+<p>Tần Lục có điểm nghi hoặc.</p>
+<p>Hắn nhìn nhìn bên ngoài, phát hiện ngày hôm qua cao mũ dạ thân sĩ đang đứng ở cửa, hắn tay trụ văn minh trượng, cử cổ tay nhìn nhìn biểu, ám chỉ ý vị không cần quá rõ ràng.</p>
+<p>“Nên khai cửa hàng.”</p>
+<p>Hi Nhận nhắc nhở nói.</p>
+<p>Mười bảy hào cửa hàng cửa gỗ mở ra, thân sĩ nhóm rụt rè mà ở trước bàn ngồi xuống, không khí thập phần an tĩnh.</p>
+<p>Buổi tối cung cơm chỉ có một loại, cũng không cần phải thực đơn linh tinh, chỉ cần ấn nhân số thượng đồ ăn liền có thể.</p>
+<p>Vì thế, mười bảy hào cửa hàng các thực khách thực mau bắt được chính mình điểm đơn.</p>
+<p>Ashtar đức là cái thứ nhất, hắn trước có lễ phép mà đối ba ba la á đại nhân cử mũ ý bảo, sau đó ưu nhã mà cầm lấy tự mang dao nĩa, cắt xuống bánh kem một góc để vào trong miệng.</p>
+<p>Ân……</p>
+<p>Ashtar đức nhíu nhíu mày.</p>
+<p>Bánh kem mềm mại, cùng tiên hương cua bùn hỗn hợp ở bên nhau, thanh đạm bánh thể tuyệt không sẽ giọng khách át giọng chủ, ngược lại trung hoà cua bùn quá mức nồng đậm hương vị.</p>
+<p>Cái này loại kém người có chú ý tới hương vị chi gian cân bằng độ, phối hợp tỷ lệ gần như hoàn mỹ, nếu không phải hỗn tạp trong đó vật cứng phá hủy khẩu cảm, này bàn đồ ăn đúng là không thể bắt bẻ.</p>
+<p>Phi.</p>
+<p>Hắn phun ra một tiểu khối cua xác mảnh nhỏ, mặc dù là cao cường độ hợp kim chế thành hàm răng, cũng bị này cứng rắn ngoạn ý chấn đến tê dại.</p>
+<p>Quá bại hảo cảm!</p>
+<p>Ashtar đức mím môi, quyết định lại nếm thử một chút.</p>
+<p>Chung quy là loại kém người, xử lý nguyên liệu nấu ăn không có khả năng chí trăn hoàn mỹ, có điểm tiểu sơ hở cũng có thể tha thứ.</p>
+<p>Ngày hôm qua phát hiện mười bảy hào thời điểm hắn mừng rỡ như điên, nghĩ hôm nay lại xác nhận một chút, nếu xác thật không thành vấn đề lại hướng trận doanh lực đẩy.</p>
+<p>Nhưng ngày hôm qua nửa đêm, “Trên mặt đất thành xuất hiện quái cửa hàng tin tức” bỗng nhiên tại thành phố ngầm truyền khai, tuy rằng không chỉ ra là tự sản hơi nước, nhưng chuyện này vẫn là làm Ashtar đức tinh thần khẩn trương.</p>
+<p>Hắn thực hoài nghi là có người cố ý dẫn đường, ý đồ trước tiên cướp đoạt thành quả thắng lợi. Mười bảy hào cửa hàng ký thác hắn tương lai khả năng đạt được lời nói quyền, cần phải không thể ra sai lầm.</p>
+<p>Vì thế, cũng chờ không kịp lại xác nhận một ngày, Ashtar đức lập tức hướng ba ba la á khôi thủ làm hội báo.</p>
+<p>Vì thế liền có hôm nay buổi tối đại trận trượng.</p>
+<p>—— cả băng đạn ——</p>
+<p>Lại là một khối tiểu mảnh nhỏ, còn hảo, không đau……</p>
+<p>—— cắn lạp ——</p>
+<p>Bột phấn hoa đến đầu lưỡi, không quan hệ, lấy ra tới không uổng sự……</p>
+<p>—— chi chi nha ——</p>
+<p>Cùng hàm răng cọ xát thanh âm có điểm chói tai, nhưng bánh kem bán tương không tồi, tì vết không che được ánh ngọc……</p>
+<p>Một cơm ăn đến gập ghềnh, tuy rằng thỉnh thoảng xuất hiện tạp chất sẽ quấy rầy ăn cơm tâm tình, nhưng tươi ngon hương vị không phải giả, Ashtar đức tiên sinh ăn đến còn tính vừa lòng.</p>
+<p>Dùng cơm kết thúc, hắn lập tức cầm lấy đồng hồ quả quýt kiểu dáng hơi nước thí nghiệm nghi, chờ mong nhìn đến trong dự đoán kết quả.</p>
+<p>Chung quanh cải tiến phái quý tộc cũng thực khẩn trương. Tuy rằng bọn họ còn lưu giữ rụt rè dáng ngồi cùng đạm mạc biểu tình, nhưng hơi hơi duỗi lớn lên cổ lại bại lộ mọi người tâm tư.</p>
+<p>Ngay sau đó, Ashtar đức mặt, đen.</p>
+<p>Sao có thể?</p>
+<p>Như thế nào như vậy?</p>
+<p>Như thế nào một chút cũng chưa trướng đâu?!</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong35.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong37.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "ta-dua-pho-ban-lam-xay-dung-ta-co-mot-toa-mo-khoi-dao";
+const NOVEL_TITLE = "Ta dựa phó bản làm xây dựng / Ta có một tòa mô khối đảo";
+const CHAPTER_TITLE = "Chương 36 module đảo";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

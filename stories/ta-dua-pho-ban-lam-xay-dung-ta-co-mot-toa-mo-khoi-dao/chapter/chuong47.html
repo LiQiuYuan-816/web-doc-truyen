@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chương 47 module đảo</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        Ta dựa phó bản làm xây dựng / Ta có một tòa mô khối đảo
+      </h1>
+      <div class="novel-meta">
+        <span>Chương 47 module đảo</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong46.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong48.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Tạng Tạng cả đêm cũng chưa trở về, ngày thứ tư buổi sáng cũng bóng người không thấy, nhưng Tần Lục cũng không lo lắng.</p>
+<p>Tối hôm qua phóng thích chữa trị hạch thời điểm, hắn nhìn đến có chút ít quang điểm rơi tại sau phố, Tạng Tạng hơn phân nửa liền tránh ở phụ cận.</p>
+<p>Hôm nay là nhân ngư ngày, nhân ngư giấu ở tám khu xú đầm lầy, bắt giữ khó khăn tuy rằng không tính cao, nhưng nhân ngư hung ác táo bạo, rất nhiều người chơi trên người đều bị thương.</p>
+<p>Hôm nay số 7 tổ cũng không buồn ở phố mỹ thực sát xà, chương kế hoạch lớn cùng cao cái thanh niên thiên không lượng liền ra cửa, ở phế thổ trong thành khắp nơi sưu tầm nhân ngư rơi xuống.</p>
+<p>Khoa rốt cuộc ăn mấy ngày trước đây lười nhác mệt, chờ bọn họ chật vật mà tìm được đại đầm lầy khu, rất nhiều người chơi đã ở bên bờ khởi công bắt cá.</p>
+<p>Bọn họ là song nam tổ, lại ở liên tiếp ba ngày xà triều trung rèn luyện ra không ít kinh nghiệm, không có cậy vào liền không có đường lui, chương lão bản cùng cao cái thanh niên buông kẽ hở, chung sức hợp tác, hơn phân nửa thiên hạ tới thế nhưng cũng thu hoạch không phỉ.</p>
+<p>Chờ chúng người chơi dẫn theo bốn sọt cá ch·ế·t rời đi thời điểm, Tần Lục cùng Hi Nhận mới chậm rì rì mà chạy tới đại đầm lầy.</p>
+<p>Ngày thứ tư, trên mặt đất thành 90% trở lên khu vực đều thăm dò qua, chỉ còn lại có chỗ trống một khu còn không có quét đồ, vì thế Tần Tiểu Lộc liền đề nghị đi trước nhìn xem.</p>
+<p>Hắn có cái dã tâm, phế thổ thành bản đồ không phải có hai cái bộ phận sao? Nếu có khả năng nói, hắn cũng muốn đi xem thành phố ngầm, thành phố ngầm thăm dò thêm thành có thể so trên mặt đất cao hơn gấp hai, bên trong nói không chừng có càng tiên tiến module có thể đổi!</p>
+<p>Rốt cuộc, trên mặt đất thành là đại kỹ sư nại lâm mộng tưởng, lấy địa cầu nguyên thủy sinh thái vì bản gốc, cũng không có gia nhập quá nhiều nhân công nguyên tố. Trung ương đại lò luyện cùng thành phố ngầm mới là chân chính khoa học kỹ thuật kết tinh, tuy rằng nại lâm thiết tưởng thất bại, nhưng thành phố ngầm lại thật thật tại tại cho nhân loại một cái an thân nơi.</p>
+<p>“Chúng ta trễ chút đi đại đầm lầy.”</p>
+<p>Tần Tiểu Lộc đè thấp thanh âm nói.</p>
+<p>“Ngươi có phải hay không phải dùng quang liên sát cá a? Kia chờ bọn họ đều đi rồi chúng ta trộm qua đi, không cần bị bọn họ nhìn đến.”</p>
+<p>Hi Nhận đương nhiên không ý kiến.</p>
+<p>Trên thực tế, hắn đối Tiểu Phó Tòng “Trung thành” thập phần vừa lòng, tự nhiên cũng không so đo hắn to gan lớn mật cấp chúa tể đề yêu cầu.</p>
+<p>Hai người từ một khu chuyển tới mười một khu, cuối cùng lại về tới đại lò luyện quảng trường. Cao ngất đại lò luyện hạ đã có bốn điều quang mang, đại biểu cho bốn vị hiến tế hơi nước người chơi, này chính là bọn họ ở dị thế giới lưu lại cuối cùng dấu vết.</p>
+<p>“Bọn họ…… Ở trong hiện thực cũng sẽ ch·ế·t.”</p>
+<p>Tần Lục nhìn đại lò luyện, nhẹ giọng nói.</p>
+<p>“Tạng Tạng thiết tưởng, là tưởng ở phế tích trung trùng kiến một cái thế giới, xây dựng một cái nhất cơ sở sinh thái liên, sau đó làm công dân bảo dưỡng gắn bó, sinh sôi không thôi, tuần hoàn lên sinh thái cùng tốt đẹp cảm xúc, sẽ trở thành gắn bó phòng hộ tráo năng lượng nơi phát ra.”</p>
+<p>“Vì thế hắn chuẩn bị núi cao, biển rộng, rừng rậm, ao hồ, chim di trú, côn trùng, động vật…… Nhưng phế thổ người cô phụ hắn chờ mong, núi cao biến thành hầm, rừng rậm bị chặt cây hầu như không còn, biển rộng hóa thành đầm lầy, ao hồ khô cạn, vì thế khuyết thiếu phòng hộ động thực vật đều biến dị, phế thổ người lại lui trở lại thành phố ngầm.”</p>
+<p>“Tấm tắc.”</p>
+<p>Tần Tiểu Lộc lắc lắc đầu.</p>
+<p>“Bị người hiểu lầm cũng liền thôi, còn bị mắng thành là sử thượng nhất ti tiện kẻ lừa đảo, quý giá ký ức cũng bị đánh gãy xử lý, khó trách Tạng Tạng không muốn xuất hiện trước mặt người khác.”</p>
+<p>Hi Nhận cho rằng hắn ở thế Tạng Tạng lo lắng, liền ra tiếng an ủi nói.</p>
+<p>“Hắn còn sẽ trở về.”</p>
+<p>“Ta biết.”</p>
+<p>Tần Tiểu Lộc gật đầu.</p>
+<p>“Tạng Tạng nhất định sẽ trở về, ta còn chỉ vào hắn mang ta đi thành phố ngầm đâu.”</p>
+<p>“Tạng Tạng còn không có từ bỏ thế giới này, cho nên mới sẽ chờ ở mỹ thực thành, nhìn xem có thể hay không mượn dùng phần ngoài lực lượng làm phế thổ công dân thức tỉnh, nhưng ta xem……”</p>
+<p>Hắn lắc lắc đầu.</p>
+<p>“Rất khó.”</p>
+<p>“Vì cái gì?”</p>
+<p>Hi Tiểu Nhận rất có ánh mắt mà tiếp lời nói.</p>
+<p>Kỳ thật hắn đã sớm biết đáp án, nhưng hắn nếu là không hỏi câu này, trong chốc lát Tiểu Phó Tòng liền sẽ hỏi lại hắn, nói không biết còn sẽ bị dẫn dắt thức hỏi đáp, hắn không nghĩ đem thời gian lãng phí ở không hề ý nghĩa đáp án thượng.</p>
+<p>Tiểu Phó Tòng ái niệm lẩm bẩm, vậy làm hắn giảng hảo.</p>
+<p>Quả nhiên, Tần Tiểu Lộc tiếp lời nói.</p>
+<p>“Đương nhiên là phó bản vận hành nhiều như vậy thứ, thế giới này vẫn là không có biến hóa a!”</p>
+<p>“Tiểu Nhận ngươi phía trước không phải đã nói, chỉ có xảy ra vấn đề thế giới mới có thể xuất hiện phó bản sao? Kia nếu thế giới vấn đề giải quyết, phó bản có phải hay không liền nên đình chỉ vận hành đâu?”</p>
+<p>Nói tới đây, hắn click mở giả thuyết notebook, ở “Đói khát phế thổ” phó bản tóm tắt thượng tra được cơ sở số liệu.</p>
+<p>“Năm theo trình tự nội người chơi bình thường thoát ly nhân số vì 10, nói cách khác, tính thượng chúng ta lần này phó bản ít nhất đi rồi sáu luân, kết quả vấn đề còn ở, phế thổ người hoàn toàn không có ở người chơi hành vi trung được đến bất luận cái gì dẫn dắt!”</p>
+<p>“Hoặc là nói, bọn họ biết biện pháp giải quyết, nhưng lại không muốn chính mình hành động, trông chờ loại kém người cho bọn hắn mang đến thay đổi.”</p>
+<p>Hắn dừng một chút, dùng cái mũi phun một hơi.</p>
+<p>“Sao có thể!”</p>
+<p>“Chờ Tạng Tạng trở về ta phải khuyên nhủ hắn, thừa sớm từ bỏ này đó đắm mình trụy lạc gia hỏa đi.”</p>
+<p>Nếu quyết định đám người tan lại đi xú đầm lầy, hai người liền ở trong thành tra thiếu bổ lậu, đem thăm dò trên bản đồ điểm mù nhất nhất bổ toàn.</p>
+<p>Tần Lục phát hiện trên mặt đất thành chân ý, bản đồ toàn bộ khai hỏa về sau bắt được không ít thăm dò giá trị, tương đương xuống dưới thế nhưng có thể đổi một tòa loại nhỏ trạm thuỷ điện.</p>
+<p>“A a a, bồi bồi a!”</p>
+<p>Giải khóa tiêu chí thả ra nháy mắt, Tần Tiểu Lộc ôm đầu khóc thiên thưởng địa, chỉ hận chính mình tay thiếu không đi đầu óc, thế nhưng tiêu tiền mua hai bộ phong cảnh phát hiện đội bay.</p>
+<p>Đều nói có triều tịch có thể, ai còn muốn thông khí xe cùng pin bản a?! Con nước lớn cuồn cuộn lực lượng không hương sao?!</p>
+<p>“Cũng không có gì.”</p>
+<p>Hi Nhận bị hắn gào đến có điểm phiền, không thể không an ủi nói.</p>
+<p>“Ngươi không phải còn có một trương thổ địa tạp sao? Nếu muốn ở Bản Lật đảo thượng dùng, kia một tòa trạm phát điện khẳng định là không đủ.”</p>
+<p>“Ngô.”</p>
+<p>Tần Lục lập tức không gọi, duỗi tay vỗ vỗ Hi Nhận bả vai.</p>
+<p>“Ngươi nói rất đúng, một tòa khẳng định là không đủ.”</p>
+<p>Hắn nghĩ nghĩ, lại nói.</p>
+<p>“Về sau nếu là còn có thể đổi trạm thuỷ điện, chúng ta lần sau tiến phó bản thời điểm đem kia hai bộ phong cảnh hệ thống đều mang đi vào, nói không chừng còn có thể bán cho NPC……”</p>
+<p>Hi Nhận ……</p>
+<p>Hai người trở lại phố mỹ thực thời điểm, thời gian đã là chạng vạng.</p>
+<p>Tóc vàng nữ ở đầu phố chờ đến trông mòn con mắt, thấy hai người trở về, vội không ngừng mà đón đi lên.</p>
+<p>“Các ngươi nhưng tính ra, ta đều sợ……”</p>
+<p>“Sợ chúng ta mặc kệ ngươi?”</p>
+<p>Tần Lục đem một cái đại túi đưa cho nàng.</p>
+<p>“Lão quy củ, dùng xong rồi đem túi rửa sạch sẽ đưa về tới, ngày mai buổi tối giao tiếp đạo cụ tạp.”</p>
+<p>“Hắc hắc, không thành vấn đề.”</p>
+<p>Tóc vàng nữ vui rạo rực mà tiếp nhận túi, sau đó hạ giọng tiểu tâm nói.</p>
+<p>“Dùng không dùng tăng thêm cái gì khác? Ta xem hôm nay mọi người đều bắt được cá, cái này khẩu vị……”</p>
+<p>Nghe nàng như vậy hỏi, Tần Lục cười đáp</p>
+<p>“Ngươi đối khẩu vị nắm chắc không thành vấn đề, mấy ngày nay điểm không phải đều thực dựa trước, ấn ý nghĩ của chính mình không sai.”</p>
+<p>“Được rồi, buổi tối thấy!”</p>
+<p>Chỉ là các người chơi không nghĩ tới, ngày thứ tư hơi nước tế điển, không khí phá lệ đặc thù.</p>
+<p>Đầu tiên là ở tám giờ thời điểm, trên mặt đất thành tới rất nhiều mang cao mũ dạ thân sĩ, bọn họ đem đại lò luyện quảng trường đến sáu khu chi gian lộ vây đến chật như nêm cối, lúc sau cây gậy trúc nam Gia Nạp Tư cũng trước tiên trình diện, hắn một phản ngày thường ngạo mạn táo bạo, cung kính mà dẫn dắt vài vị đặc cao mũ dạ, ở chúng thân sĩ chú mục hạ, đi vào còn không có buôn bán phố mỹ thực.</p>
+<p>“Khụ khụ.”</p>
+<p>Gia Nạp Tư ho nhẹ hai tiếng, tiêm giọng to nói.</p>
+<p>“Tôn quý Xu Mật Viện phụ chính đại thần, bối A Sơn cùng an kiệt kéo cát cao điểm đại công, hách đức Royce chủ tịch quốc hội đại nhân, hoan nghênh ngài đến trên mặt đất thành.”</p>
+<p>“Tôn quý Xu Mật Viện đệ nhất đại thần, thánh · hi tư la William bá tước cùng Ghana duy nhĩ la công quốc chủ nhân, ba ba la á tổng lý các hạ, cũng hoan nghênh ngài đến trên mặt đất thành.”</p>
+<p>“Khoảng cách tối nay buổi lễ long trọng mở ra còn có một giờ, xin cho hứa ta mang nhị vị khắp nơi đi một chút.”</p>
+<p>Các người chơi liền tính nghe không hiểu kia hai xuyến thật dài xưng hô, cũng biết lần này người tới địa vị cực cao. Có thể làm cái kia cây gậy trúc chấp chính quan tất cung tất kính nhân vật, liền tính không phải phế thổ thành chủ, kia cũng tuyệt đối là trong thành đỉnh cấp quý tộc.</p>
+<p>Đồng dao chỉ cho sáu ngày thực đơn, cuối cùng một ngày thành chủ đích thân tới, mọi người muốn đoán hắn sẽ thích cái gì.</p>
+<p>Trời biết cũng không lộ diện thành chủ thích cái gì?! Nhưng tóm lại bất quá chính là trên mặt đất thành này đó nguyên liệu nấu ăn. Tuy rằng chỉ cần không phải cuối cùng một người là có thể thông quan, nhưng D cấp phó bản khen thưởng quá có dụ hoặc lực, ai đều tưởng ước lượng ước lượng.</p>
+<p>Nhân ngư huyết ngưng tụ thành chén lớn đông lạnh, trong thành lão gia một đêm mộng đẹp.</p>
+<p>Hiện giờ trong thành lão gia tới, nói không chừng, bọn họ đạt được một ít tin tức?</p>
+<p>Ôm ý nghĩ như vậy, rất nhiều người chơi đều bắt đầu cố tình mà bày ra kỹ xảo, đem từng bồn cá huyết giảo đến bay lên. Liền kém không vứt cầu chơi tạp kỹ.</p>
+<p>Hai vị “Lão gia” liền nhìn người chơi biểu diễn, không ai nói chuyện với nhau, nhưng lại không hẹn mà cùng đối mười hào cửa hàng phá lệ chú ý.</p>
+<p>Mười hào cửa hàng là hai nữ một nam tổ hợp, là ngày hôm sau á quân, ngày thứ ba quán quân, liên tục tam đồ ăn bán khánh, tổng hợp thành tích ba ngày tối ưu.</p>
+<p>Mười bảy hào cửa hàng cũng là bán khánh cửa hàng, nhưng bọn hắn ba ngày biểu hiện đều không tính xuất sắc nhất, đặc biệt ngày hôm sau còn cách tới rồi ba ba la á đại nhân hàm răng, cho nên bổn luân không ở đứng đầu tuyển thủ phạm vi.</p>
+<p>“Hôm nay không cần quá trương dương.”</p>
+<p>Hi Nhận nhìn trong chốc lát, bỗng nhiên mở miệng nói.</p>
+<p>Hắn còn đem hôm nay ở một khu đào đến khoáng thạch bẻ một khối xuống dưới, ma thành bột phấn, ở cá huyết đông lạnh thượng thật dày rải một tầng.</p>
+<p>“Sớm nói, dùng cua xác phấn không phải càng tốt?”</p>
+<p>Tần Tiểu Lộc có điểm đau lòng khoáng thạch.</p>
+<p>Tiểu Nhận nói nơi này khoáng thạch cẩu 8 cũng có bán, tưởng cũng biết khẳng định giá cả xa xỉ, không bằng rải cua xác tới có lợi và thực tế.</p>
+<p>“Không được, cua xác phấn quá ngạnh, sẽ ảnh hưởng đến chúng ta cho điểm.”</p>
+<p>Hi Nhận lắc đầu nói.</p>
+<p>“Hôm nay không thể trương dương, nhưng cũng không thể lót đế, cái này khoáng thạch phấn không mềm không ngạnh, vừa lúc phù hợp trộn lẫn hạt cát khẩu cảm.”</p>
+<p>Trung thành Tiểu Phó Tòng, lo lắng hắn nấu nướng không hảo đồ ăn vô pháp thông quan, vì thế từ bỏ trước tiên ly tràng cơ hội giữ lại, là cái thủ tín trọng nặc hảo hài tử.</p>
+<p>Nếu như vậy, kia Tiểu Phó Tòng nho nhỏ phiền toái, hắn tự nhiên cũng muốn giúp đỡ giải quyết.</p>
+<p>Nơi này nạp âm thạch hệ thống thương thành có bán, giá cả cũng không tiện nghi, kia hắn mang chút trở về giá gốc bán cho hệ thống, cũng có thể trợ cấp một chút Tiểu Phó Tòng thiếu nợ.</p>
+<p>Ân, thật đúng là cái ý kiến hay đâu.</p>
+<p>Tác giả có lời muốn nói</p>
+<p>Cẩu 8 Ta triệt thảo tập võng!</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong46.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong48.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "ta-dua-pho-ban-lam-xay-dung-ta-co-mot-toa-mo-khoi-dao";
+const NOVEL_TITLE = "Ta dựa phó bản làm xây dựng / Ta có một tòa mô khối đảo";
+const CHAPTER_TITLE = "Chương 47 module đảo";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

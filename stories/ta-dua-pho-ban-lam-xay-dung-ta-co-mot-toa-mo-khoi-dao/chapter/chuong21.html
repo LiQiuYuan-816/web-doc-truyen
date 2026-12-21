@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chương 21 module đảo</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        Ta dựa phó bản làm xây dựng / Ta có một tòa mô khối đảo
+      </h1>
+      <div class="novel-meta">
+        <span>Chương 21 module đảo</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong20.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong22.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Tần Lục lăn qua lộn lại nhìn vài biến, xác định lần này nhắc nhở cũng chỉ có này ngắn ngủn một hàng tự.</p>
+<p>“Tiểu Nhận, ngươi có hay không thu được phó bản nhiệm vụ nhắc nhở?”</p>
+<p>Nghe hắn hỏi cái này, Hi Nhận gật gật đầu.</p>
+<p>“Có, trò chơi theo trình tự bảy ngày, bảy ngày sau tồn tại xuống dưới người chơi thông quan, căn cứ ở phó bản trung bình xét cấp bậc cùng xếp hạng phát khen thưởng.”</p>
+<p>“Người chơi tiến vào trò chơi sau nhưng đi ‘ phế thổ thành phố mỹ thực ’ lựa chọn mặt tiền cửa hàng, mỗi nhà cửa hàng công năng không phải đều giống nhau, một khi tuyển định tắc không thể đổi mới.”</p>
+<p>“Người chơi ở phó bản trung không thể chủ động thương tổn người chơi khác, người vi phạm đem gặp phiên bội phản hồi.”</p>
+<p>“Phố mỹ thực?”</p>
+<p>Tần Lục kinh ngạc nói.</p>
+<p>Lần trước tiến phó bản thời điểm, hắn liền tại hoài nghi người chơi cùng làm công tin tức không đối xứng, hiện tại xem, quả nhiên là có khác biệt.</p>
+<p>Hắn nhắc nhở tuy rằng cũng có đồ ăn, nhưng là nhưng chưa nói muốn đi phố mỹ thực tuyển cửa hàng, sợ không phải bước đầu tiên liền phải có hại.</p>
+<p>May mắn Tiểu Nhận lấy người chơi thân phận vào được.</p>
+<p>“Ta phải đến tin tức cùng ngươi không lớn giống nhau.”</p>
+<p>Tần Lục nhỏ giọng nói.</p>
+<p>“Mỹ thực mới là quan trọng nhất, phó bản nhắc nhở nói phải nhớ đến thực khách khẩu vị, cho nên ta đoán cái này phó bản mấu chốt hẳn là chính là nấu cơm.”</p>
+<p>“Lấy bảy ngày làm hạn định, phó bản yêu cầu thời gian còn hoạt động vẫn là bảy ngày. Ngươi nhắc nhở trung nói muốn người chơi lựa chọn thích hợp cửa hàng, lại còn có không thể sửa đổi, như vậy này đó cửa hàng thực rất có thể các có công năng, sẽ ở phó bản trung cung cấp một ít trợ giúp, chúng ta lựa chọn thời điểm nhất định phải cẩn thận.”</p>
+<p>Hi Nhận gật đầu, hắn biết Tần Lục thân phận đặc thù, thả tuyệt đối không thể bị người phát hiện dị dạng, liền muốn hắn theo sau lưng mình, không cần dễ dàng xuất đầu.</p>
+<p>Hắn triều bốn phía nhìn nhìn, đôi mắt híp lại.</p>
+<p>“Nói mỹ thực thành…… Có phải hay không liền ở nơi đó?”</p>
+<p>Hi Nhận ánh mắt chỉ hướng quảng trường một khác sườn, chính là đối diện pho tượng kia một cái tối om khu phố.</p>
+<p>Lấy Tần Lục thị lực, hắn thấy không rõ bên trong là cái gì, chỉ biết đó là một mảnh cao ốc building trung duy nhất đất trũng, như là thùng gỗ thiếu nửa khối thùng bản, từ bên trong lậu ra màu đỏ sậm không trung.</p>
+<p>“Thành thị này, có điểm ý tứ.”</p>
+<p>Tần Lục nói chuyện thời điểm, tầm mắt vẫn luôn tỏa định người chơi thả xuống điểm.</p>
+<p>Hiện tại phó bản còn không có chính thức mở ra, người chơi tạm thời không thể rời đi quảng trường phạm vi, chỉ có thể đám người tề lại đi phố mỹ thực.</p>
+<p>Nói đến cũng kỳ quái, lần này người chơi thế nhưng không phải đồng thời thả xuống, Tần Lục cùng Hi Nhận tiến vào thời điểm đã có ba cái người chơi, nhưng kia ba người rõ ràng là nhận thức, vẫn luôn đứng ở điêu khắc phía dưới khe khẽ nói nhỏ.</p>
+<p>Trong đó có phía trước bọn họ ở nam thành gặp được cái kia trung niên lão bản, hắn một thân vận động trang, thần kinh khẩn trương, thỉnh thoảng lại cùng bên người cao cái nam nhân nói cái gì. Khoảng cách bọn họ cách đó không xa, một người đầu trọc trung á đại hán ôm ngực mà đứng, trên mặt hắn một đạo thật dài sẹo, ánh mắt hung ác, thần sắc cảnh giác.</p>
+<p>Thực mau hắn phát hiện Tần Lục cùng Hi Nhận, duỗi tay vỗ vỗ trung niên lão bản, ý bảo hắn chú ý hai người phương hướng.</p>
+<p>“Người kia, trong tay dính quá huyết.”</p>
+<p>Hi Nhận đối Tần Lục nói.</p>
+<p>Tần Lục sửng sốt, lúc này mới phản ứng lại đây, hắn nói hẳn là cái kia sẹo mặt.</p>
+<p>Hắn cẩn thận quan sát một chút, phát hiện sẹo mặt trạm tư cùng động tác thập phần đặc thù, như là chịu quá nào đó đặc thù huấn luyện.</p>
+<p>Hắn tại cấp mỗ hình trinh phim trường đưa cơm hộp thời điểm, đã từng kiến thức quá bộ đội đặc chủng xuất thân động tác chỉ đạo. Người nọ trạm tư cùng động tác liền cùng sẹo mặt hiệu quả như nhau, đều là thời khắc bảo trì chiến đấu tư thái.</p>
+<p>Lúc này, trung niên lão bản đi tới.</p>
+<p>“Các ngươi cũng là người chơi?”</p>
+<p>“Kia trước hai ngày ở nam thành……”</p>
+<p>Biết tàng không được, Tần Lục cũng không phủ nhận, gật gật đầu.</p>
+<p>“Chúng ta gặp mặt offline, không nghĩ tới ngươi cũng là người chơi.</p>
+<p>“Mặt cơ?”</p>
+<p>Trung niên lão bản nghe không hiểu, có chút chần chờ.</p>
+<p>“Hai người các ngươi nhận thức?”</p>
+<p>“Nhận thức a.”</p>
+<p>Tần Lục vẻ mặt tự nhiên.</p>
+<p>“Thượng một cái phó bản nhận thức, nghĩ trở về liên hệ một chút, không nghĩ đến này bổn lại gặp gỡ.”</p>
+<p>Giả Anh Tuấn đã từng nói qua, ở phó bản trung là khả năng gặp được cùng thế giới người chơi, cho nên Tần Lục lại hỏi lại một câu.</p>
+<p>“Các ngươi không phải cũng là?”</p>
+<p>Trung niên lão bản có điểm mất tự nhiên, hàm hồ lên tiếng.</p>
+<p>Hắn theo bản năng mà sờ sờ tay trái ngón tay cái thượng nhẫn ban chỉ, nhỏ giọng lẩm bẩm.</p>
+<p>“Một lần lại một lần…… Này ngoạn ý khi nào là cái đầu!”</p>
+<p>“Ngươi chiếc nhẫn.”</p>
+<p>Vẫn luôn không nói chuyện Hi Nhận bỗng nhiên quay đầu, đôi mắt híp lại.</p>
+<p>“Ai cho ngươi?”</p>
+<p>Những lời này, như là dẫm trúng trung niên lão bản cái đuôi.</p>
+<p>“Quan ngươi đánh rắm! Tiểu tể tử đánh cái gì oai chủ ý?!”</p>
+<p>Hắn cái này phản ứng quá kịch liệt, Tần Lục cũng bị gợi lên lòng hiếu kỳ.</p>
+<p>“Ngươi cái kia nhẫn ban chỉ thực quý?”</p>
+<p>Tần Tiểu Lộc chép một chút miệng.</p>
+<p>“Ta trước kia ở ngọc khí cửa hàng đánh quá xuống tay, ngươi cái này nhìn như là mấy trăm khối Hàn liêu, đừng không phải đương thành dương chi ngọc mua đi?”</p>
+<p>Trung niên lão bản phun hắn một ngụm, sắc mặt ngược lại so với phía trước hòa hoãn rất nhiều.</p>
+<p>Hắn mắng Tần Lục một câu không biết nhìn hàng, sau đó cùng mặt khác hai người rời đi, đảo cũng không có khác sinh chi tiết.</p>
+<p>Gặp người đi rồi, Tần Lục Hi Nhận tay áo.</p>
+<p>“Hắn cái kia nhẫn ban chỉ có vấn đề?”</p>
+<p>Hi Nhận gật gật đầu, nhưng cũng không có nhiều lời, bởi vì thả xuống điểm đã xuất hiện tân người chơi.</p>
+<p>Này một đám người chơi là đồng thời xuất hiện, Tần Lục đếm đếm, tổng cộng mười tám cá nhân.</p>
+<p>Các người chơi tựa hồ đều không phải tay mới, tiến vào lúc sau đều thực cẩn thận, không ai rời đi thả xuống điểm phạm vi.</p>
+<p>Mắt thấy tới trước vô danh người chơi đã tổ đội, người chơi mới tựa hồ hiểu lầm cái gì, sôi nổi tự phát kết minh.</p>
+<p>Nhân viên đến đông đủ, phó bản phó bản chính thức mở ra.</p>
+<p>Quảng trường dọc tuyến đèn đường sôi nổi sáng lên, nguồn sáng cuối đó là rách nát phố mỹ thực, giống như một trương tối om miệng khổng lồ, đang chờ cắn nuốt đầu đưa mà đến con mồi.</p>
+<p>Nhưng các người chơi cũng không để ý.</p>
+<p>Phó bản khởi động kia một khắc, mọi người cơ hồ không hẹn mà cùng mà chạy ra khỏi quảng trường, bay nhanh hướng tới phố mỹ thực chạy đi.</p>
+<p>Ai đều minh bạch cửa hàng tầm quan trọng. Tuyển một cái hảo địa phương, từ bắt đầu là có thể thắng ở trên vạch xuất phát, thời khắc mấu chốt cũng so người khác nhiều một đường sinh cơ.</p>
+<p>Tần Lục thực cẩn thận, hắn không muốn làm xuất đầu ống đun nước, lôi kéo Hi Nhận xen lẫn trong trong đám người, duy trì đệ nhất thê đội cuối cùng tốc độ.</p>
+<p>Hắn đuổi tới thời điểm, phố mỹ thực đã có hai gian cửa hàng sáng lên đèn bài.</p>
+<p>Nơi này cửa hàng có lớn có bé, phong cách cũng khác nhau một trời một vực, cửa chiêu bài thượng đơn giản viết rõ cửa hàng đặc điểm.</p>
+<p>Giống trước mắt cái này khoa học viễn tưởng phong, cơ hồ chính là một cái không rõ kim loại đúc thành hộp, đối ngoại một bên có nho nhỏ tủ kính, tủ kính phía dưới bày cổng xuất hàng, tạo hình chính là một cái đại hình tự động máy bán hàng.</p>
+<p>Hộp bên trong là sau bếp, thật lớn tự động hoá gia công máy móc liên thông thả xuống khẩu, chỉ cần khởi động liền có thể cuồn cuộn không ngừng chế tạo đồ ăn. Này gian cửa hàng công tác hiệu suất là tối cao, cũng là nhất dùng ít sức, chủ tiệm chỉ cần đem nguyên liệu nấu ăn cùng gia vị liêu bỏ vào đi, ấn xuống ra hóa kiện, dư lại công tác tự có máy móc hoàn thành.</p>
+<p>Bất quá hiệu suất về hiệu suất, cửa hàng này đoản bản cũng thực rõ ràng, chính là khẩu vị thập phần chỉ một. Máy móc có thể tiếp thu vật liêu chỉ có vài loại, gia vị 3 chọn 1, không có cấp đầu bếp bất luận cái gì phát huy sân khấu.</p>
+<p>Ở nó cách vách, là một cái tiên hiệp phong cách tiểu điếm.</p>
+<p>Cửa hàng này kiến tạo xa hoa lộng lẫy, lầu các tinh xảo vô cùng, còn tự mang siêu cao lực phòng ngự.</p>
+<p>Căn cứ cửa hàng trước giới thiệu, một khi khởi động phòng ngự pháp trận, cường hãn nhất biến dị thú đều không thể vọt vào nhà ở. Đương nhiên, trận pháp yêu cầu khoáng thạch duy trì vận chuyển, phòng ngự hiệu quả cùng đầu nhập khoáng thạch có quan hệ trực tiếp, chế tác đồ ăn pháp trận đồng dạng yêu cầu khoáng thạch, cứ như vậy, khoáng thạch liền thành nhất quan trọng tài nguyên, yêu cầu người chơi tự hành tìm kiếm.</p>
+<p>“Biến dị thú triều.”</p>
+<p>Tần Lục ngón tay điểm chỉ vào mặt tiền cửa hàng chiêu bài.</p>
+<p>“Xem, nơi này còn có biến dị thú.”</p>
+<p>Ngẫm lại cũng là, cái này phó bản gọi là đói khát phế thổ. Phế thổ bối cảnh đại đa số là ở hạch ô nhiễm nổ hạt nhân sau, tạo thành động thực vật biến dị thực bình thường.</p>
+<p>Bất quá trừ bỏ phố mỹ thực, thành phố này thật đúng là nhìn không ra là phế thổ, nơi chốn cao ốc building, bảo dưỡng giữ gìn thập phần tỉ mỉ.</p>
+<p>Ở như vậy địa phương, ngược lại là rách nát phố mỹ thực phá lệ đột ngột, cùng đối diện nó kia tôn thật lớn ống khói giống nhau, cùng thành thị phong cách không hợp nhau.</p>
+<p>Tần Lục cuối cùng tuyển một gian bình thường nhất quán ăn, thiêu khí thiên nhiên vại cái loại này, thắng ở có nguyên liệu nấu ăn giữ tươi thêm thành.</p>
+<p>Sau bếp một cái thật lớn tủ lạnh, chỉ cần đem đồ vật bỏ vào đi, mặc kệ bao lâu đều có thể bảo trì phía trước trạng thái, dung lượng cùng thập phần kinh người.</p>
+<p>Tần Tiểu Lộc đối này thực vừa lòng, đang muốn cùng tiểu đồng bọn nghiên cứu một chút kế tiếp hành động, vừa quay đầu lại liền nhìn đến Hi Tiểu Nhận đang ở trên tường vẽ bùa văn.</p>
+<p>“Đây là cái gì?”</p>
+<p>Hắn tò mò hỏi.</p>
+<p>Hi Tiểu Nhận gia cửa gỗ thượng cũng có cùng loại đồ án, nhưng so trước mắt cái này phức tạp quá nhiều, diện tích cũng càng thật lớn. Muốn thật sự đánh giá, kia cái này liền có điểm như là giản bút họa.</p>
+<p>“Phòng ngự thuật văn.”</p>
+<p>Nói chuyện thời điểm, Hi Nhận tay cũng không có dừng lại, một bút hoàn thành toàn bộ đồ án.</p>
+<p>Hắn tả đồng trung vòng sáng lập loè, trên tường đồ án cũng tùy cơ sáng lên, đạm kim sắc hoa văn phảng phất bị rót vào sinh mệnh, bắt đầu chậm rãi lưu động.</p>
+<p>“Đơn giản nhất phòng ngự thuật, lực lượng của ta có thể duy trì……”</p>
+<p>Hi Nhận còn chưa nói xong, phố mỹ thực trên không bỗng nhiên truyền đến một trận tiếng ca.</p>
+<p>Là ngây thơ đáng yêu giọng trẻ con hợp xướng, chợt xa chợt gần, quanh quẩn ở rách nát trên đường phố có nói không nên lời quái dị.</p>
+<p>Lại lắng nghe bên trong ca từ, quả thực lệnh người sởn tóc gáy.</p>
+<p>—— đem ba cái đầu chim nhỏ,</p>
+<p>Bỏ vào ngàn tầng phái nướng.</p>
+<p>Bánh kem tầng tầng lột ra,</p>
+<p>Mỡ vàng kẹp hồng thịt;</p>
+<p>Trường điều cuốn cuốn mềm dính dính,</p>
+<p>Đem màu xanh lục cốc có chân dài chứa đầy.</p>
+<p>Nhân ngư huyết ngưng tụ thành chén lớn đông lạnh,</p>
+<p>Trong thành lão gia một đêm mộng đẹp.</p>
+<p>Một viên hai viên sáng lấp lánh,</p>
+<p>Tiểu hỏa chiên thành bánh ngọt bánh.</p>
+<p>Đại khối chân thịt ba phần thục,</p>
+<p>Gõ ra cốt tủy ép thành du.</p>
+<p>Phế thổ thành bảy ngày tế điển,</p>
+<p>Thực đơn mỗi người đều thích.</p>
+<p>Chính là thành chủ thích ăn nào một đạo,</p>
+<p>Ngươi đoán xem, ngươi đoán xem,</p>
+<p>Đoán không được liền phải tiến lò luyện!</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong20.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong22.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "ta-dua-pho-ban-lam-xay-dung-ta-co-mot-toa-mo-khoi-dao";
+const NOVEL_TITLE = "Ta dựa phó bản làm xây dựng / Ta có một tòa mô khối đảo";
+const CHAPTER_TITLE = "Chương 21 module đảo";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chương 204 SSR nhiệm vụ</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        Ta dựa phó bản làm xây dựng / Ta có một tòa mô khối đảo
+      </h1>
+      <div class="novel-meta">
+        <span>Chương 204 SSR nhiệm vụ</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong203.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong205.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>—— Tần Tiểu Lộc Cho nên ngươi có thể tự do hành động?</p>
+<p>——?? Đương nhiên, chỉ cần không rời đi phòng này, không phát ra âm thanh, liền sẽ không bị chúng nó phát hiện.</p>
+<p>—— Tần Tiểu Lộc Ngươi cảm thấy loại này lấy máu liệu pháp chỗ hữu dụng sao?</p>
+<p>——?? Có, ít nhất sẽ làm ta thoải mái một ít, bằng không ta huyết sẽ phá tan thân thể, rất đau.</p>
+<p>—— Tần Tiểu Lộc Lấy máu liền không đau sao?</p>
+<p>——?? Cũng đau, cái ống muốn chui vào miệng vết thương đem huyết hút ra tới, miệng vết thương vẫn luôn không thể khép lại.</p>
+<p>—— Tần Tiểu Lộc Kia loại này trị liệu phương pháp cùng chính mình bạo mạch máu có cái gì khác nhau đâu? Dù sao đều là muốn mất máu, nếu không cắm cái ống miệng vết thương có phải hay không còn có thể khép lại một chút?</p>
+<p>——?? ……</p>
+<p>——?? Ngươi nói rất đúng, giống như đích xác không có gì ý nghĩa đâu.</p>
+<p>——?? Khả năng ta tồn tại chính là không có ý nghĩa. Bác sĩ nói ta sinh quái bệnh, yêu cầu vẫn luôn đãi ở chỗ này trị liệu, một khi rời đi liền sẽ ch·ế·t. Chính là ta cảm thấy ch·ế·t cũng không có gì, tồn tại cũng bất quá là bị vây ở chỗ này, sớm muộn gì sẽ giống bên ngoài những cái đó người bệnh giống nhau tan rã.</p>
+<p>Tần Lục nhìn phía gian ngoài những cái đó thật lớn pha lê vại.</p>
+<p>—— Tần Tiểu Lộc Ngươi nói bên ngoài những cái đó cũng là người bệnh?</p>
+<p>——?? Đúng vậy, mọi người đều là người bệnh.</p>
+<p>——?? Bất quá hiện tại còn có thể nhìn đến đều là gần nhất đưa tới, phía trước tiến vào người đều đã ch·ế·t mất, bọn họ thân thể biến mất lúc sau sẽ có mặt khác người bệnh đưa vào tới, thay đổi rớt bọn họ phía trước giường ngủ tiếp tục trị liệu.</p>
+<p>—— Tần Tiểu Lộc Giường ngủ? Ngươi nói bên ngoài những cái đó pha lê vại?</p>
+<p>——?? Là nha, tuy rằng cùng ta giường không lớn giống nhau, nhưng là bởi vì mọi người đều sinh bất đồng bệnh, cho nên mới sẽ như vậy đi.</p>
+<p>Tần Lục ……</p>
+<p>—— Tần Lục Ngươi thật là như vậy cảm thấy sao?</p>
+<p>Lời nói nói tới đây, tiểu nam hài trầm mặc một hồi lâu, bỗng nhiên lại ngẩng đầu lên, trên mặt lộ ra một cái cổ quái tươi cười.</p>
+<p>——?? Không phải như vậy lại có thể như thế nào đâu?</p>
+<p>——?? Ngươi muốn lưu lại bồi ta sao?</p>
+<p>Hắn nói lời này thời điểm, màu đỏ đôi mắt lượng đến dọa người, trên mặt màu xanh lơ ấn ký ẩn ẩn đột ra làn da mặt ngoài, liền như ác linh giống nhau đáng sợ. Cùng lúc đó, nguyên bản cắm ở nam hài trên người ống dẫn cũng như là có sinh mệnh giống nhau bắt đầu vặn vẹo, như là chiếm cứ ở một chỗ rắn độc, giương nanh múa vuốt mà hướng tới Tần Lục đánh úp lại.</p>
+<p>——54188 hào Má ơi! Quỷ a!</p>
+<p>Cẩu tám đều phải dọa nước tiểu, treo ở tuyến thượng run bần bật.</p>
+<p>——54188 hào Chúng ta đây là đụng phải BOSS, ngươi xem hắn câu kia kinh điển phim kinh dị lời kịch đều niệm ra tới, a chạy mau a!</p>
+<p>Nó càng là như vậy, tiểu nam hài cười đến liền càng thêm cổ quái, hắn thậm chí còn lộ ra nhòn nhọn răng nanh, đôi tay trước duỗi, trên người ống dẫn tấc tấc nhiễm huyết, nhòn nhọn kim tiêm nhắm ngay Tần Lục phương hướng vận sức chờ phát động, tùy thời đều sẽ phát động công kích.</p>
+<p>Tần Lục không phản ứng cẩu tám quỷ rống quỷ kêu.</p>
+<p>Hắn đi lên trước, tránh đi vũ thành chong chóng lớn tuyến ống, sau đó ở tiểu nam hài kinh ngạc trong ánh mắt, trực tiếp duỗi tay nhéo lỗ tai hắn.</p>
+<p>—— Tần Tiểu Lộc Chơi cái gì không hảo chơi truyền dịch quản! Xài chung kim tiêm cực dễ giao nhau cảm nhiễm, ngươi như thế nào một chút thường thức đều không có a!</p>
+<p>Tiểu nam hài lỗ tai bị nhéo trụ thời điểm đều cứng đờ.</p>
+<p>Hắn cả người ngốc ngốc nhìn Tần Lục, hoàn toàn không thể tin được thế nhưng thực sự có người có thể chạm vào chính mình. Thẳng đến cảm nhận được trên lỗ tai đau đớn, hắn mới đột nhiên lấy lại tinh thần, trong lòng lệ khí tiêu tán, thay thế chính là tràn đầy ủy khuất.</p>
+<p>——?? Đau, đau a, ngươi buông ta ra lỗ tai!</p>
+<p>—— Tần Tiểu Lộc Ngươi cũng biết đau a! Ta còn tưởng rằng ngươi không để bụng đâu, trên người cắm như vậy nhiều cái ống, hảo chơi sao?</p>
+<p>Đỏ mắt tiểu hài tử thực ủy khuất, từ hắn lại ý thức bắt đầu không ai dám cùng hắn như vậy nói chuyện, ngay cả những cái đó bác sĩ cũng không dám, càng đừng nói nắm hắn lỗ tai.</p>
+<p>Hắn tưởng phát hỏa, nhưng tâm lý lại mềm như bông, chỉ cảm thấy trước mắt cái này tiểu ca ca tuy rằng hung nhưng là đặc biệt đẹp, nói chuyện thanh âm cũng dễ nghe, liền tính là mắng hắn cũng không nghĩ công kích hắn.</p>
+<p>Rốt cuộc, đây là cái thứ nhất có thể chân chính chạm vào người của hắn.</p>
+<p>——?? Đừng nắm ta lỗ tai, ta không chơi còn không được sao?</p>
+<p>Cẩu tám tại tuyến thượng đều xem choáng váng.</p>
+<p>Tiểu Gian phi không lỗ là họa quốc yêu phi, chẳng những có thể đem đại lão lừa dối đến thần hồn điên đảo, hiện tại vào phó bản liền cái tiểu BOSS quỷ quái cũng không buông tha, thật là nhạn quá rút mao, cả năm linh thông ăn a!</p>
+<p>Nhìn tiểu hài tử há hốc mồm, nói chuyện đều mềm mụp không tự tin, vừa thấy chính là bị Tiểu Gian phi ăn định tiết tấu. Tiểu Gian phi thu phục BOSS, bọn họ ở cái này chữa bệnh khu liền ổn, phỏng chừng mặt sau cũng sẽ không gặp được cái gì nguy hiểm. Bất quá làm như vậy tuy rằng có thể tạm thời thoát ly nguy cơ, nhưng nguy hiểm cũng không phải không có. Nếu là Hi đại lão biết Tiểu Gian phi ở dã phó bản hái hoa ngắt cỏ, vạn nhất ghen tuông quá độ, kia hắn bát gia chẳng phải là muốn đi theo ăn dưa lạc?!</p>
+<p>Cẩu tám trằn trọc, đã hy vọng Tiểu Gian phi hảo hảo mê hoặc một chút BOSS, lại sợ bị Hi đại lão truy cứu giám thị không nghiêm trách nhiệm, số hiệu cái này thấp thỏm liền không cần phải nói.</p>
+<p>Nó do dự hồi lâu, đang muốn uyển chuyển mà nhắc nhở một chút Tiểu Gian phi, lại bỗng nhiên phát hiện kênh lan không biết khi nào khôi phục, tư tần còn sáng lên tin tức nhắc nhở.</p>
+<p>—— Tần Tiểu Lộc ( tư tần ) Đứa nhỏ này có thể là Tiểu Nhận.</p>
+<p>——54188 hào ( tư tần ) ??!</p>
+<p>—— Tần Tiểu Lộc ( tư tần ) Tuy rằng còn không thể xác định, nhưng ta có loại quen thuộc cảm giác. Liền tính không phải hắn, cũng là cùng hắn tương quan hoặc là tộc nhân của hắn, chúng ta phải nghĩ biện pháp đem hắn mang đi ra ngoài.</p>
+<p>——54188 hào ( tư tần ) !!!</p>
+<p>—— Tần Tiểu Lộc ( tư tần ) Ngươi kinh ngạc cái gì, này không phải thực rõ ràng sự sao. Liền tính đứa nhỏ này là khu vực BOSS, kia hắn cũng là cái bị lợi dụng người bị hại. Ngươi không phát hiện trên người hắn này đó cái ống đều ở hút máu, hắn huyết bị truyền tống đến không biết địa phương nào, tẩm bổ thế giới này chân chính chủ nhân, hắn bất quá liền cùng bên ngoài những cái đó pha lê vại người giống nhau, là coi như nào đó tồn tại chất dinh dưỡng mà thôi a.</p>
+<p>——54188 hào ( tư tần )!!!!</p>
+<p>Cẩu tám nào nhìn ra tới này rất nhiều, nó tuy rằng là vạn giới hệ thống trí năng, nhưng phụ trách cũng bất quá là cùng người chơi nối tiếp công tác, chân chính phó bản nó căn bản không thể tiến vào, càng đừng nói ở sinh tử tràng bối cảnh trung phát hiện khả năng manh mối cùng nhắc nhở.</p>
+<p>——54188 hào ( tư tần ) Kia…… Chúng ta đây như thế nào đem hắn mang đi ra ngoài.</p>
+<p>—— Tần Tiểu Lộc ( Công Tần ) Tiểu bằng hữu, ngươi cùng chúng ta cùng nhau đi được không?</p>
+<p>——?? Hảo…… Hảo đi.</p>
+<p>——54188 hào ( tư tần ) ……!</p>
+<p>——?? Phản…… Dù sao chữa bệnh cũng thực nhàm chán, trước nói hảo, các ngươi đi địa phương tốt nhất thú vị một chút, bằng không ta liền giết các ngươi.</p>
+<p>Hắn lời nói phóng đến hung tợn, thân thể nhưng thật ra thập phần thành thật, lập tức nhổ trên người cái ống từ trên giường nhảy xuống tới, còn cố tình sửa sang lại một chút tràn đầy huyết ô quần áo bệnh nhân.</p>
+<p>——?? Đi…… Đi thôi!</p>
+<p>——54188 hào ( tư tần ) ……!!</p>
+<p>Vì thế cẩu tám liền trơ mắt mà nhìn Tiểu Gian phi đem tiểu BOSS bắt cóc. Đỏ mắt tiểu hài tử nắm Tiểu Gian phi tay, vừa đi còn một bên cùng hắn nói chuyện phiếm.</p>
+<p>——?? Ta đi rồi những cái đó bác sĩ sẽ phát hiện, bọn họ sẽ đuổi giết ngươi, ngươi không sợ sao?</p>
+<p>—— Tần Tiểu Lộc Không sợ, chúng ta chỉ cần rời đi cái này khu vực, bọn họ đều đuổi không kịp tới.</p>
+<p>——?? Chúng ta đây muốn đi đâu a?</p>
+<p>—— Tần Tiểu Lộc Trước chúng ta đi tìm một cái bằng hữu, hắn cùng ta cùng nhau bị đưa đến phòng giải phẫu, ngươi biết hắn ở đâu sao?</p>
+<p>——?? Hừ, ngươi còn có khác bằng hữu sao?</p>
+<p>——?? Chúng ta hai cái cùng nhau đi, người nhiều thực phiền toái.</p>
+<p>——?? Ta cái gì cũng không biết, ta chỉ là một cái bình thường người bệnh, liền phòng bệnh đều không thể rời đi, ta như thế nào sẽ biết ngươi bằng hữu sự.</p>
+<p>——?? Phản…… Dù sao hôm nay nhất hào cùng số 5 phòng đều ồn ào đến thực, phiền đã ch·ế·t.</p>
+<p>——54188 hào ( tư tần ) ……!</p>
+<p>Vì thế Tần Lục thuận lợi mà ở năm hào phòng phẫu thuật tìm được rồi Bối Bối La. Xui xẻo cá người bị nhốt ở phẫu thuật trên đài giống một cái chờ đợi nóng bức cá mặn khô, chính anh anh anh khóc thút thít trung.</p>
+<p>Nhìn thấy Tần Lục, hắn cặp kia mắt cá ch·ế·t tức khắc sáng.</p>
+<p>Bối Bối La “Lộc! Hảo huynh đệ! Ngươi là tới cứu ta sao?!”</p>
+<p>Bối Bối La “Anh anh anh anh anh anh, ta quá cảm động! Lần này ta rốt cuộc không có bị ném xuống ta rốt cuộc không cần dừng lại ở cái này đáng sợ tiết điểm ngươi cũng không biết ta có bao nhiêu sợ hãi cảm ơn ngươi lộc lộc cảm ơn ngươi còn nhớ rõ mang lên ta!”</p>
+<p>Mãi cho đến bị phóng hạ bàn mổ, Bối Bối La còn ở nói thầm ngữ tốc mau đến ai cũng nghe không hiểu nói. Hắn nhưng thật ra muốn duỗi tay cùng Tần Lục ôm, còn không tới gần đã bị một cổ lực đạo đẩy ra, lảo đảo vài bước thiếu chút nữa một mông ngồi dưới đất.</p>
+<p>“Sao…… Làm sao vậy……”</p>
+<p>Bối Bối La cá mặn ủy khuất.</p>
+<p>“Ta chỉ là muốn biểu đạt một chút cảm kích, ngươi không thích tứ chi tiếp xúc liền thôi……”</p>
+<p>Tần Lục cũng không hảo giải thích không phải chính mình đẩy, bởi vì hắn phát hiện Bối Bối La giống như nhìn không tới đỏ mắt tiểu hài tử tồn tại. Nghĩ vậy con cá lá gan cũng không có như vậy đại, Tần Lục liền quyết định chính mình gánh hạ này khẩu hắc oa, miễn cho lại đem cá người sợ tới mức loạn nhắc mãi.</p>
+<p>Tần Lục “Xin lỗi, ta có xã giao sợ hãi chứng, ngươi đến gần rồi ta sẽ khẩn trương.”</p>
+<p>Bối Bối La “Úc, hiểu biết hiểu biết, bản năng phản ứng sao!”</p>
+<p>Bối Bối La “Kỳ thật ta cũng có bản năng phản ứng, ta một sợ hãi liền sẽ để tâm vào chuyện vụn vặt lặp lại tuần hoàn trọng trí đều ở một cái tiết điểm sao sao sao gia càng sợ càng hồi phóng càng hồi phóng liền càng sợ hãi quả thực chính là cái tuần hoàn ác tính……”</p>
+<p>Hắn giống như lại lâm vào đến thế giới của chính mình trung, nhắc mãi ai cũng nghe không hiểu nói.</p>
+<p>——?? Hắn có bệnh đâu, ngươi cách hắn xa một chút nha.</p>
+<p>Đỏ mắt tiểu hài tử rầm rì mà cấp cá người mách lẻo.</p>
+<p>Tần Lục gật đầu.</p>
+<p>Hắn cũng phát hiện Bối Bối La trên người có bí mật, tựa hồ không giống như là cái người chơi bình thường. Bất quá cho tới bây giờ cá người cũng không có biểu hiện ra ác ý, hắn cũng tạm thời không nghĩ đi tìm tòi nghiên cứu đối phương nền tảng, thả trước phòng bị coi như bình thường đồng bạn, có thể đi bao lâu liền đi bao lâu.</p>
+<p>Tìm đủ nhân thủ, Tần Lục cũng không hề chậm trễ thời gian, lập tức mang theo cá người triều xuất khẩu đi.</p>
+<p>Bắt cóc BOSS không phải không có chỗ tốt. Từ đỏ mắt tiểu hài tử nhập đội về sau, nguyên bản một mảnh đen nhánh hành lang bắt đầu trở nên rõ ràng, chẳng những mỗi đạo môn có số nhà biểu hiện, ngay cả hành lang cuối cũng mơ hồ xuất hiện an toàn xuất khẩu đánh dấu, tầm mắt lại vô che đậy.</p>
+<p>Chỉ là cũng đều không phải là không có phiền toái.</p>
+<p>Bọn họ mỗi đi ngang qua một cánh cửa, bên trong cánh cửa liền sẽ vang lên cuồng táo gõ thanh. Có hỗn độn bước chân cùng bạo nộ gào rống, cạnh cửa thượng giải phẫu đèn lúc sáng lúc tối, tiêm lệ tiếng cảnh báo vang vọng hành lang.</p>
+<p>Tần Lục thấy được rõ ràng, quấn quanh trụ đại môn đúng là phía trước cắm ở tiểu hài tử trên người ống dẫn. Này đó ống dẫn thượng còn mang theo huyết, như sợi tóc giống nhau ninh thành vô số bế tắc, chặt chẽ ngăn trở trụ bên trong quái vật, vì bọn họ tranh thủ thoát đi thời gian.</p>
+<p>Bỗng dưng, một cây ống dẫn đứt gãy, có đỏ thắm máu phun ra, đem xi măng mặt đất bỏng cháy ra từng cái hố động.</p>
+<p>Ngay sau đó lại là một cây, bị phong tỏa trụ cửa phòng lần nữa kịch liệt lay động lên. Trong không khí độ ấm đột nhiên lên cao, rỉ sắt vị huyết vụ bắt đầu ở trong không khí lan tràn.</p>
+<p>Tiểu hài tử đôi mắt đột nhiên sắc bén, hắn đột nhiên lôi kéo Tần Lục tay, mang theo hắn bay nhanh mà hướng tới an toàn thông đạo chạy.</p>
+<p>——?? Đi mau, nó nhìn đến chúng ta!</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong203.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong205.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "ta-dua-pho-ban-lam-xay-dung-ta-co-mot-toa-mo-khoi-dao";
+const NOVEL_TITLE = "Ta dựa phó bản làm xây dựng / Ta có một tòa mô khối đảo";
+const CHAPTER_TITLE = "Chương 204 SSR nhiệm vụ";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

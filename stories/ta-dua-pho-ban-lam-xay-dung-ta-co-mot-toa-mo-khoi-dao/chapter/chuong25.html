@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chương 25 module đảo</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        Ta dựa phó bản làm xây dựng / Ta có một tòa mô khối đảo
+      </h1>
+      <div class="novel-meta">
+        <span>Chương 25 module đảo</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong24.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong26.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Tần Lục cảm thấy, phế thổ thành thật là tòa kỳ quái thành thị.</p>
+<p>Thành thị này trung tâm chính là đại lò luyện quảng trường, sở hữu phố lộ đều quay chung quanh ở đại lò luyện chung quanh, một vòng một vòng hướng ra phía ngoài khuếch tán, giống như hướng ra phía ngoài kéo dài mao tế mạch máu giống nhau.</p>
+<p>Nơi này kiến trúc lại cao lại mật, khoảng thời gian không đủ 10 mét, toàn bộ ngoại tầng bị thật dày bê tông xi măng bao bọc lấy, toàn lâu nhìn không tới một gian cửa sổ.</p>
+<p>Đúng rồi, đây là phế thổ phong cách.</p>
+<p>Tận thế bối cảnh, phòng phóng xạ phòng ô nhiễm phòng biến dị mới là quan trọng nhất, lấy ánh sáng cùng thoải mái độ cũng không quan trọng.</p>
+<p>Chỉ là này đó phòng ở nhìn thực sự làm người áp lực.</p>
+<p>Như là mộ bia, lại giống vô số đứng ở bàn tròn biên ( đại lò luyện ) chờ thượng đồ ăn người khổng lồ, như hổ rình mồi mà nhìn chằm chằm phố mỹ thực phương hướng.</p>
+<p>“Ta tổng cảm thấy có cái gì đang xem ta.”</p>
+<p>Tần Lục đè thấp thanh âm đối Hi Nhận nói.</p>
+<p>Hi Nhận ngẩng đầu, u ám sắc điệu sương chiều trung, thành thị tổng như là bao phủ một tầng sương mù, che lấp những cái đó giấu ở chỗ tối sinh vật.</p>
+<p>“Là quạ đen.”</p>
+<p>Hắn dừng một chút, cảm thấy chính mình miêu tả không chuẩn xác, liền lại bổ sung một câu.</p>
+<p>“Trường năm con đôi mắt quạ đen, trong miệng đều là màu vàng hàm răng, chúng nó ở những cái đó phòng ở trên nóc nhà.”</p>
+<p>Tần Lục theo hắn tầm mắt xem qua đi, lại chỉ có thể nhìn đến cao ốc mơ hồ bóng dáng.</p>
+<p>Hắn não bổ một chút Hi Nhận nói, cảm giác bị cái kia trường hợp ghê tởm tới rồi, vội vàng kéo người bước nhanh rời đi.</p>
+<p>Một khi đi ra hẻm nhỏ, cái loại này âm trầm nhìn chăm chú cảm liền biến mất, thuyết minh biến dị sinh vật có hoạt động phạm vi hạn chế.</p>
+<p>Tần Lục nghĩ nghĩ, ở notebook thượng bản đồ làm đánh dấu. Đại lò luyện quảng trường Tây Bắc giác 11 giờ chung phương hướng đệ một, hai, ba khu phố, nơi này là năm mắt quạ đen địa bàn, chiến đấu khó khăn không biết.</p>
+<p>Làm xong chuyện này, bản đồ thăm dò giá trị bỗng nhiên đẩy mạnh một đoạn ngắn, một cái tân nhãn trang xuất hiện ở Tần Lục giao diện thượng.</p>
+<p>—— bản đồ mở ra khen thưởng ( 7 100 ).</p>
+<p>Khen thưởng thuyết minh Vì cổ vũ người chơi thăm dò thế giới, D khu trở lên phó bản đem bản đồ mở ra độ nạp vào đánh giá tiêu chuẩn. Căn cứ DGGJ99348 hào hợp đồng, làm công ký chủ vô pháp đạt được điểm số khen thưởng, nhưng có thể ở tích cực thăm dò bản đồ trong quá trình tích góp thăm dò giá trị, dùng để đổi module mảnh nhỏ độ.</p>
+<p>Hệ thống chỉ cung cấp phù hợp ký chủ vị diện kỹ thuật tiêu chuẩn module mảnh nhỏ, kích cỡ cập trải khó khăn đem ảnh hưởng đổi sở cần bản đồ thăm dò giá trị. Nên số liệu cùng bình thường module giải khóa tiến độ tách ra tính toán, kỳ hạn hết hạn đến ký chủ đệ trình nhiệm vụ, thành công đổi mảnh nhỏ module không cần rút ra, nhưng trực tiếp phóng thích đến ký chủ vị diện.</p>
+<p>Trực tiếp phóng thích? Không cần rút thăm trúng thưởng?</p>
+<p>Tần Lục chép một chút miệng ba.</p>
+<p>Kia không phải tương đương làm khoán bao liêu còn không cần tiền công trình đội sao!</p>
+<p>Hắn click mở nhãn trang, phát hiện bên trong là một cái thật dài danh sách.</p>
+<p>Bài thủy, mạch điện, bài ô xử lý, tân phong hệ thống, cung ấm, quốc lộ, san bằng địa hình……</p>
+<p>Sở hữu nhất cơ sở lắp ráp, các loại kích cỡ cùng tiêu chuẩn, xây dựng yêu cầu mỗi một loại xử lý, cái này danh sách cơ hồ tất cả đều bao dung. Tuy rằng cũng không có gì kinh thế hãi tục kỹ thuật, bất quá nếu là hảo hảo kinh doanh, đua một tòa biệt thự rất có hy vọng.</p>
+<p>Ha.</p>
+<p>Tần Tiểu Lộc vui vẻ.</p>
+<p>Có này ngoạn ý, hắn cũng có thể ở Bản Lật đảo thượng tích cóp phòng ở lạp!</p>
+<p>Đương nhiên, việc cấp bách vẫn là cơ sở xây dựng.</p>
+<p>Trên đảo không có điện, không có nước máy, không có bài ô cùng rác rưởi xử lý, này đó đều là ắt không thể thiếu lắp ráp.</p>
+<p>Hắn đang lo mới vừa vào tay phong có thể —— năng lượng mặt trời phát điện thiết bị không có biện pháp nhập hộ đâu, nếu có thể đổi một cái mạch điện ra tới, hắn giản dị phong —— quang điện tràng cũng có thể khởi động máy vận hành.</p>
+<p>Hắn lập tức cùng Hi Tiểu Nhận chia sẻ tin tức.</p>
+<p>Hi Nhận cũng không giống như để ý.</p>
+<p>Hắn nhìn quanh bốn phía, tầm mắt tỏa định ở mỗ một chỗ, bỗng nhiên duỗi tay đem Tần Lục kéo vào một chỗ hẻm tối.</p>
+<p>—— hư ——</p>
+<p>Hi Nhận làm cái im tiếng thủ thế, liền tại hạ một khắc, Tần Lục nhìn đến một đám dực long giống nhau sinh vật, bay nhanh mà xuyên qua quá bê tông cốt thép rừng rậm.</p>
+<p>Này đó “Dực long” thể trường 3 mét, phần cổ như xà giống nhau chi nhánh ra ba cái đầu, nhòn nhọn điểu mõm chừng 1 mét trường, đỏ mắt sáng quắc, nhìn thập phần hung ác.</p>
+<p>Tần Lục ám hút một ngụm khí lạnh.</p>
+<p>Hắn nhớ tới phía trước nghe được đồng dao, câu đầu tiên chính là muốn nướng tam đầu điểu ngàn tầng phái.</p>
+<p>Nếu đồng dao nói “Chim nhỏ” muốn thật là loại này “Dực long”, kia đã có thể quá kích thích lạp!</p>
+<p>Người địa cầu nào gặp qua loại này trường hợp, nhịn không được lùi lại một bước nhỏ, dưới chân dẫm tới rồi đá vụn.</p>
+<p>Thanh âm tuy rằng không lớn, nhưng tam đầu điểu thính lực lại cực kỳ nhạy bén. Phi ở mặt sau cùng một con đại điểu cảm thấy được động tĩnh, lập tức điều chỉnh phi hành độ cao cùng phương hướng, chuẩn xác mà hướng tới Tần Lục phương hướng đánh tới.</p>
+<p>Ca ——</p>
+<p>—— đương ——</p>
+<p>Đúng lúc vào lúc này, đại lò luyện mở ra chỉnh điểm báo giờ.</p>
+<p>Trầm thấp tiếng chuông quanh quẩn ở thành thị trên không, bao phủ tam đầu điểu cảnh báo, điểu đàn không hề cảm thấy, bay nhanh xuyên qua quảng trường 10 điểm phương hướng khu phố, không hề có phát hiện đội trung thiếu một con đồng bạn.</p>
+<p>Đương —— đương —— đương —— đương ——</p>
+<p>Tần Lục gắt gao mà che miệng lại, ngực kịch liệt phập phồng, phía sau lưng quần áo đều bị mồ hôi lạnh sũng nước.</p>
+<p>Liền ở khoảng cách hắn 10 mét xa địa phương, Tiểu Nhận chính dứt khoát lưu loát mà vặn gãy tam đầu điểu cổ.</p>
+<p>Vô số màu kim hồng liên lộ huyền phù ở sương chiều trung, hình thành một trương rậm rạp quang võng, chặt chẽ khóa chặt quái điểu mõm, cánh cùng móng vuốt.</p>
+<p>Vài phút trước còn cùng hung cực ác, muốn đi săn Tần Tiểu Lộc mãnh thú, hiện tại tựa như chỉ ốm yếu gà con, không hề tiếng động mất đi tính mạng.</p>
+<p>“Muốn cái gì?”</p>
+<p>Hi Nhận quay đầu, hắn một con mắt chuyển động kim sắc vòng sáng, sau lưng có vô số màu kim hồng quang liên, có sinh mệnh giống nhau mà phập phồng phiêu động.</p>
+<p>Tần Lục nuốt một ngụm nước miếng, bỗng nhiên cảm thấy trước mắt Tiểu Nhận hảo có cảm giác áp bách.</p>
+<p>Ở hoang vắng trống vắng phế thổ bối cảnh hạ, Hi Nhận tựa như giáng xuống phán quyết thần chi, vẻ mặt lạnh nhạt mà tuyên cáo mạt thế buông xuống.</p>
+<p>“Muốn…… Muốn mệnh…… Không phải!”</p>
+<p>Tần Tiểu Lộc liều mạng hoảng đầu.</p>
+<p>“Muốn…… Muốn muốn hai mặt phấn cùng du…… Không không, du có thể dùng điểu, muốn mặt……”</p>
+<p>Hắn lắp bắp, một câu lăn qua lộn lại nói không rõ, túng một so.</p>
+<p>Hi Nhận mặt vô biểu tình.</p>
+<p>Hắn nhấc tay trung vô đầu điểu thi, phía sau quang lộ dần dần tiêu tán, mắt trái cũng khôi phục bình thường màu đen.</p>
+<p>“Cái này, tổng không thể đều mang đi, quá thấy được.”</p>
+<p>A?</p>
+<p>Tần Lục ngẩn ra, lúc này mới phản ứng lại đây, nguyên lai hắn nói được là tam đầu điểu.</p>
+<p>Cũng là, này điểu phô mở ra mấy mét vuông diện tích, liền như vậy kéo trở về quả thực rêu rao, vẫn là đến trước tiên xử lý một chút.</p>
+<p>Hắn mặt đỏ hồng, yên lặng mà lấy ra từ cửa hàng thuận sừng trâu đao.</p>
+<p>Tuy rằng nhìn không chớp mắt, nhưng này đao cấp quái điểu phân 1 thi rồi lại lợi lại mau, thực mau liền đem dầu trơn cùng thịt cạo ra tới.</p>
+<p>Hữu dụng bộ phận dùng cánh màng bao hảo, vô dụng trực tiếp ném vào hẻm nhỏ, 3 mét lớn lên đại điểu cũng liền ra mười cân mấy cân thịt, xách ở trong tay không lớn một bao, vì thế tiết kiệm Tần Lục lại nhặt mấy cây ống cốt.</p>
+<p>“Có thể ngao canh, dùng điểu cốt canh cùng da mặt, thịt không đủ cũng không sợ.”</p>
+<p>Hắn xấu hổ mà nhắc mãi.</p>
+<p>Hi Nhận nhìn hắn một cái.</p>
+<p>“Không đủ có thể lại trảo, chúng nó còn sẽ trở về, trảo chuẩn thời cơ là được.”</p>
+<p>Nói, hắn liền đi ra hẻm nhỏ.</p>
+<p>Tần Lục tổng cảm thấy hắn lời nói có ẩn ý, vội vàng đuổi kịp.</p>
+<p>“Ngươi là nói, này đó điểu là có cố định lộ tuyến?”</p>
+<p>“Đúng vậy.”</p>
+<p>Hi Nhận gật gật đầu.</p>
+<p>“Hai chân xà ở 9 giờ rời đi, tam đầu điểu 10 điểm sẽ đi ngang qua quảng trường mười khu hướng đông, phía trước mười một khu, chỉ cần rời đi quạ đen liền sẽ không đuổi theo.”</p>
+<p>“Ở thành thị này, hết thảy đều là có quy luật.”</p>
+<p>Nói tới đây, Hi Nhận dừng một chút, ánh mắt đầu hướng chiều hôm tối tăm không trung.</p>
+<p>“Không tin, chúng ta có thể hồi mười một khu.”</p>
+<p>Tần Lục trong lòng vừa động, theo hắn nói tiếp tục phỏng đoán.</p>
+<p>“Nếu tiếp theo cái chỉnh điểm gõ chung, tam đầu điểu đàn bay qua mười một khu, vậy thuyết minh chúng nó là dựa theo kim đồng hồ vị trí di động, mỗi quá một giờ đổi một cái khu phố. Tới rồi hôm nay buổi tối sáu giờ đồng hồ, tam đầu điểu sẽ xuất hiện ở sáu giờ đồng hồ vị, nơi đó vừa lúc là phố mỹ thực, cấp người chơi đưa đi yêu cầu nguyên liệu nấu ăn.”</p>
+<p>Hắn lập tức gọi ra notebook, trên bản đồ nhãn trang thượng đánh dấu tam đầu điểu phi hành lộ tuyến.</p>
+<p>Không cần đi mười một khu nghiệm chứng kết quả, thăm dò điều đã cấp ra đáp án, lúc này đây Tần Lục đạt được 10 điểm thăm dò điểm, so với phía trước giải khóa quạ đen khu thời điểm ước chừng nhiều bốn lần!</p>
+<p>Hiện tại hắn có được 12 giờ bản đồ thăm dò điểm, đã có thể đổi một cái một 1.2 mễ bình thường gia dụng mạch điện ( áp đao chốt mở, rò điện bảo hộ, bảo hiểm thiết bị cập điện năng biểu thỉnh tự hành phối trí )!</p>
+<p>“Quả nhiên là như thế này!”</p>
+<p>Tần Tiểu Lộc chụp cằm chưởng.</p>
+<p>“Phó bản sẽ không ra vô giải đề, liền tính người chơi không dám ra phố mỹ thực, tới rồi 6 giờ nguyên liệu nấu ăn cũng sẽ đưa tới cửa.”</p>
+<p>“A.”</p>
+<p>Đi ở phía trước Hi Tiểu Nhận khẽ cười một tiếng, đầu đều lười đến hồi.</p>
+<p>“Xác định là nguyên liệu nấu ăn đưa tới cửa?”</p>
+<p>“Hai chân xà cùng tam đầu điểu, ngươi cảm thấy cái nào càng dễ dàng đối phó?”</p>
+<p>Hắn như vậy hỏi, Tần Tiểu Lộc không nói.</p>
+<p>Cái nào dễ dàng? Kia tự nhiên là sẽ không bò cao hai chân xà.</p>
+<p>Chỉ cần bò lên trên nóc nhà là có thể cẩu đến tánh mạng, nếu là đổi thành che trời lấp đất “Dực long” đàn, vậy chỉ có thể tránh ở trong tiệm không ra đi.</p>
+<p>Nhưng mở màn không đến một giờ, đã có cường tráng người chơi ch·ế·t ở xà nha hạ, lại không có một người người chơi ra tay. Tam đầu điểu ứng đối khó khăn càng cao, đối người chơi lực sát thương cũng sẽ lớn hơn nữa.</p>
+<p>Kỳ thật sát xà thật sự không khó, chỉ cần trên cao nhìn xuống bắn ch·ế·t, bầy rắn tới rồi thời gian tự nhiên sẽ rời đi, đến lúc đó lại đi xuống nhặt thi liền hảo.</p>
+<p>Tần Lục cân nhắc, trở về lúc sau phải nghĩ biện pháp tìm chút sắc bén dao nĩa, vi hậu thiên nguyên liệu nấu ăn làm chuẩn bị.</p>
+<p>Hai người tiếp tục bên đường hướng mười khu hướng tây bắc đi, xuyên qua cao lầu dày đặc khu phố, ngoài ý muốn phát hiện một mảnh đồng ruộng.</p>
+<p>Nơi này đã tới gần thành thị biên giới, cỏ hoang mạn bố đồng ruộng ngoại, là khói đặc cuồn cuộn màu đỏ sậm không trung.</p>
+<p>Đó là cái hoàn toàn ngăn cách sinh mệnh thế giới, hỗn loạn điện quang gió bão tùy thời cuốn lên cự thạch, gần vài phút lúc sau, cự thạch hóa thành cát sỏi, dừng ở mạo khói đặc miệng núi lửa, bị lôi cuốn ở dung nham trung phun lên bầu trời.</p>
+<p>Kia mới là chân chính tận thế cảnh tượng, so sánh với dưới, phế thổ thành thế nhưng có vài phần năm tháng tĩnh hảo hương vị.</p>
+<p>“Cái này địa phương, bị bảo vệ lại tới.”</p>
+<p>Hi Nhận đạm thanh nói.</p>
+<p>Hắn đầu ngón tay nhẹ điểm, một đạo như nước sóng gợn lộ giống nhau bích chướng liền xuất hiện ở Tần Lục trong tầm nhìn.</p>
+<p>Tần Lục mở to mắt, hắn là lần đầu tiên nhìn đến cảnh tượng như vậy, nửa trong suốt bích chướng thực cứng cỏi, ngăn trở phần ngoài thế giới vô khổng bất nhập xâm nhiễm, chặt chẽ bảo vệ cho phế thổ thành.</p>
+<p>Nhưng, bích chướng đã rất mỏng, lung lay sắp đổ, không biết còn có thể kiên trì bao lâu.</p>
+<p>Tựa hồ là nhìn ra hắn ý tưởng, Hi Nhận gật gật đầu.</p>
+<p>“Suy nghĩ của ngươi không sai, nơi này người đích xác cô phụ.”</p>
+<p>Đến tột cùng cô phụ cái gì hắn cũng chưa nói, chỉ làm Tần Lục đi ngoài ruộng tìm kiếm yêu cầu tiểu mạch.</p>
+<p>Này điền đã sớm hoang vu, 95% trên mặt đất thu hoạch đều là biến dị cỏ dại, trích sai rồi liền sẽ bị phun ra thảo nước ăn mòn.</p>
+<p>May mắn Tần Lục đánh quá thu mạch công, có thể ở một chúng cỏ dại trung chuẩn xác phân biệt ra hoang dại tiểu mạch, tuy rằng cũng tiêu phí không ít sức lực, nhưng cuối cùng hữu kinh vô hiểm, thành công mà làm tới rồi lúa mạch.</p>
+<p>Chờ gom đủ nguyên liệu nấu ăn, thời gian đã tới rồi buổi chiều bốn điểm.</p>
+<p>Ruộng lúa mạch kéo dài qua thứ 10, thứ 9 hai cái khu phố, ở thứ 8 khu bên ngoài trung vị chỗ bị màu đen đầm lầy cắn nuốt. Hai người đơn giản dọc theo đầm lầy đi, một đường thu gặt thăm dò điểm số. Đầm lầy khu bờ sông uốn lượn, liếc mắt một cái vọng không đến biên, bị vấy mỡ nhuộm dần bùn đất, như trướng phát cục bột giống nhau không ngừng bành trướng, trướng đến cực hạn sau “Bang” mà một tiếng tan vỡ, phóng xuất ra lăn ở du trong đất gay mũi khí thể.</p>
+<p>Ở tầng dầu hạ, có thể nhìn đến có thon dài sinh vật ở khắp nơi du kéo, tốc độ kỳ mau, số lượng không ít, nhưng lại cũng không lộ ra thổ tầng.</p>
+<p>“Kia sẽ không chính là nhân ngư đi……”</p>
+<p>Tần Lục đứng ở bên bờ, một bên trên bản đồ thượng điền lục một bên nhắc mãi.</p>
+<p>“Nhân ngư huyết ngưng tụ thành chén lớn đông lạnh, trong thành lão gia một đêm mộng đẹp. Tiểu Nhận ngươi nhớ rõ ở ngày thứ tư nhắc nhở ta, chúng ta đến xuyên qua bảy khu lại đây bắt người cá, tốt nhất lại làm điểm dùng ăn keo.”</p>
+<p>“Cũng không biết nhân ngư có hay không keo bong bóng cá, như vậy xú đầm lầy, trong thành lão gia quá trọng khẩu!”</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong24.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong26.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "ta-dua-pho-ban-lam-xay-dung-ta-co-mot-toa-mo-khoi-dao";
+const NOVEL_TITLE = "Ta dựa phó bản làm xây dựng / Ta có một tòa mô khối đảo";
+const CHAPTER_TITLE = "Chương 25 module đảo";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

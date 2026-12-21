@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chương 22 module đảo</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        Ta dựa phó bản làm xây dựng / Ta có một tòa mô khối đảo
+      </h1>
+      <div class="novel-meta">
+        <span>Chương 22 module đảo</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong21.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong23.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Đồng dao là tiểu hài tử xướng, đọc từng chữ hàm hồ, thanh âm khi đoạn khi tục, mang theo sàn sạt tạp âm, muốn thực dùng sức mới có thể nghe rõ ca trung xướng chính là cái gì.</p>
+<p>Tần Lục nghe được thực nghiêm túc, tuy rằng hắn không hiểu lắm ca từ những cái đó “Hồng thịt mỡ vàng” đều là cái gì, chính là thực rõ ràng, cái này đồng dao là ở nhắc nhở bọn họ phó bản manh mối.</p>
+<p>Nhớ kỹ, bên trong mỗi một câu ca từ.</p>
+<p>Tần Lục nhìn về phía Hi Nhận, hai người tầm mắt ở không trung tương ngộ, hắn không nói gì, nhưng hắn biết Tiểu Nhận minh bạch hắn ý tứ.</p>
+<p>Trên thực tế, phố mỹ thực thượng đại bộ phận người chơi đều là như thế này làm, tĩnh lặng trên đường phố chỉ có giọng trẻ con ở tiếng vọng, không khí lập tức khẩn trương lên.</p>
+<p>Chỉ trừ bỏ, Tần Lục cách vách kia gia cửa hàng.</p>
+<p>“Đừng nghe xong, thứ này cổ cổ quái quái.”</p>
+<p>Cao cái thanh niên duỗi tay bưng kín lỗ tai, này đây trung niên lão bản cùng sẹo mặt nam học theo.</p>
+<p>“Ta xem đều đang nghe…… Không nghe, không hảo đi?”</p>
+<p>Trung niên lão bản vẻ mặt chần chờ.</p>
+<p>“Này, này xướng còn không phải là thực đơn sao, làm chúng ta dựa theo mặt trên làm……”</p>
+<p>“Đừng choáng váng, ngươi làm không được.”</p>
+<p>Cao cái thanh niên cười nhạo một tiếng.</p>
+<p>“Ngươi biết nơi đó mặt xướng đều là cái gì tài liệu? Liền chúng ta ba người có thể thấu đến tề?”</p>
+<p>“Chương kế hoạch lớn, đại sư làm chúng ta ba cái cùng nhau độ kiếp, phía trước trả lại cho chỉ điểm, ngươi chẳng lẽ là đã quên đi?”</p>
+<p>Hắn nói như vậy, trung niên lão bản liên tục lắc đầu.</p>
+<p>“Quên không được quên không được, sao khả năng quên đâu? Ta đều bối hảo hảo.”</p>
+<p>“Ta chính là sợ……”</p>
+<p>“Ngươi sợ cái gì?”</p>
+<p>Một bên sẹo mặt nam thật mạnh tạp một chút cái bàn.</p>
+<p>“Ngươi nếu là không làm, nhân lúc còn sớm cút đi! Ngươi tin hay không ta nói một tiếng, có đến là người nghĩ tới tới, ngươi cho rằng ngươi là ai?!”</p>
+<p>Chương lão bản nào dám nói không làm, hắn cũng là thật vất vả mới cầu đại sư, tìm được này hai cái có thể cùng nhau tiến tràng đồng bạn, còn trông chờ dựa hai người độ kiếp đâu.</p>
+<p>“Không có, ta không cái kia ý tứ.”</p>
+<p>Hắn ngượng ngùng địa đạo.</p>
+<p>“Này ngoạn ý xướng đắc nhân tâm phiền, ta đầu óc ngốc ngốc, khó chịu.”</p>
+<p>“Đều kêu ngươi đừng nghe xong.”</p>
+<p>Cao cái thanh niên cười khẩy nói.</p>
+<p>“Có bảo quá đáp án không sao, một hai phải chính mình đáp đề, cũng nhìn xem chính mình có hay không cái kia đầu óc!”</p>
+<p>Chương lão bản không hé răng.</p>
+<p>Hắn hiện tại cũng bắt đầu hối hận không nghe hai người nói. Này ngoạn ý xướng đều là cái gì a, kỳ dị, nghe nhiều thật hiểu ý phiền!</p>
+<p>Ca dao xướng đến lần thứ hai, thanh thúy đồng âm dần dần vặn vẹo, trở nên sắc nhọn chói tai.</p>
+<p>Tuy là Tần Lục nỗ lực phân biệt, nhưng kia quá mức quỷ dị làn điệu giống cái dùi chói tai, căn bản vô pháp tập trung tinh thần.</p>
+<p>“Đừng nghe.”</p>
+<p>Hi Nhận bỗng nhiên vươn tay, bưng kín Tần Lục lỗ tai.</p>
+<p>Nói đến cũng kỳ quái, rõ ràng chỉ là hờ khép động tác, cổ quái đồng dao lại nháy mắt biến mất, Tần Lục thế giới nháy mắt khôi phục an tĩnh.</p>
+<p>Tần Tiểu Lộc quay đầu, phát hiện Tiểu Nhận giống như không chịu ảnh hưởng, thần sắc như cũ bình tĩnh thong dong.</p>
+<p>Ngoài cửa sổ, đã có người chơi vọt tới trên đường bạo nộ mà đá tường, còn có người trên mặt đất lăn lộn, nắm tóc tru lên, thần sắc thống khổ dữ tợn.</p>
+<p>Ca dao xướng ba lần mới biến mất, phố mỹ thực thượng một mảnh hỗn độn.</p>
+<p>Các người chơi mà ngã trên mặt đất, chật vật bất kham, nơi nơi đều là thống khổ □□ thanh.</p>
+<p>Trừ bỏ Tần Lục tổ cùng chương lão bản tổ, còn lại không người may mắn thoát khỏi.</p>
+<p>Tần Lục cảm thấy thực thần kỳ, rõ ràng chương lão bản tổ ba cái người chơi nhìn qua cũng không đặc biệt, thế nhưng còn có thể tại thanh âm công kích trung toàn thân mà lui, chẳng lẽ bọn họ trung có cao nhân?</p>
+<p>Hắn lôi kéo bên người người.</p>
+<p>“Tiểu Nhận, ngươi cảm thấy mấy người kia……”</p>
+<p>Hắn điểm chỉ một chút ba người tổ.</p>
+<p>“Có cùng ngươi giống nhau sao?”</p>
+<p>Nghe hắn như vậy hỏi, Hi Nhận nhìn hắn một cái, trong ánh mắt tràn ngập không chút nào che giấu khinh miệt.</p>
+<p>“Không có.”</p>
+<p>“Thế giới này, không ai nhưng cùng ta cũng luận.”</p>
+<p>“A, ta không phải cái kia ý tứ.”</p>
+<p>Cảm giác được Hi Tiểu Nhận trung nhị bệnh lại tái phát, Tần Tiểu Lộc vội vàng bổ cứu nói.</p>
+<p>“Ta là nói, có hay không không giống ta loại này phổ phổ thông thông? Bọn họ có thể hay không có này năng lực của hắn?”</p>
+<p>“Không có.”</p>
+<p>Hi Nhận không chút do dự.</p>
+<p>“Bọn họ cùng ngươi giống nhau, nhưng là……”</p>
+<p>“Nhưng là…… Cái gì?”</p>
+<p>Tần Tiểu Lộc dựng lên lỗ tai.</p>
+<p>“Không có gì.”</p>
+<p>Hi Nhận hiếm thấy do dự một chút, khẽ nhíu mày.</p>
+<p>“Hẳn là không có khả năng.”</p>
+<p>“Vừa rồi thanh âm, chân chính bắt đầu nhiễu loạn nhân tâm chính là lần thứ hai. Chỉ cần ở kia phía trước lấp kín lỗ tai, liền có thể bảo trì thanh tỉnh.”</p>
+<p>“Nhưng nếu nghe được lần thứ hai, giống ngươi như vậy vô năng người không có khả năng thoát khỏi, yêu cầu ngoại lực hỗ trợ.”</p>
+<p>“Lấy các ngươi lực lượng làm không được, cho nên khả năng những người đó vừa vặn tránh đi.”</p>
+<p>Nga, đúng không, kia thật là cảm ơn ngươi a.</p>
+<p>“Vô năng” Tần Tiểu Lộc mặc nói.</p>
+<p>Bất quá cái này trùng hợp, lại làm hắn bắt đầu trọng điểm chú ý lão bản tổ.</p>
+<p>Lão bản tổ tuyển mặt tiền cửa hàng liền ở bọn họ bên cạnh, cũng là gian không chớp mắt phòng ở, đã không có sản xuất thêm thành, cũng không có phòng ngự công năng, chỉ là ở mái hiên mặt sau treo mấy cái tổ ong, trước mắt còn nhìn không ra tác dụng.</p>
+<p>Nhưng này ba người, lại là đệ nhất tổ tới phố mỹ thực người chơi, bọn họ cơ hồ không có suy xét, trực tiếp liền tuyển định này chỗ ngồi với phố mỹ thực trung đoạn cửa hàng, tựa hồ còn lại phòng ở đều không vào trong mắt.</p>
+<p>Này liền có điểm kỳ quái.</p>
+<p>Tần Lục tầm mắt đảo qua cách vách ba người.</p>
+<p>Không chọn trước không chọn sau, tốc độ mau liền công năng tóm tắt đều không đọc, như thế chắc chắn mà lựa chọn, chẳng lẽ bọn họ nắm giữ cái gì tiểu đạo tin tức?</p>
+<p>Đang nghĩ ngợi tới, chỉ thấy cách đó không xa phố mỹ thực, một cái tế cao gầy thân ảnh bỗng nhiên xuất hiện ở trong tầm nhìn.</p>
+<p>Hắn ăn mặc màu đen áo bành tô, trên đầu mang cao cao mũ dạ, đi đường lắc qua lắc lại, như là căn không ngừng đong đưa cây gậy trúc.</p>
+<p>“Lên! Lên! Các ngươi này đó loại kém người, đều lên làm việc!”</p>
+<p>Cây gậy trúc nam giọng nói tiêm tế, trong thanh âm mang theo cát đá cọ xát, nghe làm người cả người không thoải mái.</p>
+<p>Hắn một bên kêu, một bên dùng gậy chống gõ trên mặt đất người chơi. Hắn xuống tay lực đạo vô cùng lớn, vài cái người chơi trốn tránh không kịp, bị hắn đập vào trên mặt, máu mũi trường lưu.</p>
+<p>“Ngươi!”</p>
+<p>Có người bạo nộ, đứng dậy muốn phản kích, lại bị cây gậy trúc nam thoải mái mà tránh thoát, một bàn tay liền đem hắn ấn ở trên mặt đất.</p>
+<p>“Hắc hắc, loại kém người vĩnh viễn không thể phản kháng công dân, đây chính là phế thổ thành quy tắc.”</p>
+<p>Cây gậy trúc nam trên mặt bốn con mắt kép xoay chuyển, lộ ra khẩu nứt hạ tràn đầy răng nanh.</p>
+<p>“Mỗi năm một lần hơi nước tế điển tới rồi, các ngươi này đó loại kém người đều cần mẫn điểm, đem mỗi ngày bữa tối chuẩn bị hảo.”</p>
+<p>“Nhớ kỹ, là mỗi · một · thiên! Thành chủ cho phép các ngươi này đó loại kém người ở phố mỹ thực khai trương, đây là các ngươi ti tiện trong cuộc đời nhất đáng giá kiêu ngạo sự, phải hảo hảo mà vì phế thổ thành tân sinh phụng hiến lực lượng.”</p>
+<p>Nói, hắn chợt thu hồi đè lại người chơi tay, từ trong lòng ngực sờ ra khăn tay xoa xoa.</p>
+<p>“A a, hảo dơ, này đó thúi hoắc loại kém người, trên người đều là phóng xạ vật.”</p>
+<p>“Vì cái gì năm nay phái ta tới làm này khổ sai sự, ta tỉ mỉ bảo dưỡng mặt đều bị xạ tuyến chiếu bị thương, ta phải đi về làm ba ngày chữa trị bảo dưỡng.”</p>
+<p>Nhắc mãi xong, cây gậy trúc nam phất phất tay trượng, vẻ mặt ghét bỏ nói.</p>
+<p>“Được rồi, đừng nói nhảm nữa, quy củ các ngươi đều biết đi?”</p>
+<p>“Chợ đêm mỗi ngày buổi tối 9 giờ muốn đúng giờ mở ra, phải cho công dân nhóm chuẩn bị hảo mỹ thực, công dân nhóm sẽ cho các ngươi đồ ăn chấm điểm, điểm sẽ ở đêm khuya 0 điểm ra lò, không đạt tiêu chuẩn muốn mạt vị đào thải.”</p>
+<p>“Ta hạ thịt khô ba · lai phổ nhiều · hạ thịt khô lai phổ nhiều lợi á · Gia Nạp Tư là này phố chấp chính quan, cũng là mỹ thực đại tái chủ sự người. Các ngươi này đó loại kém người nếu là dám can đảm lười biếng, không nỗ lực công tác, làm ta Gia Nạp Tư lão gia mất mặt……”</p>
+<p>Nói tới đây, hắn bỗng nhiên “Hắc hắc hắc” mà nở nụ cười, mì sợi giống nhau ngũ quan tràn đầy không có hảo ý.</p>
+<p>“Ta sẽ đem các ngươi đều đưa đi đại lò luyện làm hỏa dẫn.”</p>
+<p>“Làm hỏa dẫn cũng không tồi, dù sao các ngươi này đó loại kém người cũng không có tác dụng gì, dùng làm hỏa dẫn còn có thể phế vật lợi dụng.”</p>
+<p>“Bất quá nếu là các ngươi biểu hiện đến hảo, Gia Nạp Tư lão gia cũng sẽ không bạc đãi các ngươi. Thứ 7 ngày thành chủ đại nhân sẽ giá lâm phố mỹ thực, nếu các ngươi có thể làm hắn vừa lòng, các ngươi là có thể đạt được phế thổ thành khen thưởng, kia chính là các ngươi cả đời đều kiếm không đến tài phú……”</p>
+<p>Hắn lời nói còn chưa nói xong, đã bị một đạo sáng như tuyết ánh đao đánh gãy, gậy gỗ giống nhau cánh tay từ trên vai tận gốc đoạn rớt, “Lạch cạch” một tiếng rơi trên mặt đất.</p>
+<p>Cây gậy trúc nam đầu xoay 180°, bốn con mắt kép quay tròn chuyển động, thực mau tỏa định một cái vóc dáng nhỏ người chơi.</p>
+<p>“Là ngươi! Ngươi bị thương Gia Nạp Tư lão gia!”</p>
+<p>Ngay sau đó, vóc dáng thấp người chơi phát ra hét thảm một tiếng.</p>
+<p>Hắn hai cái cánh tay đều bị cây gậy trúc nam ninh rớt, rơi trên mặt đất tứ chi phát ra thanh thúy tiếng vang, thế nhưng là một con kim loại chế cánh tay!</p>
+<p>Tần Lục chú ý tới, vóc dáng thấp người chơi miệng vết thương không có huyết nhục, mà là một cái xoắn ốc khấu giống nhau cố định trang bị.</p>
+<p>Này không phải một cái Lam Tinh người.</p>
+<p>Cây gậy trúc nam cong lưng, đem chính mình cánh tay xây lên tới đón trên vai, sau đó sống động một chút.</p>
+<p>“Loại kém người dám va chạm chấp chính quan, dựa theo phế thổ quy tắc 584 điều, phi vết thương trí mạng gấp đôi trừng phạt. Nhưng ngươi thương tổn hạ thịt khô lai phổ nhiều lợi á · Gia Nạp Tư lão gia tôn nghiêm, lão gia muốn đem ngươi treo lên hình phạt treo cổ giá, ngươi cần thiết ch·ế·t.”</p>
+<p>“Ta còn muốn đem ngươi thi thể ném vào đại lò luyện……”</p>
+<p>Hắn một bên nói, một bên vươn thật dài cánh tay, chặt chẽ bóp chặt vóc dáng nhỏ người chơi cổ.</p>
+<p>Ngay sau đó, ở đây tất cả mọi người nghe được một tiếng giòn vang. Cái kia silicon người người chơi đầu liền mềm mại mà rũ đến trước ngực. Nhưng hắn còn chưa có ch·ế·t, trong miệng không ngừng thăm hỏi cây gậy trúc nam, trước ngực còn phình phình, tựa hồ có cái gì đang ở ấp ủ.</p>
+<p>Cây gậy trúc nam tựa hồ hoàn toàn mất đi kiên nhẫn.</p>
+<p>Hắn gậy chống hóa thành cự pháo, vóc dáng nhỏ người chơi bị hắn đoàn thành một đoàn nhét vào pháo khẩu, sau đó “Ping” một tiếng bắn vào nơi xa trên quảng trường ống khói to.</p>
+<p>Ngay sau đó, màu lam ngọn lửa đằng khởi, ống khói bị thắp sáng, cái đáy xuất hiện một đạo sáng lạn quang mang.</p>
+<p>“A, là thổ hoàng sắc, còn chỉ có này một chút, thật là phế vật.”</p>
+<p>Cây gậy trúc nam tựa hồ rất không vừa lòng.</p>
+<p>“Chuyển hóa năng lượng không đủ, loại kém silicon người quả nhiên không dùng tốt.”</p>
+<p>Nói lời này thời điểm, hắn kia bốn con mắt kép quay tròn mà ở một chúng người chơi trên người xoay vài vòng, lộ ra dữ tợn tàn nhẫn cười.</p>
+<p>“Thành chủ đại nhân thích kim sắc quang, hạ thịt khô lai phổ nhiều lợi á Gia Nạp Tư lão gia thích màu đỏ.”</p>
+<p>“Các ngươi nhớ kỹ, ở phế thổ thành, loại kém người là vĩnh viễn không có khả năng cùng công dân địch nổi, đây là phế thổ thành quy tắc.”</p>
+<p>“Hôm nay là hơi nước tế điển ngày đầu tiên, các ngươi đều phải hảo hảo công tác, hạ thịt khô lai phổ nhiều lợi á Gia Nạp Tư lão gia hôm nay buổi tối sẽ đến kiểm tra.”</p>
+<p>“Mỹ thực hoặc là đại lò luyện quang, lão gia ta đều thực thích đâu.”</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong21.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong23.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "ta-dua-pho-ban-lam-xay-dung-ta-co-mot-toa-mo-khoi-dao";
+const NOVEL_TITLE = "Ta dựa phó bản làm xây dựng / Ta có một tòa mô khối đảo";
+const CHAPTER_TITLE = "Chương 22 module đảo";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

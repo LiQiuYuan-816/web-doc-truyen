@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chương 35 module đảo</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        Ta dựa phó bản làm xây dựng / Ta có một tòa mô khối đảo
+      </h1>
+      <div class="novel-meta">
+        <span>Chương 35 module đảo</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong34.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong36.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Cái này điểm khả nghi, sớm tại tóc vàng nữ nhắc tới Lãnh Tuyền Cảng chữa bệnh trung tâm thời điểm liền chôn xuống.</p>
+<p>Tóc vàng nữ nói chính mình mặt là ở Lãnh Tuyền Cảng chỉnh dung, nhưng theo Tần Lục biết, Lãnh Tuyền Cảng chữa bệnh trung tâm chính là Giả Anh Tuấn phía trước BUG cái kia phó bản, bên trong BOSS là cái có thể dựa cảm xúc bắt giữ con mồi tồn tại, sao có thể cho người ta chỉnh dung?</p>
+<p>Liền tính có thể đi, kia cũng là ở phó bản trung.</p>
+<p>Cẩu 8 nói qua hệ thống quy tắc, chỉ một phó bản ảnh hưởng lý luận thượng chỉ có thể cập với phó bản bản thân, phó bản thương tổn ngoại trừ. Một khi thoát ly phó bản, thương tổn sẽ chuyển hóa vì phù hợp hiện thực quy tắc thương bệnh, nếu không nếu có đi khoa học viễn tưởng phó bản người chơi tiếp nhận rồi gien cải tạo, trở thành siêu nhân, kia thế giới hiện thực liền phải rối loạn.</p>
+<p>Nếu dựa theo cái này quy tắc, kia tóc vàng nữ ở Lãnh Tuyền Cảng chỉnh dung chuyện này, duy nhất giải thích hợp lý chính là Lãnh Tuyền Cảng cũng không chỉ cần là một cái phó bản, nó rất có khả năng cũng là một cái thế giới hiện thực.</p>
+<p>Tóc vàng nữ đến từ Lãnh Tuyền Cảng thế giới, nàng ở trong hiện thực tiếp nhận rồi chỉnh hình, phế thổ thế giới đối nàng tới nói chỉ là cái phó bản. Mà đến tự ngoại thế giới Giả Anh Tuấn, hắn tiến vào tóc vàng nữ nơi thế giới, như vậy ra BUG Lãnh Tuyền Cảng phó bản rốt cuộc chân thật, vẫn là hệ thống căn cứ vào hiện thực sinh thành giả thuyết chuyện xưa?</p>
+<p>Nếu là người sau, như vậy bọn họ hiện tại dưới chân phế thổ thành, Tiểu Nhận đã từng cực đông chi đảo, chẳng lẽ đều là trong hiện thực tồn tại thế giới? Mà hắn “NPC bằng hữu” Tiểu Nhận, cũng không phải một cái từ hệ thống sinh thành giả thuyết người?</p>
+<p>Hi Nhận nhìn hắn một cái.</p>
+<p>“Ngươi rốt cuộc tưởng minh bạch?”</p>
+<p>“Thế nhưng là thật sự?”</p>
+<p>Tần Lục mở to mắt.</p>
+<p>“Kia chẳng phải là Lam Tinh cũng có phó bản?”</p>
+<p>Hắn bỗng nhiên có điểm lo âu, một bên xoay quanh một bên nhắc mãi.</p>
+<p>“Là mượn bối cảnh giả thuyết chuyện xưa, vẫn là trực tiếp tới độ kiếp? Lam Tinh nhưng không chịu nổi như vậy lăn lộn……”</p>
+<p>“‘ kiếp ’ thứ này, vốn dĩ mỗi người định nghĩa liền đều không giống nhau, chưa chắc giống như ngươi nghĩ nghiêm trọng.”</p>
+<p>Hi Nhận đem nghiền thành phấn con cua xác bỏ vào hộp gỗ thu hảo, lại nói tiếp.</p>
+<p>“Trước mắt xem, sinh thành phó bản đều là xuất hiện nghiêm trọng vấn đề, khả năng muốn hỏng mất thế giới, Lam Tinh tạm thời còn không có cái này phiền não.”</p>
+<p>Nói tới đây, hắn dừng một chút, lại bổ sung một câu.</p>
+<p>“Nhưng các ngươi về sau nếu xuất hiện tự mình hủy diệt ý tưởng, vậy phải nói cách khác.”</p>
+<p>“Vậy ngươi thế giới đâu?”</p>
+<p>Tần Tiểu Lộc chần chờ hỏi.</p>
+<p>“Ngươi thế giới, có phải hay không cũng xảy ra vấn đề?”</p>
+<p>Hắn nhớ tới kia tòa bị đọng lại chi hải vây quanh tiểu đảo, cùng với túng không lộ mặt thần minh.</p>
+<p>Bị nhốt ở cái ngăn cách với thế nhân địa phương, đích xác rất hỏng mất.</p>
+<p>“Đương nhiên.”</p>
+<p>Hi Nhận gật gật đầu.</p>
+<p>“Ta xảy ra vấn đề, thế giới đương nhiên không tốt.”</p>
+<p>Hắn bỗng dưng phóng thấp thanh âm, trong mắt hiện lên một tia ảo não.</p>
+<p>“Bất quá nếu là phía trước liền gặp được, cũng không đến mức cho tới hôm nay……”</p>
+<p>Hắn mặt sau một câu nói được thực mơ hồ, Tần Tiểu Lộc không có nghe rõ.</p>
+<p>Hắn đang muốn truy vấn, liền nhìn đến hai chân xà triều lại ùa vào phố mỹ thực, vội vàng tiếp đón Tiểu Nhận cùng Tạng Tạng thượng phòng.</p>
+<p>Đương nhiên, cũng chưa quên hắn cực cực khổ khổ thu thập lên gạch cua cùng cua thịt.</p>
+<p>Đừng nhìn con cua đại, bên trong tuyệt đại bộ phận đều là phức tạp chiến đấu kết cấu, nhưng dùng ăn cua thịt cùng gạch cua cũng liền trang bốn cái tiểu đàn, số lượng cũng không nhiều.</p>
+<p>Mấy thứ này, liền tính không cần ở buổi tối hơi nước tế điển, chính mình quá quá miệng nghiện cũng là tốt.</p>
+<p>Tiến độ điều đều đã chứng minh hắn suy đoán, trên mặt đất thành này đó biến dị thú căn bản chính là nhưng dùng ăn thượng đẳng nguyên liệu nấu ăn, lãng phí rất đáng tiếc.</p>
+<p>“Chúng ta muốn hay không cũng giết một ít hai chân xà?”</p>
+<p>Ngồi xổm ở trên nóc nhà Tần Lục hỏi.</p>
+<p>Hắn xa xa mà thấy số 7 cửa hàng chương lão bản ba người tổ đang dùng giản dị cung tiễn sát xà. Mũi tên là mộc chất, chính xác cũng giống nhau, muốn liền trung vài mũi tên mới có thể đem xà hoàn toàn đinh trên mặt đất.</p>
+<p>Tạng Tạng quay đầu, giấu ở tóc mái gian đôi mắt lấp lánh sáng lên.</p>
+<p>Nhưng Hi Nhận lại lắc lắc đầu.</p>
+<p>“Không vội, dù sao hôm nay cũng dùng không đến, đến lúc đó lại động thủ cũng tới kịp.”</p>
+<p>“Úc.”</p>
+<p>Tần Lục lên tiếng, sờ sờ cằm.</p>
+<p>“Vậy ngươi nói, vì cái gì chương lão bản bọn họ cứ thế cấp đâu?”</p>
+<p>“Bọn họ từ vừa rồi liền vẫn luôn ở sát xà đi, hai cái đúng giờ xà triều cũng chưa bỏ lỡ, ngươi nói bọn họ muốn này đó sao nhiều thịt rắn làm cái gì? Rõ ràng ngày hôm qua bọn họ căn bản vô dụng đến loại này nguyên liệu nấu ăn……”</p>
+<p>Số 7 cửa hàng dựa vào mật ong đoạt giải quán quân, tin tức này ngày hôm qua liền ở người chơi trung truyền khai.</p>
+<p>Tuy rằng đệ nhất danh không có khen thưởng, nhưng thông quan đánh giá khẳng định sẽ có ảnh hưởng. Càng đừng nói này ba người kỳ thật cái gì cũng chưa làm, dựa đến tất cả đều là phòng sau treo tổ ong.</p>
+<p>Cái gì phòng ngự trận pháp, cái gì tự động nấu cơm cơ, đều so ra kém này tổ ong hữu dụng! Cái kia chấp chính quan không phải nói sao, phế thổ người không thể cự tuyệt mật đường, đây là một trương trăm phần trăm bảo mệnh phù!</p>
+<p>Trong khoảng thời gian ngắn, phố mỹ thực thượng toan khí tận trời, rất nhiều người nhìn về phía ba người tổ ánh mắt đều không đúng rồi.</p>
+<p>Như thế nào liền như vậy xảo, vừa lên tới liền tuyển nhất đáng tin cậy cửa hàng!? Nếu không phải ngày đầu tiên tế điển phế thổ người chính mình nói, ai biết phòng sau tổ ong thế nhưng còn có như vậy diệu dụng?!</p>
+<p>Nhưng lại không phục cũng chỉ có thể nghẹn, phó bản trung không thể chủ động thương tổn người chơi khác, đối phương đội trung cái kia tráng hán cũng không phải ăn chay.</p>
+<p>Nhưng cái này sống núi khẳng định là kết hạ.</p>
+<p>Tổ ong vẫn luôn đều ở. Mấy ngày kế tiếp, số 7 cửa hàng hoàn toàn có thể cái gì không làm, chỉ dựa vào mật ong liền có thể ổn bảo bất tử. Không nhanh chóng diệt trừ, sẽ chỉ làm bọn họ tích lũy càng nhiều tư bản, cuối cùng nhất kỵ tuyệt trần, không hề trì hoãn mà thắng hạ phó bản khen thưởng.</p>
+<p>Cho nên sáng sớm, phố mỹ thực thượng người chơi đều vội vã mà ra cửa.</p>
+<p>Chỉ có tìm đúng rồi nguyên liệu nấu ăn mới có nắm chắc, bằng không thỏa thỏa bị mật ong nghiền áp. Ngày hôm qua số 3 cửa hàng kết cục quá thảm thiết, ai cũng không nghĩ lại bị đương pháo hoa thiêu hủy.</p>
+<p>Hi Nhận đứng lên, nhìn số 7 cửa hàng ba người trong chốc lát, chậm rãi mở miệng nói.</p>
+<p>“Bọn họ ở thu thập thổ long cao.”</p>
+<p>“Thổ long tử tuyến sinh dục ẩn chứa sinh cơ, ấn các ngươi cách nói, hẳn là cùng loại sinh động sinh trưởng cùng thay thế ước số, có thể làm thuốc.”</p>
+<p>Tần Lục nguyên bản còn cảm thấy hắn dùng “Sinh trưởng, thay thế” loại này từ thập phần cổ quái, mà khi nghe xong cuối cùng nửa câu, trên mặt ý cười nháy mắt không có.</p>
+<p>“Chẳng lẽ, bọn họ chính là tới xoát này vị tài liệu? Bọn họ có thể đem đồ vật mang ra phó bản?”</p>
+<p>Hi Nhận không nói chuyện, hắn duỗi tay lấy hộp gỗ ra tới, Tần Lục nháy mắt đã hiểu.</p>
+<p>“Ngươi phía trước nói, chương lão bản trên người có lực lượng của ngươi, ngươi nếu có thể đem cua xác phấn mang ra phó bản, kia hắn tự nhiên cũng có thể.”</p>
+<p>Tần Tiểu Lộc gõ một chút lòng bàn tay.</p>
+<p>“Này liền nói được thông. Chương lão bản mượn lực lượng của ngươi bí mật mang theo hàng lậu, ở phó bản trung xoát trân quý tài liệu, kia hắn hơn phân nửa không phải lần đầu tiên tiến vào, cho nên rất rõ ràng phế thổ thành quy tắc cùng thông quan bí quyết.”</p>
+<p>“Hắn ở ngay từ đầu liền tuyển có tổ ong phòng ở, ở người chơi khác đều hết đường xoay xở thời điểm, hắn dám cái thứ nhất hạ sát hai chân xà, cũng không nóng nảy đi tìm nhắc nhở nguyên liệu nấu ăn, bởi vì hắn đã sớm biết, có mật ong liền đủ rồi.”</p>
+<p>“Ta nói đúng không?”</p>
+<p>Tần Tiểu Lộc đôi mắt lấp lánh lượng.</p>
+<p>Sau đó hắn nhìn đến Tiểu Nhận khó được gợi lên khóe môi.</p>
+<p>“Không sai biệt lắm, nhưng lực lượng của ta còn không ngừng tại đây.”</p>
+<p>Ở đúng giờ gõ vang tiếng chuông trung, hắc y thiếu niên nhìn đã như thủy triều thối lui xà triều, nhàn nhạt mà nói.</p>
+<p>“Hãy chờ xem, hôm nay buổi tối bọn họ phải có phiền toái.”</p>
+<p>Tần Lục cảm thấy hắn lời nói có ẩn ý, nhưng cũng không quá để ở trong lòng.</p>
+<p>Rốt cuộc sương mù cua cũng không phải ai đều có thể giết, cường hãn như Hi Tiểu Nhận không cũng hoa đã lâu? Người chơi khác chưa chắc có hắn như vậy chiến lực.</p>
+<p>Nhưng hiện thực thực mau vả mặt.</p>
+<p>Sau giờ ngọ hai điểm, phố mỹ thực thượng bỗng nhiên nổi lên ầm ĩ thanh. Tần Lục từ trong tiệm ló đầu ra, xa xa nhìn đến một đám người hình dung chật vật, quanh thân quải thải, lại hỉ khí dương dương mà đi vào cửa hàng.</p>
+<p>Là đi ra ngoài tìm kiếm nguyên liệu nấu ăn người chơi.</p>
+<p>Tần Lục nheo lại mắt.</p>
+<p>Chính là đủ thảm, vài cái quần áo đều bị nhiễm hồng, khập khiễng cũng không ở số ít.</p>
+<p>Bất quá bọn họ thu hoạch cũng không nhỏ, rất nhiều người trong lòng ngực đều ôm sương mù cua tiết chi, con thỏ tỷ muội còn đề ra hai chỉ quạ đen trở về.</p>
+<p>Nhưng không có người kéo con cua.</p>
+<p>Hắn đi trở về hậu viện hỏi Tiểu Nhận, đối phương thế nhưng gật gật đầu.</p>
+<p>“Là ta phía trước ném xuống, thịt không nhiều lắm.”</p>
+<p>Tần Lục bỗng nhiên nghĩ đến phía trước ở năm khu, Hi Tiểu Nhận đích xác chém không ít cua chân xuống dưới. Bất quá lúc ấy hắn lực chú ý đều đặt ở đại con cua thượng, cũng liền không chú ý kia đôi đầy đất cua đủ.</p>
+<p>“Ngươi cố ý để lại cho bọn họ?”</p>
+<p>Tần Lục đè thấp thanh âm hỏi.</p>
+<p>“Ngươi không sợ bọn họ đến cao điểm?”</p>
+<p>“Không sợ.”</p>
+<p>Hi Nhận trả lời nói.</p>
+<p>“Mỡ vàng, mỗi cái cua đàn chỉ có đầu cua mới có, bọn họ làm không được.”</p>
+<p>Tuy rằng không biết hắn vì sao như thế chắc chắn, nhưng Tần Lục cũng không quá lo lắng.</p>
+<p>Rốt cuộc trong tay hắn nắm ngày thứ hai thi đấu yêu cầu sở hữu nguyên liệu nấu ăn, có nắm chắc cùng người chơi khác cạnh tranh.</p>
+<p>“Bất quá cứ như vậy, chương lão bản liền không có gì ưu thế.”</p>
+<p>Tần Tiểu Lộc nhìn nhìn thiên.</p>
+<p>“Hiện tại đi ra ngoài còn kịp, bằng không chỉ dựa vào một chút mật ong, hôm nay tưởng bắt được cao phân rất khó.”</p>
+<p>Chính như Tần Lục đoán trước như vậy, các người chơi thu hoạch làm chương lão bản cảm giác được áp lực.</p>
+<p>Hắn không ngừng ở trong tiệm xoay quanh, thường thường liền nhìn trộm đi xem cao gầy thanh niên, rốt cuộc nhịn không được mà mở miệng nói.</p>
+<p>“Hiện tại làm sao bây giờ? Bọn họ chính là đều tìm được chính xác tài liệu!”</p>
+<p>“Chúng ta nếu là cái gì đều không làm, hôm nay nói không chừng sẽ bị ném ra, không bằng hiện tại cũng vào thành tìm xem xem đi!”</p>
+<p>Nghe hắn nói như vậy, cao gầy cái tà hắn liếc mắt một cái.</p>
+<p>“Tìm? Ai đi tìm? Ngươi có đi hay không?”</p>
+<p>“Ta……”</p>
+<p>Chương lão bản chần chờ, ánh mắt nhắm thẳng đầu trọc lính đánh thuê trên người ngó.</p>
+<p>“Ta…… Ta đi cũng không có gì dùng, lại không thể đánh lại không thể khiêng, chỉ biết kéo chân sau……”</p>
+<p>Hắn thấy mặt khác hai người sắc mặt không tốt, vội vàng lại giải thích nói.</p>
+<p>“Ta không phải muốn tránh sự a, ngươi xem những người đó đều tìm không ít tài liệu, kế tiếp còn có vài thiên đâu, chỉ dựa vào mật ong không vững chắc a……”</p>
+<p>“Vạn nhất những cái đó tiểu tử ra cái gì ám chiêu, kia chúng ta chẳng phải là muốn một chân đạp không?”</p>
+<p>“Đạp không liền đạp không, không có gì ghê gớm.”</p>
+<p>Cao gầy cái vươn tay, ngón út thượng nhẫn rạng rỡ loang loáng.</p>
+<p>“Có đại sư cấp pháp bảo, liền tính thật xui xẻo cũng không có gì, phía trước làm ngươi rải tiền không phải đều rải đi ra ngoài? Đến lúc đó ngươi tự nhiên có thể bình an không có việc gì.”</p>
+<p>“Thiếu nhọc lòng những cái đó có không, chạy nhanh thu thập phúc lộc thịt là đứng đắn, không nghe lời người nhưng không chiếm được đại sư phù hộ!”</p>
+<p>Hắn nói như vậy, chương kế hoạch lớn cũng không hảo nói cái gì nữa.</p>
+<p>Hắn theo bản năng mà vuốt chính mình trên tay nhẫn ban chỉ, trong lòng cái loại này không may mắn cảm giác như thế nào đều xua tan không xong.</p>
+<p>Cứ như vậy vẫn luôn ai tới rồi buổi tối 9 giờ, đại lò luyện quảng trường ánh đèn sáng lên, đêm nay so đấu lại bắt đầu.</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong34.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong36.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "ta-dua-pho-ban-lam-xay-dung-ta-co-mot-toa-mo-khoi-dao";
+const NOVEL_TITLE = "Ta dựa phó bản làm xây dựng / Ta có một tòa mô khối đảo";
+const CHAPTER_TITLE = "Chương 35 module đảo";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

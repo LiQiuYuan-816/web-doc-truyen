@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chương 68 module đảo</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        Ta dựa phó bản làm xây dựng / Ta có một tòa mô khối đảo
+      </h1>
+      <div class="novel-meta">
+        <span>Chương 68 module đảo</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong67.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong69.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>“Buổi tối, ta có thể lại đây bái phỏng sao?”</p>
+<p>Bị gọi lại thời điểm, Tần lộc đang ở quét tước ký túc xá khu toilet.</p>
+<p>Này vốn dĩ hẳn là ký túc xá bảo khiết viên công tác, bất quá vì tiết kiệm hoạt động phí tổn, này gian thu dụng sở cũng không có thuê chuyên môn phụ trách dọn dẹp công nhân, luôn luôn đều là từ ký túc giả chính mình tới làm.</p>
+<p>Nói là ký túc giả, kỳ thật phạm vi cũng giới hạn trong hắn như vậy ở vào tầng dưới chót “Phế vật”.</p>
+<p>Giống áo thác như vậy hài tử là không cần làm việc, hắn lượng công việc sẽ bị phân công cấp những người khác, lấy này loại suy, cuối cùng liền thành hắn cùng mặt khác ba cái “Phế vật” chuyên chúc.</p>
+<p>Mỹ kỳ danh rằng Cho bọn hắn thực hiện nhân sinh giá trị cơ hội.</p>
+<p>So với mặt khác ba người ẩn nhẫn cùng buồn bực, hắn đối như vậy an bài nhưng thật ra bình chân như vại.</p>
+<p>Làm công cũng không phải hoàn toàn không chỗ tốt, hắn có thể tự do xuất nhập này tòa thu dụng sở mỗi cái góc, thu hoạch rất nhiều người khác không biết tin tức.</p>
+<p>Liền tỷ như hôm nay giữa trưa bắt đầu xôn xao, hắn so rất nhiều bị tuyển giả đều trước tiên được đến tin tức. Tuy rằng PV tiểu tổ đến phóng cùng tầng dưới chót “Phế vật” nửa điểm quan hệ đều ai không đến, nhưng nhìn ngày thường cao cao tại thượng các thiếu niên lẫn nhau thử, công kích, tính kế, áp lực nhàm chán nhân sinh cũng nhiều vài phần lạc thú.</p>
+<p>Chỉ là, cái kia tên là Trì Nhận, tựa hồ là cái ngoài ý muốn.</p>
+<p>Màu cà phê đôi mắt nam nhân ở buổi chiều 3 giờ thời điểm tìm tới môn, trả lại có hắn tên họ nha ly, sau đó mời hắn cộng tiến bữa tối.</p>
+<p>Tần lộc không hé răng.</p>
+<p>Giữa trưa qua đi, hắn liền từ tự oán tự ngải cảm xúc trung tránh thoát lại đây, đầu óc khôi phục, ý nghĩ cũng bắt đầu trở nên rõ ràng. Tuy rằng trực diện PV đánh giá viên vẫn là sẽ vô pháp khống chế khẩn trương, nhưng phía trước cái loại này hoàn toàn bị mặt trái ký ức áp đảo tuyệt vọng đã không tồn tại, hiện tại hắn, có thể rất dễ dàng mà phân biệt ra đối phương ý đồ.</p>
+<p>Đây cũng là hắn “Thiên phú” chi nhất, trợ giúp hắn thành công tại đây gian thu dụng sở sống đến thành niên.</p>
+<p>“Vậy nói như vậy định rồi, buổi tối 5 giờ rưỡi, ta tới tìm ngươi.”</p>
+<p>Nam nhân cười triều hắn phất phất tay, xoay người biến mất ở hành lang cuối.</p>
+<p>Tần lộc nhìn trong chốc lát, mặt mày hơi liễm, trong tay động tác vô ý thức mà tăng thêm vài phần. Thiết chất thùng rác không chịu nổi lực đạo, bị đè ép đến lồi lõm, nhưng thực mau lại bị thuần thục vuốt phẳng, nửa điểm dấu vết cũng không lưu lại.</p>
+<p>Một cái cao cao tại thượng đánh giá viên, vì cái gì sẽ nhìn chằm chằm một cái “Phế vật” không bỏ đâu?</p>
+<p>Lúc chạng vạng, màu cà phê đôi mắt nam nhân quả nhiên tới.</p>
+<p>Hắn còn mang đến nóng hầm hập đồ ăn.</p>
+<p>Không có giống mặt khác đánh giá viên như vậy cao điệu mời người đi chuyên chúc nhà ăn, trước mắt người này lựa chọn mang đồ ăn lại đây, cái này hành động nhưng thật ra không bàn mà hợp ý nhau Tần lộc tâm ý.</p>
+<p>Hắn cũng không cảm thấy bị chậm trễ.</p>
+<p>Ở cái này thu dụng sở trung, hắn là chú định bị đè ở tầng chót nhất người, liền tính thiện ý đề cử cũng không có khả năng thay đổi. Gióng trống khua chiêng mời không phải phong cảnh, ngược lại sẽ cho hắn mang đến vô tận phiền toái. Những người đó tự nhiên không dám nghi ngờ PV đánh giá viên quyết định, bọn họ sẽ đem oán hận ghi tạc hắn trên đầu, cũng ở lúc sau gây càng thêm mãnh liệt trả thù.</p>
+<p>Từ góc độ này thượng nói, Trì Nhận người này làm việc…… Còn mãn săn sóc.</p>
+<p>Trì Nhận đem đồ ăn nhất nhất lấy ra. Nho nhỏ phong bế phòng, hai người ngồi xuống thập phần chen chúc, đồ ăn đều chỉ có thể đặt ở trên giường.</p>
+<p>Cũng may Tần lộc giường cũng chỉ có ván giường, lâm thời dùng làm cái bàn đảo cũng thích hợp, không gian trung tràn ngập đồ ăn hương khí.</p>
+<p>“Ăn đi.”</p>
+<p>Trì Nhận nói.</p>
+<p>“Không biết ngươi thích cái gì, ta liền đều cầm một ít.”</p>
+<p>Tần lộc cũng không có khách khí.</p>
+<p>Trên giường đồ ăn khả năng hắn đời này đều không thấy được lần thứ hai, không ăn bạch không ăn, dù sao hắn một cái tiện mệnh, cũng không sợ đối phương có sở đồ.</p>
+<p>Hắn trước gắp một con hải sản làm chưng bỏ vào miệng, nước sốt nháy mắt tràn đầy khoang miệng.</p>
+<p>Hắn nhai nhai, cảm thấy hương vị không tồi, nhưng ngoài ý muốn không có trong tưởng tượng ăn ngon. Vật liêu không đủ thơm ngon, gia vị nhiều đến giọng khách át giọng chủ, là máy móc làm ra tới dây chuyền sản xuất sản phẩm, hoàn toàn cô phụ nguyên liệu nấu ăn nguyên vị.</p>
+<p>Tần lộc chính mình cũng cảm thấy buồn cười. Trong trí nhớ rõ ràng chỉ gặm quá bánh mì đen người, có cái gì tư cách bắt bẻ khởi sự vật hương vị, chẳng lẽ hắn ăn qua càng tốt?</p>
+<p>Hắn chú ý tới, đối diện nam nhân nhíu nhíu mày, tựa hồ cũng rất không vừa lòng đồ ăn hương vị.</p>
+<p>Tần lộc mặt mày hơi liễm.</p>
+<p>“Ngươi tìm ta…… Là muốn cho ta ký hợp đồng sao?”</p>
+<p>Hắn nhẹ giọng hỏi.</p>
+<p>“Vô dụng, ta như vậy xấu, ký ngươi tích hiệu cũng sẽ không rất cao, không bằng đổi những cái đó lớn lên tốt.”</p>
+<p>Tuy rằng nghe tới không thể tưởng tượng, nhưng này đã là Tần lộc có thể nghĩ đến duy nhất kết luận.</p>
+<p>Nghe nói này đó đánh giá quan cũng có công trạng chỉ tiêu, cho nên mới sẽ có buổi chiều thái độ thay đổi. Vốn dĩ việc này cùng hắn một đinh điểm quan hệ đều không có, bất quá nếu Trì Nhận thường xuyên đối hắn kỳ hảo, kia hắn cũng đến đem từ tục tĩu nói ở phía trước, miễn cho đối phương không vui mừng.</p>
+<p>“Ta không phải cái loại này che giấu dung mạo người, chỉ là đơn thuần xấu, hơn nữa vô pháp trị liệu, thiêm ta không có bất luận cái gì giá trị.”</p>
+<p>Trì Nhận cười cười.</p>
+<p>“Ngươi như thế nào biết tích hiệu sự?”</p>
+<p>“Ta nghe được,” Tần Lục dừng một chút, “Ta đi thu rác rưởi thời điểm, ngươi hai cái đồng bạn nói, ta lỗ tai thực linh.”</p>
+<p>Hắn không nói dối, hắn ngũ quan đều so người khác nhanh nhạy, cho dù khoảng cách rất xa cũng có thể nghe rõ đối phương nói chuyện.</p>
+<p>“Nga, như vậy.”</p>
+<p>Trì Nhận gật gật đầu.</p>
+<p>“Không cần ngươi thiêm cái gì.”</p>
+<p>Hắn gắp một khối cá bài bỏ vào miệng, hơi có chút ghét bỏ mà nhai nhai, nói tiếp.</p>
+<p>“Ngươi cũng không cần đi thiêm cái gì, nhớ kỹ, ai khuyên ngươi cũng không cần thiêm.”</p>
+<p>Hắn nói như vậy, ngược lại gợi lên Tần lộc lòng hiếu kỳ.</p>
+<p>Từ hôm nay giữa trưa bắt đầu, hắn nhìn đến nghe được đều là ký hợp đồng sự, tuy rằng không ai thật sự nhìn đến quá hợp đồng, nhưng căn cứ kia mấy cái đánh giá viên cách nói, là PV tập đoàn muốn trước tiên tỏa định có tư chất bị tuyển giả, tương lai sẽ ở tuyển mỹ đại hội thượng có điều trọng điểm.</p>
+<p>Bọn họ nói như vậy, không có người không động tâm, rốt cuộc ở thu dụng trong sở giãy giụa mấy năm nay, vì còn không phải là này một sớm xoay người cơ hội sao!</p>
+<p>“Vì cái gì?”</p>
+<p>Hắn ngẩng đầu.</p>
+<p>“Trước trí đánh giá có cái gì vấn đề sao?”</p>
+<p>Lại thấy đối diện nam nhân gãi gãi đầu.</p>
+<p>“Vấn đề là không có, trước trí đánh giá tiêu chuẩn cùng tuyển mỹ đại hội giống nhau, bất quá……”</p>
+<p>Hắn dừng một chút, tựa hồ ở phiền não nên như thế nào biểu đạt.</p>
+<p>“Nói như thế nào đâu, trước tiên biết kết quả hơn nữa tự cho là có thể thay đổi, có đôi khi ngược lại sẽ mất đi bình thường tâm, làm ra không lý trí sự tình.”</p>
+<p>“Không tin nói có thể từ từ xem, dù sao mấy ngày nay nơi này hẳn là sẽ có biến hóa. Đến lúc đó ngươi có thể chính mình châm chước, nhưng ta kiến nghị là, làm từng bước mà đi xuống dưới, chưa chắc kết quả sẽ so người khác kém, không cần phải gấp gáp với nhất thời.”</p>
+<p>Hắn lời này nói được mơ hồ, nhưng Tần lộc lại phẩm ra không ít hương vị.</p>
+<p>Hắn buông chiếc đũa, lần đầu tiên thoải mái hào phóng mà đánh giá khởi trước mặt người, càng xem trong lòng càng bình tĩnh.</p>
+<p>Người này không có nói sai, cũng không phải lạt mềm buộc chặt.</p>
+<p>Hắn là thật sự không nghĩ chính mình trước trắc ký hợp đồng.</p>
+<p>Nhưng là vì cái gì đâu?</p>
+<p>Hắn tại sao lại như vậy đối đãi chính mình đâu?</p>
+<p>Có lẽ là nhìn ra trên mặt hắn nghi hoặc, đối diện nam nhân cười cười.</p>
+<p>“Không vì cái gì, chính là nhìn ngươi phá lệ có mắt duyên, trong đám người liếc mắt một cái liền chú ý tới.”</p>
+<p>Nói tới đây, Trì Nhận tạm dừng một chút, trên mặt cũng lộ ra một phân nghi hoặc.</p>
+<p>“Ngươi trước kia còn đi qua địa phương nào? Chúng ta có phải hay không đã từng gặp qua?”</p>
+<p>Tần lộc lắc đầu.</p>
+<p>Hắn từ nhỏ liền sinh hoạt tại đây gian thu dụng sở, liền đại môn đều không có đi ra ngoài quá một lần, sao có thể gặp qua PV tập đoàn đánh giá viên.</p>
+<p>Nhưng hắn lại có thể lý giải trước mắt người ý tưởng, loại này chỉ liếc mắt một cái liền chú ý cảm giác hắn cũng có, thậm chí so đối phương miêu tả càng thêm mãnh liệt.</p>
+<p>Hắn không nói chính là, ở hắn té ngã ở trên mặt tuyết, hắn đôi mắt dư quang thấy được Trì Nhận thân ảnh, hắn là cố ý đau kêu ra tiếng, hấp dẫn hắn chú ý.</p>
+<p>Nếu đổi thành một người khác, kia hắn chỉ biết yên lặng trở về xử lý miệng vết thương. Hắn thân thể khôi phục lực phi thường cường, chỉ cần có thể thoát khỏi mặt trái ký ức áp chế, một chút bị thương ngoài da căn bản không phải gánh nặng, thực mau là có thể khỏi hẳn.</p>
+<p>Phòng trong lâm vào ngắn ngủi trầm mặc.</p>
+<p>Màu cà phê đôi mắt nam nhân gãi gãi đầu, cảm thấy đề tài vừa rồi có chút ái muội.</p>
+<p>Hắn nghĩ nghĩ, cười mỉa nói lên chuyện khác.</p>
+<p>“Nói các ngươi nơi này gương thật nhiều, hành lang mỗi cách mấy mét liền sẽ đặt một khối, ta trụ trong phòng cũng trang không ít, có một khối còn đối với đầu giường, nhìn làm nhân tâm hoảng.”</p>
+<p>Nghe hắn nói như vậy, Tần lộc hơi hơi ngẩng đầu.</p>
+<p>“Hoảng hốt? Vì cái gì?”</p>
+<p>“Ngô, không quá cát lợi……”</p>
+<p>Trì Nhận nghĩ nghĩ, lại nhìn về phía đối diện gương.</p>
+<p>“Loại này đối với giường gương, nửa đêm tỉnh lại dễ dàng bị dọa đến.”</p>
+<p>Tần lộc nhưng thật ra không cảm thấy.</p>
+<p>Thu dụng trong sở gương rất nhiều, thời khắc nhắc nhở bọn họ chú ý dung nhan bề ngoài, tưởng không xem đều rất khó.</p>
+<p>Chẳng lẽ bên ngoài thế giới không phải như vậy?</p>
+<p>Bữa tối thực mau kết thúc, nhưng xao động ban đêm mới vừa bắt đầu.</p>
+<p>Đêm khuya phía trước, Tần lộc ngoài cửa thường thường liền sẽ vang lên tiếng bước chân. Có rón ra rón rén, có không hề kiêng kỵ, còn có xe lăn hoặc là quải trượng va chạm mặt đất phát sinh giòn vang, phương hướng đều là ký túc xá đại môn.</p>
+<p>Một đêm qua đi, rất nhiều người trên mặt đều nhiều một phân chắc chắn, ba phần dã tâm, nhìn về phía lẫn nhau trong ánh mắt tràn đầy đánh giá cùng đề phòng, giống như kiên cố không phá vỡ nổi kéo tiểu đoàn thể nháy mắt tan thành mây khói.</p>
+<p>Tần lộc mắt lạnh quan vọng.</p>
+<p>Hắn tin tưởng Trì Nhận, nhưng hắn không nghĩ tới biến hóa thế nhưng tới như vậy tấn mãnh. Hôm nay buổi tối rời đi ký túc xá người càng nhiều, có mấy cái trắng đêm chưa về, mãi cho đến ngày hôm sau cơm chiều phía trước mới một lần nữa xuất hiện.</p>
+<p>Nhưng…… Bọn họ không giống nhau.</p>
+<p>Tần lộc một bên sửa sang lại thùng rác, một bên trộm đánh giá cách đó không xa thiếu niên.</p>
+<p>Đó là cái tên là “Ngàn điền” thiếu niên, 2 ngày trước chính là hắn ném cục đá tạp phá Tần lộc đầu, cũng là này một đám chờ đợi tiếp thu đánh giá bị tuyển giả.</p>
+<p>Ngàn điền hoạn có bẩm sinh xương sọ phát dục bất lương chứng, từ chính diện còn tính thanh tú một khuôn mặt, chuyển đi mặt bên liền biến thành gập ghềnh mặt cong, liên quan phần cổ cùng phần vai đều tư thái dị thường.</p>
+<p>Lẽ ra hắn người như vậy nguyên bản cũng là thu dụng sở tầng dưới chót, cùng Tần lộc giống nhau bị cô lập bị coi thường. Bất quá ngàn điền hàm răng lớn lên đặc biệt trắng tinh chỉnh tề, cánh tay cùng đùi đường cong đều lưu sướng tuyệt đẹp, hơn nữa hắn chứng bệnh sẽ không lây bệnh, “Giá trị” lại so Tần lộc cao hơn rất nhiều.</p>
+<p>Quan trọng nhất, hắn đáp thượng thu dụng trong sở hy vọng ngôi sao —— áo thác.</p>
+<p>Thân là áo thác trung thành nhất ngựa con, ngàn điền luôn luôn xung phong ở phía trước, chính hắn thiên tư không cao, đánh chửi đồng loại lại nửa điểm không lưu thủ, liều mạng cùng tầng dưới chót kẻ xui xẻo nhóm phân rõ giới hạn.</p>
+<p>Bởi vì hắn xuống tay thật sự quá nặng, thu dụng sở rất nhiều người đều rất sợ hắn, đảo cũng cấp ngàn điền tích lũy không ít uy tín.</p>
+<p>Chỉ là này uy tín chỉ giới hạn trong bạo lực, ngàn điền tỳ vết quá mức rõ ràng, chỉ có thể ở thu dụng trong sở tác oai tác phúc, một khi tuổi tới rồi phải rời khỏi, kết quả chưa chắc sẽ so với hắn khi dễ người hảo.</p>
+<p>Cũng nguyên nhân chính là vì như vậy, đối hắn ghi hận trong lòng rất nhiều người đều nghẹn một cổ kính, chờ xem hắn sa sút thê lương.</p>
+<p>Bất quá bọn họ rất có thể phải thất vọng.</p>
+<p>Tần lộc yên lặng mà nghĩ đến.</p>
+<p>Từ hắn góc độ này xem qua đi, ngàn điền vừa vặn ở vào hai khối gương trung gian điểm, gương chiếu rọi ra hắn toàn thân trạng thái, nguyên bản dị dạng toàn bộ bị làm cho thẳng, tuy rằng không thể nói hình dạng hoàn mỹ, nhưng rõ ràng tỳ vết đã nhìn không tới.</p>
+<p>Hắn mặc một cái hắc áo gió, phía dưới đáp màu đen quần dài, đi đường thời điểm ưỡn ngực ngẩng đầu, trên mặt tràn đầy đắc ý.</p>
+<p>Không, vẫn là có điểm không giống nhau……</p>
+<p>Tần lộc theo bản năng mà hít hít cái mũi.</p>
+<p>Xú……</p>
+<p>Thực nồng đậm lệnh người hít thở không thông xú vị, theo ngàn điền mỗi một bước động tác, ở trong không khí không ngừng tỏa khắp.</p>
+<p>Là cái gì…… Lạn rớt sao?</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong67.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong69.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "ta-dua-pho-ban-lam-xay-dung-ta-co-mot-toa-mo-khoi-dao";
+const NOVEL_TITLE = "Ta dựa phó bản làm xây dựng / Ta có một tòa mô khối đảo";
+const CHAPTER_TITLE = "Chương 68 module đảo";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

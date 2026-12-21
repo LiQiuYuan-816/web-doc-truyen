@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chương 48 module đảo</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        Ta dựa phó bản làm xây dựng / Ta có một tòa mô khối đảo
+      </h1>
+      <div class="novel-meta">
+        <span>Chương 48 module đảo</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong47.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong49.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Buổi tối 9 giờ chỉnh, đại lò luyện tế điển lại lần nữa đúng giờ bắt đầu.</p>
+<p>Bất quá hôm nay đến trên mặt đất thành tới các thực khách nhất định phải mất hứng. Bọn họ hưng phấn mà đi ra xe điện, nhìn đến lại là đông đảo mang theo cao mũ dạ thành phố ngầm quý tộc. Dựa theo phế thổ cấp bậc phân chia nguyên tắc, quý tộc tụ tập địa phương bình dân không thể tới gần, từ đại lò luyện quảng trường đến phố mỹ thực, sở hữu lộ đều bị phong tỏa, các thực khách chỉ phải mất hứng mà về.</p>
+<p>Vì thế hôm nay hơi nước tế điển trở nên phá lệ an tĩnh, không có rộn ràng nhốn nháo đám người, không có bất luận cái gì cuồng hoan không khí, hết thảy đều giống không tiếng động vận hành trung máy móc, cứng nhắc mà lại gọn gàng ngăn nắp.</p>
+<p>Thân sĩ nhóm bài đội, nhất nhất nhấm nháp mỗi một nhà cửa hàng đồ ăn, sau đó rất có lễ phép mà cho cho điểm.</p>
+<p>Mười hào cửa hàng cho điểm như cũ tối cao.</p>
+<p>Hai vị địa vị cao thượng khôi thủ đối mười hào cửa hàng hương vị tỏ vẻ khẳng định, vì thế bọn họ ý kiến đương nhiên dẫn đường trào lưu, mười hào cửa hàng điểm nhất kỵ tuyệt trần, mà bởi vì trộn lẫn hạt cát mà bại hảo cảm Tần Tiểu Lộc, còn lại là đục nước béo cò tới rồi trung du vị trí.</p>
+<p>Bổn ngày kém cỏi nhất là 3 hào cửa hàng, cái kia ngày đầu tiên liền đem chính mình đồng bạn đưa đi đại lò luyện ục ịch nam, lúc này đây không có thể lại tránh được một kiếp, hóa thành đại lò luyện thượng lộng lẫy pháo hoa.</p>
+<p>Thân sĩ nhóm thưởng thức trong chốc lát, cũng không có lập tức rời đi, mà là mời mấy nhà cửa hàng người chơi đến thành phố ngầm công tác, phụ trách dạy dỗ thành phố ngầm đầu bếp chế tác có thể sinh ra hơi nước đồ ăn, hơn nữa ở hơi nước tế điển ngày đó lại phản hồi phố mỹ thực.</p>
+<p>Làm bồi thường, thành phố ngầm sẽ cung cấp các người chơi ăn, mặc, ở, đi lại, hơn nữa ở trong lúc công tác không cần tham gia trên mặt đất thành tàn khốc so đấu. Tiếc nuối chính là, Tần Lục mười bảy hào cửa hàng cũng không ở bị mời hàng ngũ, cho nên hắn chỉ có thể nhìn mười hào tổ, số 5 tổ cùng tóc vàng nữ thụ sủng nhược kinh mà đáp ứng rồi mời.</p>
+<p>Xong rồi, đuôi khoản thu không đến.</p>
+<p>Tần Tiểu Lộc ai thán một tiếng.</p>
+<p>Hắn cùng tóc vàng nữ ước định chính là ngày mai buổi tối giao tiếp cuối cùng một tấm card, hiện tại tóc vàng nữ muốn đi thành phố ngầm làm công, về sau không bao giờ yêu cầu bọn họ cung cấp nguyên liệu nấu ăn, tấm card việc nhiều nửa thất bại.</p>
+<p>Đêm khuya qua đi, phố mỹ thực lập tức quạnh quẽ rất nhiều, tam tổ người chơi đêm đó liền đi theo phế thổ các quý tộc đi trước thế giới ngầm, lưu tại đệ thượng chỉ còn 1, 4, 7, 17 bốn tổ người chơi.</p>
+<p>Trừ bỏ đệ nhất tổ hai chỉ Gasol người không rõ giới tính, còn lại đều là thuần nam tính tổ hợp, có thể dự kiến chính là, ngày mai tranh đoạt sẽ càng thêm kịch liệt.</p>
+<p>Ngày thứ năm sáng sớm, mất tích suốt một ngày Tạng Tạng xuất hiện ở hậu viện trung.</p>
+<p>“U, biết về nhà.”</p>
+<p>Tần Lục trêu chọc hắn.</p>
+<p>Tạng Tạng lên tiếng, cũng không ngẩng đầu lên mà phách sài, vẻ mặt thất thần bộ dáng.</p>
+<p>Tần Lục dọn cái tiểu băng ghế ngồi xuống.</p>
+<p>“Đêm qua có tam tổ người bị mời đi thành phố ngầm chế tác đồ ăn, phế thổ thành phát hiện đồ ăn lực lượng, ngươi còn có cái gì không cao hứng nha nại lâm?”</p>
+<p>“Có cái gì đáng giá cao hứng, mỗi một lần đều là như thế này, sẽ không có kết quả……”</p>
+<p>Mới nói được một nửa, hắn đột nhiên ngẩng đầu, vẻ mặt ngạc nhiên mà nhìn về phía Tần Lục.</p>
+<p>“Ngươi…… Ngươi…… Kêu ai?”</p>
+<p>“Kêu ngươi a, nại lâm.”</p>
+<p>Tần Tiểu Lộc cười hì hì.</p>
+<p>“Phế thổ trong lịch sử vĩ đại nhất thợ thủ công, đại lò luyện thiết kế cùng kiến tạo giả, Tạng Tạng ngươi có như vậy huy hoàng lịch sử vì cái gì không nói a?”</p>
+<p>“Có cái gì hảo thuyết.”</p>
+<p>Tạng Tạng cúi đầu.</p>
+<p>“Nại lâm đã ch·ế·t, ch·ế·t ở hạch bạo kỷ nguyên sau thứ 10 năm, bởi vì thừa nhận rồi thành thị kiến tạo trung cao tần phóng xạ, hắn cùng một ít dũng sĩ ch·ế·t ở phế thổ thành. Bất quá được hưởng ích lợi người thu hồi cho hắn vinh dự, hiện tại hắn bị gọi phế thổ tội nhân, sử thượng nhất ác liệt trá khinh giả, đại kẻ lừa đảo nại lâm.”</p>
+<p>“Ta không phải nại lâm, ta cũng không biết ta tính cái gì, ta tỉnh lại liền có được nại lâm ký ức, cũng không sợ phóng xạ. Nại lâm ly thế đã qua 300 năm. 300 năm, hắn xương cốt đại khái đã sớm bị phân giải. Cho nên, ta đoán ta đại khái là hắn chế tạo ra vật dẫn…… Hoặc là mặt khác gì đó, thay thế hắn đi chờ đợi một cái hắn muốn nhìn đến kết quả.”</p>
+<p>Tạng Tạng nói này đó thời điểm, Tần Lục tươi cười biến mất.</p>
+<p>Hắn không nghĩ tới nại lâm chuyện xưa thế nhưng là cái bi kịch, một cái vì phế thổ thành mà hiến thân người, cuối cùng lại bị hắn phù hộ đồng bào nhóm vứt bỏ, thừa nhận ô danh cùng phỉ báng, khó trách Tạng Tạng không yêu gặp người.</p>
+<p>“Nại lâm nguyện vọng……”</p>
+<p>Tần Lục dừng một chút, thử hỏi.</p>
+<p>“Là làm phế thổ công dân tự sản hơi nước, khôi phục trên mặt đất thành sinh thái tuần hoàn sao?”</p>
+<p>Nghe hắn nói như vậy, Tạng Tạng kinh ngạc nâng lên mắt.</p>
+<p>Hắn gật gật đầu.</p>
+<p>“Không nghĩ tới ngươi thế nhưng đoán được.”</p>
+<p>“Ngươi nếu đoán được, kia ta nói liền không trái với quy tắc.”</p>
+<p>“Đây là nại lâm thiết tưởng, thông qua đem nhân thể tự tuần hoàn khảm nhập đến mặt đất đại tuần hoàn, vì đại lò luyện duy trì bích chướng cung cấp năng lượng, thong thả chữa trị bị phá hư sinh thái liên.”</p>
+<p>“Bất quá hắn thất bại.”</p>
+<p>“Hắn không có thất bại.”</p>
+<p>Tần Lục khẽ lắc đầu.</p>
+<p>“Ngày đầu tiên cùng ngày thứ ba tế điển, tới ăn cơm cái kia nửa máy móc người, hắn liền đã từng bởi vì sung sướng mà sinh ra nhất định hơi nước, này liền chứng minh, tự sản hơi nước là được không.”</p>
+<p>“Ta chưa nói không thể được.”</p>
+<p>Tạng Tạng cúi đầu.</p>
+<p>“Nhưng loại này phương pháp cũng không thể kéo dài, hơn nữa rất nhiều người đều không tiếp thu hơi nước đạt được không xác định tính, vì đạt được hơi nước mà mạo bị phóng xạ nguy hiểm, đến cuối cùng có chút người ngược lại sẽ phát sinh hơi nước giảm bớt vấn đề.”</p>
+<p>Tạng Tạng dừng một chút, lại nói tiếp.</p>
+<p>“Căn cứ nại lâm nghiên cứu, tự sản hơi nước cùng cảm xúc giá trị có quan hệ, chính diện cảm xúc sẽ mang đến hơi nước tăng trưởng, mặt trái cảm xúc ngược lại sẽ hao tổn, nhưng này cũng không phải thông dụng quy tắc, hắn còn không kịp nghiệm chứng ý nghĩ của chính mình, người liền bởi vì quá liều phóng xạ qua đời.”</p>
+<p>“Lúc sau mấy năm, phụ trách kiến tạo cùng tìm kiếm đồ ăn dũng sĩ lục tục bởi vì phóng xạ cùng ô nhiễm qua đời, vì thế mọi người đều cảm thấy khai cương thác thổ tràn ngập nguy hiểm cùng gian khổ, không ai gánh vác bất luận cái gì giảm bớt hơi nước nguy hiểm đến trên mặt đất thành, cho nên nơi này đã bị từ bỏ.”</p>
+<p>“Bất quá nại lâm rốt cuộc để lại không ít tài nguyên, đông một khu phát hiện năng lượng cao hoá thạch quặng, khai thác ra tới khoáng thạch có thể cấp đại lò luyện cung cấp năng lượng, vì thế đông một khu vùng núi bị đào thành hầm, dọc theo mạch khoáng một đường xuống phía dưới, vẫn luôn kéo dài đến thành phố ngầm.”</p>
+<p>“Không ai nguyện ý đi xử lý nước bẩn, vì thế nước bẩn bị thẳng bài tiến tây khu hải dương, còn có rừng rậm, thảm thực vật, có thể làm nguồn năng lượng đều đút cho đại lò luyện, lại sau lại chính là các ngươi này đó tha hương người.”</p>
+<p>“Phế thổ thành nguồn năng lượng đã tiếp cận khô kiệt, mà đại lò luyện sinh ra bích chướng cùng hơi nước đều ở một khắc không ngừng tiêu hao, nếu không có tân năng lượng nơi phát ra, thành phố này thực mau liền sẽ mất đi bảo hộ, bại lộ ở bên ngoài chân chính phế thổ trung.”</p>
+<p>Nói tới đây, Tạng Tạng dừng một chút, trên mặt tràn đầy mỏi mệt.</p>
+<p>“Những người đó, đã làm tốt cái này nhất hư tính toán, thành phố ngầm chính là tân thành lũy, tập trung sở hữu tài nguyên.”</p>
+<p>“Nhưng là, lại có thể kiên trì bao lâu đâu?”</p>
+<p>Tần Lục im lặng.</p>
+<p>Hắn tưởng an ủi Tạng Tạng, nhưng lại không biết nên nói như thế nào, chỉ phải cường cười nói.</p>
+<p>“Cũng không cần như vậy bi quan đi, phế thổ quy tắc mời người chơi đến thành phố ngầm truyền thụ đồ ăn chế tác phương pháp, này còn không phải là muốn tự lực cánh sinh sao?”</p>
+<p>Nghe hắn hỏi cái này, Tạng Tạng trên mặt lộ ra một cái so với khóc còn khó coi hơn tươi cười.</p>
+<p>“Tự lực cánh sinh, đó là cái gì?”</p>
+<p>“Thói quen ngồi mát ăn bát vàng người, ai nguyện ý chân chính trả giá đại giới, cho dù là bé nhỏ không đáng kể lao động?”</p>
+<p>Hắn dừng một chút, đột nhiên hỏi nói.</p>
+<p>“Ngươi cũng muốn đi thành phố ngầm sao?”</p>
+<p>Tần Lục sửng sốt, gật gật đầu.</p>
+<p>“Đương nhiên, ta muốn nhìn xem thành phố ngầm là cái dạng gì.”</p>
+<p>“Bất quá ta không nghĩ làm bị mời tổ đi xuống.”</p>
+<p>“Ta biết.”</p>
+<p>Tạng Tạng gật đầu, trên mặt lộ ra một mạt nghi hoặc.</p>
+<p>“Các ngươi thật đúng là kỳ quái người, rõ ràng có thể hoàn mỹ mà hoàn thành nhiệm vụ, cố tình nơi chốn lưu thủ, bằng không đã sớm bị mời đến thành phố ngầm.”</p>
+<p>Nghe hắn nói như vậy, Tần Lục lắc đầu.</p>
+<p>“Không phải chúng ta kỳ quái, mà là chúng ta cũng không tưởng cuốn nhập thành phố ngầm phiền toái trung.”</p>
+<p>“Chúng ta ở cuối cùng một ngày lễ mừng sau là phải rời khỏi, chúng ta đối thành phố ngầm chính trị đấu tranh không có hứng thú, cũng không ý trở thành bị tranh đoạt mục tiêu.”</p>
+<p>“Nói thật, ta cảm thấy các ngươi ý tưởng rất kỳ quái, rõ ràng đã tới rồi nguy cấp thời khắc, vì cái gì còn muốn không ý nghĩa sự tình thượng tranh đoạt, đại lò luyện một khi dừng lại, sở hữu hết thảy không đều phải biến mất sao.”</p>
+<p>Hắn nói như vậy, Tạng Tạng thế nhưng cũng không sinh khí.</p>
+<p>Hắn nghĩ nghĩ.</p>
+<p>“Ta có thể mang các ngươi đi thành phố ngầm, thông qua đặc thù con đường, các ngươi có thể nhìn đến thành phố ngầm toàn cảnh, bất quá không thể cùng công dân tiếp xúc.”</p>
+<p>“Điều kiện đâu?”</p>
+<p>Tần Lục hỏi.</p>
+<p>“Điều kiện là các ngươi muốn nói cho ta tự sản hơi nước bí mật. Ta đã thấy thật nhiều các ngươi người như vậy, bọn họ cũng từng thành công làm ra công dân yêu cầu đồ ăn, nhưng cơm đơn cũng không đối mỗi người đều hữu hiệu, đại bộ phận người ăn qua một đoạn thời gian, sẽ không bao giờ nữa sẽ sản xuất hơi nước.”</p>
+<p>Hắn dừng một chút, lại bổ sung một câu.</p>
+<p>“Đây là nại lâm nghi hoặc, ta đến bây giờ cũng tưởng không rõ.”</p>
+<p>—— đinh.</p>
+<p>Hệ thống nhắc nhở tiếng vang lên, mười bảy hào cửa hàng thăm dò tiến độ lần nữa đổi mới.</p>
+<p>Bởi vì đại khái đoán được Tạng Tạng thân phận, Tần Lục đạt được 10% thăm dò điều, lúc sau lại bởi vì dẫn đường Tạng Tạng nói ra lai lịch cùng nại lâm quá khứ, tiến độ điều lần nữa đi tới 10%, đã đạt tới nguy hiểm khiêu chiến yêu cầu.</p>
+<p>Lần này nhưng thật ra không cần chính hắn điểm đánh, khiêu chiến vấn đề tự động kích phát, treo cao ở notebook nhất phía trên.</p>
+<p>—— nguy hiểm khiêu chiến ( 1 1 ), thỉnh ở 24 giờ nội trả lời “Nại lâm” vấn đề.</p>
+<p>—— như thế nào kéo dài mà bảo trì tự sản hơi nước?</p>
+<p>Khép lại giả thuyết notebook, Tần Lục gật gật đầu.</p>
+<p>Hắn nhìn về phía một bên Tạng Tạng, trên mặt tràn đầy thẳng thắn thành khẩn.</p>
+<p>“Ta tận lực đi. Tuy rằng có suy đoán, nhưng ta ý tưởng cũng hoàn toàn không có thể bảo đảm chuẩn xác.”</p>
+<p>“Ta tưởng đi trước nhìn xem thành phố ngầm, trong lòng ta còn có chút nghi vấn, yêu cầu đi thành phố ngầm nghiệm chứng một chút.”</p>
+<p>“Không thành vấn đề.”, Tạng Tạng rất thống khoái gật gật đầu, mang theo hắn đi vào hậu viện phòng chất củi, sau đó kéo ra hầm cái nắp.</p>
+<p>“Đây là một cái duy tu giếng, có thể liên thông đến thành phố ngầm chủ quản nói, nguyên bản là nại lâm vì điều chỉnh thử thành phố ngầm tuyến ống hệ thống mà kiến tạo, 300 năm như cũ có thể sử dụng.”</p>
+<p>“Ta ngẫu nhiên cũng sẽ đi xuống nhìn xem, bên trong không có người, phế thổ thành hết thảy đều là tự động, chỉ cần đại lò luyện không đình chỉ vận chuyển, này bộ máy móc liền sẽ không xuất hiện trục trặc.”</p>
+<p>“Bất quá các ngươi đi xuống lúc sau muốn bảo trì an tĩnh, không cần bị công dân nhóm phát hiện.”</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong47.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong49.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "ta-dua-pho-ban-lam-xay-dung-ta-co-mot-toa-mo-khoi-dao";
+const NOVEL_TITLE = "Ta dựa phó bản làm xây dựng / Ta có một tòa mô khối đảo";
+const CHAPTER_TITLE = "Chương 48 module đảo";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>
