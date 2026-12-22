@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>CHAP 52 ĐỤNG CHẠM</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        ABOUT MIND (어바웃 마인드)
+      </h1>
+      <div class="novel-meta">
+        <span>CHAP 52 ĐỤNG CHẠM</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong51.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong53.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>“Tưởng có xuất phát điểm tương đồng mà nghĩ rằng hoàn cảnh cũng y hệt nhau thì đúng là một cú lừa. Cò trắng với cò lửa dẫu có sải bước giống nhau đến đâu, thì làm sao dám đánh đồng chúng là một được? Cậu ta là sinh ra đã có sẵn, còn tôi chỉ đang cố hết sức để bám víu lấy mà thôi. Mọi thứ trong tay cậu ta là những phần hiển nhiên tô điểm cho cậu ta rực rỡ hết mức, trong khi những gì tôi nắm giữ chẳng qua chỉ là thứ vô giá trị như một ngọn cỏ. Chẳng mang lại chút thỏa mãn nào mà chỉ đè nặng lên cơ thể tôi mà thôi.”</p>
+<p>Thế nhưng, Han Young Ji chẳng biết gì cả, cậu ta kiên quyết lắc đầu.</p>
+<p>“Nói gì thế? Tôi thấy hai người ngang ngửa nhau thôi mà. Thậm chí người có hoàn cảnh khá khẩm hơn phải là cậu chứ nhỉ? Cậu ta… cái đó… có cái đó đâu cơ chứ.”</p>
+<p>Đúng lúc cơn bực bội chuẩn bị chực trào thì trước vẻ ngập ngừng chẳng dám nói rõ ra của Han Young Ji, cái cảm giác bị bóp nghẹt trong lồng ngực tôi bỗng chốc được giải tỏa. Thay vào đó, một dấu hỏi lớn bất chợt trồi lên.</p>
+<p>“Cái đó là cái gì?”</p>
+<p>Người nãy giờ vẫn huyên thuyên trôi chảy bỗng dưng im bặt. Cặp mắt cậu ta đảo liên hồi đầy khó xử khiến tôi tự hỏi liệu đây có phải là lời nói cần phải liếc sắc mặt người khác mới dám thốt ra không. Trông nó có vẻ hơi giống với khoảnh khắc lúc nãy khi cậu ta lỡ miệng thốt ra hai từ “rác rưởi” rồi vội vàng mím chặt tịt miệng lại, thế là tôi vô thức thốt lên.</p>
+<p>“… Mặt dày hả?”</p>
+<p>Trước câu hỏi cẩn trọng của tôi, một tiếng phụt bật ra. Ha ha ha, cười một trận sảng khoái xong cậu ta liền cười khúc khích hồi lâu. Nhìn Han Young Ji đang cười rạng rỡ, tôi quyết định phớt lờ sự vô lễ của cậu ta. Thỉnh thoảng vẫn hay có chuyện này. Bị phán xét chỉ qua vẻ bề ngoài mà người ta nhìn thấy ở tôi. Thật ra tôi chẳng có nổi bản lĩnh để đáp trả những chuyện thế này. Bởi vì nếu muốn thế thì tôi buộc phải phơi bày bản thân ra trước ánh sáng.</p>
+<p>“Hủy câu nói chê cậu nhạt nhẽo lúc nãy nhé! Cậu buồn cười vãi chưởng luôn ấy, Hee Su à.”</p>
+<p>Han Young Ji cười suốt cả quãng đường leo cầu thang, đến khi lên tới hành lang thì thở hồng hộc đầy vất vả. Cho nên, có đúng ý của cậu ta là mặt dày hay không đây? Ngay trước khi tôi há miệng định hỏi, Han Young Ji – kẻ nãy giờ vừa ngước nhìn hành lang vừa điều hòa nhịp thở – bỗng chớp mắt một cách kỳ quặc rồi quay phắt đầu về phía tôi.</p>
+<p>“Thế tôi đi trước đây. Mai lại cùng đi đổ rác tái chế nhé.”</p>
+<p>Mailạicùngđiđổráctáichếnhé. Vứt lại một câu nhanh như bắn rap, Han Young Ji ném phắt chiếc thùng đựng rác cạnh thùng rác rồi phi thân lao vun vút vào lớp học của mình ở cuối hành lang. Tôi ngẩn ngơ nhìn chằm chằm cánh cửa sau đang đóng sầm lại trong vô vọng rồi chuyển hướng nhìn ra hành lang. Và chính khoảnh khắc đó, tôi đã hiểu vì sao Han Young Ji lại phải vội vã chuồn lẹ đến vậy.</p>
+<p>Ngay trước cửa lớp 8. Ý tôi là đứng ngay trước cửa lớp chúng tôi, Yoon Seo Joo đang đứng tựa người vào cửa chờ đợi. Ngậm viên kẹo mút trong miệng, cậu ta nhìn chằm chằm về hướng này.</p>
+<p>Hàaa, một tiếng ngáp dài nhỏ xíu thoát ra, cậu ta dùng đốt ngón tay đang cong lại day day khóe mắt rồi mấp máy khẩu hình miệng.</p>
+<p>Lại đây.</p>
+<p>“…”</p>
+<p>Sao lúc nào cũng ra lệnh thế không biết… Vừa lầm bầm phàn nàn tôi vừa cất bước. Yoon Seo Joo đứng thẫn thờ dõi theo bóng dáng tôi đang tiến lại gần, và mãi cho đến khi tôi áp sát chỉ còn cách hai bước chân, cậu ta mới cất lời hỏi.</p>
+<p>“Ai thế?”</p>
+<p>Ánh nhìn hững hờ lướt về phía cuối hành lang rồi nhanh chóng dời lại lên người tôi.</p>
+<p>“Chẳng phải cậu ấy là người quen của cậu à? Là Han Young Ji ấy….”</p>
+<p>“Tôi biết chứ, nhưng là quan hệ thế nào.”</p>
+<p>“… Chỉ là có quen biết thôi.”</p>
+<p>“Cậu cũng quen biết khối đứa đấy nhỉ, Hee Su.”</p>
+<p>“Cậu không có quyền nói câu đó đâu.”</p>
+<p>Trước lời phản bác của tôi, Yoon Seo Joo cười nhạt một tiếng. Cậu ta chớp chớp đôi mi rũ rượi vì mệt mỏi rồi nhẹ nhàng vươn tay tóm lấy cổ tay tôi. Đoạn, cậu ta bắt đầu mân mê nghịch ngợm cổ tay tôi. Đó là một cử động thân mật quen thuộc cứ hở ra là cậu ta lại làm. Cánh tay tôi vô thức run rẩy trước hành động chẳng có gì là to tát ấy. Bởi vì vị trí bị tóm trúng lại đúng ngay chỗ vết bầm tím to bằng nắm đấm.</p>
+<p>“Á…”</p>
+<p>Phát ra tiếng rên rỉ đau đớn quả thực là một sai lầm rõ mười mươi. Lẽ ra tôi phải nhịn mới đúng. Khoảnh khắc ấy tôi đã không sao chịu nổi cơn đau dội thẳng vào giác quan. Yoon Seo Joo – kẻ chậm chạp quan sát sự tình với vẻ mặt chậm rãi – vẫn giữ nguyên sắc mặt bình thản như không có chuyện gì xảy ra. Gương mặt cậu ta mang vẻ uể oải một cách kỳ lạ. Kỳ thi đã kề cận sát nút thế mà vẫn ngủ ngon lành được cơ à. Quả nhiên tôi không thể đồng tình nổi. Rằng giữa tôi và tên này có điểm gì giống nhau… Tôi cố tỏ ra tự nhiên đón nhận ánh mắt săm soi đang dán chặt lên người mình rồi cất lời.</p>
+<p>“Buông ra.”</p>
+<p>“Sao nào.”</p>
+<p>“Sao cái gì mà sao. Người ta bảo buông ra thì cần phải có lý do à?”</p>
+<p>Đúng là hết chỗ nói nổi mà. Tôi lạnh lùng đáp trả, thế nhưng trong ánh mắt đối diện bỗng lóe lên một tia sáng rực rỡ. Khoảnh khắc tiếp theo, tròng mắt Yoon Seo Joo bừng lên thứ sức sống tràn trề, cậu ta càng lúc càng siết chặt cổ tay tôi hơn nữa. ‘Mẹ kiếp, đau quá.’ Tôi cố nén chặt câu chửi chực trào trong cổ họng. Sao lại thế này chứ. Thấy tôi cau mày khó chịu, Yoon Seo Joo cong khóe môi mỉm cười.</p>
+<p>“Càng bảo không được làm thì tôi lại càng muốn làm hơn cơ-”</p>
+<p>Đó là một nụ cười đượm vẻ trêu chọc. Đang lắc lư cánh tay bị siết đau điếng, cậu ta nhân đà kéo giật cả tay lẫn eo tôi ngã nhào vào lòng mình. Trông tư thế chẳng khác nào một kẻ cao lớn hơn đang lao từ đằng sau ôm chầm lấy tôi. Ngay khoảnh khắc tấm lưng tôi dính chặt vào cơ thể cậu ta, tôi vô thức nín thở. Đây là lần đầu tiên có chuyện này xảy ra. Dù cổ tay hay bờ vai chúng tôi có chạm nhau bao nhiêu lần đi nữa, nhưng việc bị ôm trọn lấy thế này thì đây là lần đầu tiên. ‘Mẹ kiếp. Mẹ kiếp.’ Những lời chửi thề cuồn cuộn trào dâng.</p>
+<p>“Cậu đang làm cái trò gì thế. Buông ra. Không buông à?”</p>
+<p>“Ừ… không buông đấy.”</p>
+<p>Mùi hương cơ thể ấm áp bất ngờ ập đến khiến tầm mắt tôi bỗng chốc trở nên mờ mịt. ‘Thật sự luôn đấy, giữa hành lang thế này, mẹ kiếp, cậu đang làm cái quái gì thế hả.’</p>
+<p>Tôi cuống cuồng đảo mắt quan sát xung quanh, thế nhưng chẳng có lấy một ai cảm thấy kỳ lạ trước một Yoon Seo Joo đầy vẻ hứng thú và một Kim Hee Su đang giãy nảy lên vì ghét bỏ cả. Bọn họ dường như chỉ nghĩ đơn giản đó là một nghịch ngợm giữa những đứa bạn thân thiết với nhau mà thôi. Quả là trong cái rủi có cái may. Tôi gồng cứng người vặn vẹo để thoát ra. Đương nhiên là hành động ấy chẳng mang lại chút tác dụng gì.</p>
+<p>“Tránh ra xem nào, á thật đấy. Cậu bị điên à? Cậu là biến thái chắc?”</p>
+<p>“Chắc vậy.”</p>
+<p>Mặc kệ đời, cậu ta cứ bám dính lấy tôi như đỉa đói. Những vết thương bị đè nén không thương tiếc đang gào thét vì đau đớn. Tôi vừa lầm bầm chửi thề thì tiếng cười khẽ vang lên. Giọng nói mang theo sự ngứa ngáy làm vành tai tôi nóng bừng lên. Ngay cả trong hoàn cảnh này mà bản thân vẫn cứ nhạy cảm phản ứng lại thế này, xem chừng kẻ biến thái thực ra không phải là cậu ta mà chính là tôi mất rồi. Tâm trí tôi phát ra tiếng còi báo động trước màn tiếp xúc nóng đến mức bỏng rát. Nguy hiểm thật đấy. Thực sự là… rất nguy hiểm. Sau một hồi giãy giụa hết sức bình sinh, cuối cùng tôi cũng đẩy được tên đó ra.</p>
+<p>Phắt, dùng hết sức lực mới gạt được kẻ đó ra xa, tôi lùi lại phía sau hai ba bước. Trong lúc tôi thở hổn hển vì đã vắt kiệt sức lực, Yoon Seo Joo – kẻ vừa bị đẩy ra xa – bĩu môi hờn dỗi.</p>
+<p>“Cậu quá đáng thật đấy. Đến mức phải nổi da gà lên cơ à.”</p>
+<p>“Đương nhiên chứ còn gì nữa? Ghê tởm chết đi được, cậu đang giở cái trò gì thế hả.”</p>
+<p>“Ghê tởm á?”</p>
+<p>Kẻ vừa hỏi vặn lại nghiêng đầu sang một bên trông có vẻ vô cùng khó hiểu.</p>
+<p>“Lạ thật.”</p>
+<p>“…”</p>
+<p>“Hee Su à, không thể nào có chuyện đó được.”</p>
+<p>Kỳ lạ thật đấy – Yoon Seo Joo lầm bầm lặp đi lặp lại. Đó là một giọng điệu gượng gạo có chủ đích. Tôi lập tức nhận thức được ý nghĩa đằng sau câu nói của cậu ta. Không thể nào có chuyện đó được. Đám con trai bình thường thì không nói làm gì, nhưng riêng tôi thì đời nào có chuyện đó.</p>
+<p>Nói một cách ngắn gọn, đó là một lời ẩn ý rằng tôi không giống với những đứa con trai bình thường khác.</p>
+<p>“Này, Yoon Seo Joo. Cậu thực sự…!”</p>
+<p>Sự trêu chọc dai dẳng khiến máu trong người tôi dồn hết lên não. Đó là một thứ hơi nóng hoàn toàn khác với lúc nãy. ‘Đồ chó chết’. Tôi ném cho cậu ta một cái lườm sắc lẹm, Yoon Seo Joo nở nụ cười gian xảo rồi tót ngay vào lớp mình. Tôi đứng ngây ra trước một đòn tấn công nằm ngoài dự tính. ‘Phải làm sao để giết chết cái tên khốn này đây…?’ Sau khi vừa hậm hực hít thở mạnh vài cái vừa trừng trừng nhìn cánh cửa sau của lớp 7, cuối cùng tôi đá mạnh một cú vào bức tường hành lang rồi bước thẳng vào lớp.</p>
+<p>**********</p>
+<p>Kể từ sau chuỗi sự kiện diễn ra ở hành lang, Yoon Seo Joo vẫn thỉnh thoảng sán lại gần tôi. Cổ tay hay bờ vai thì khỏi phải bàn, có lúc cậu ta bám dính lấy tôi trông như một con koala, hay có những hôm còn bất ngờ tóm lấy vòng eo tôi khi tôi đang đi ngang qua hành lang. Và thế là, không lần nào là tôi không nổi giận, còn Yoon Seo Joo thì lại trưng ra nụ cười đầy vẻ đắc ý trước phản ứng đó của tôi. Trông cậu ta có vẻ cực kỳ hào hứng với sự cáu kỉnh của tôi. Cậu ta vốn là cái thể loại có sở thích vô cùng lớn lao trong việc trêu chọc tôi nên tôi cũng chẳng thấy có gì lạ lẫm cho cam.</p>
+<p>Chỉ là năm lần bảy lượt tôi đều xui xẻo. Ý tôi là thời điểm lúc đó quá ư là không đúng lúc. Vừa hay lại đúng vào cái khoảng thời gian ngay sau khi tôi bị bố quật cho một trận, thế nên mỗi lần bị cậu ta tóm lấy là tôi lại phải trải qua những khoảng thời gian kiên nhẫn đến cùng cực. Ngặt nỗi cái tên quỷ quái nổi tiếng với khả năng đọc vị sắc bén khiến người ta phải nể sợ ấy lại cứ vô tâm đúng vào những lúc thế này. ‘Tôi cầu xin cậu, dù chỉ là trong một thời gian ngắn thôi cũng đừng làm thế nữa’ – cuối cùng vì không thể chịu đựng nổi nên tôi đành mở lời van nài cậu ta.</p>
+<p>‘Cậu chịu nghe tôi một điều kiện đi, rồi tôi sẽ chấm dứt mấy cái trò này một cách gọn gàng luôn cho xem.’</p>
+<p>Và đó là câu trả lời vang lên từ phía Yoon Seo Joo vào lúc ấy. Điều kiện cơ đấy. Chẳng lẽ để dập tắt mấy cái trò mèo này của cậu ta mà tôi lại phải nhún nhường đồng ý cả điều kiện nữa sao. Cảm giác uất ức dâng trào ngút ngàn, nhưng vì ôm cái tâm lý thà vớ lấy cọng rơm cứu mạng còn hơn nên tôi đành gật đầu.</p>
+<p>‘… Điều kiện gì?’</p>
+<p>‘Đến nhà tôi chơi đi.’</p>
+<p>‘Hả?’</p>
+<p>‘Cậu điếc à? Tôi phát âm rõ mồn một thế cơ mà.’</p>
+<p>‘…’</p>
+<p>‘Tôi bảo, là, đến, nhà, tôi, chơi, đi.’</p>
+<p>Cái tên này, mỗi từ cậu ta thốt ra đều cố tình dằn từng tiếng một cách đầy chủ đích. Dù đó chẳng phải là ý tưởng hay ho gì đối với một kẻ vừa hạ quyết tâm phải giữ khoảng cách như tôi, nhưng vì tương lai trước mắt sắp sửa ập đến, đó cũng chẳng phải là một yêu cầu quá đáng đến mức không thể chấp nhận. Tất cả cũng chỉ vì sự bình yên và an toàn cho cái thân này mà thôi.</p>
+<p>‘Biết rồi. Thi xong tôi sẽ ghé nhà cậu chơi một chuyến. Thế là được chứ gì?’</p>
+<p>‘Không phải lúc đó, dứt khoát phải là tuần này. Ngày mai cậu sang luôn đi.’</p>
+<p>‘Cái đó…. Cái đó thì không được. Cậu không biết tuần sau là thi rồi à?’</p>
+<p>‘Thế thì sang học bài đi. Cùng học với nhau ấy.’</p>
+<p>‘…’</p>
+<p>‘Hả?’</p>
+<p>‘…’</p>
+<p>‘Không phải ngày mai thì không thỏa thuận gì nữa đâu đấy.’</p>
+<p>***********</p>
+<p>“… Rốt cuộc là mình đang làm gì ở đây thế này.”</p>
+<p>Bầu trời trong xanh. Trái ngược hoàn toàn với khung cảnh ấy là những cơn gió lạnh thấu xương đang thổi vù vù, còn tôi thì đang đứng thẫn thờ trước chiếc cổng lớn bề thế. Dù biết là nhà cậu ta cũng gần thôi, nhưng mãi đến tận hai mươi phút trước tôi mới lết xác đến được trước ngôi nhà của Yoon Seo Joo – nơi vốn dĩ còn gần hơn trong tưởng tượng. Tôi đã rời khỏi nhà từ một tiếng trước. Rõ ràng là đã bước ra khỏi nhà rồi đấy, thế nhưng đôi chân cứ trơ ra chẳng tài nào lê bước nổi theo đúng địa chỉ mà cậu ta đưa, thế là tôi đành đi vòng vèo đến trường học, tạt qua cả khu vui chơi, ngó nghiêng khắp khu phố rồi lãng phí một khoảng thời gian dài cho đến tận lúc này mới chính thức đặt chân đến nơi đây.</p>
+<p>Những ngón tay vốn đã chần chừ đến cả chục lần lúc này lại tiếp tục khựng lại trước nút bấm chuông cửa. Tôi chưa kịp chuẩn bị tâm lý mà lại phải đường đột đến nhà cậu ta sớm thế này. Quả nhiên là một điềm gở.</p>
+<p>Bất cứ điều gì mới mẻ được khám phá thêm về cậu ta đối với tôi vốn dĩ chưa bao giờ là một chuyện dễ chịu. Hơn nữa, ngôi nhà lại là một không gian mang đậm tính cá nhân, nơi phơi bày vô số khía cạnh riêng tư nhất của một con người. Bản thân việc nghĩ đến cảnh Yoon Seo Joo ăn, ngủ và sinh hoạt ở chốn này thôi cũng đã khơi gợi lên trong tôi một thứ khát vọng kỳ quái vô cùng. Chỉ riêng thực tế đó thôi cũng đủ khiến lồng ngực tôi cứ cuộn lên từng hồi bồn chồn, nên tôi cứ lần lữa mãi mà chẳng dám bước vào.</p>
+<p>“… Chỉ học bài rồi chuồn lẹ thôi. Nhất định chỉ học bài thôi đấy.”</p>
+<p>Đó suy cho cùng cũng chỉ là một địa điểm để học tập mà thôi. Tự lẩm bẩm để trấn an bản thân, cuối cùng tôi cũng giơ tay bấm chuông cửa. Chẳng mấy chốc, cánh cổng lớn kêu “tách” một tiếng rồi mở toang ra. Thậm chí còn chẳng có lấy một tiếng hỏi “ai đấy ạ” quen thuộc.</p>
+<p>Tôi liếc mắt nhìn khe cửa đang hé mở rồi chậm rãi bước vào. Chậm chạp lê bước cho đến tận trước hiên nhà thì cánh cửa đột ngột bật mở hệt như thể đã chờ sẵn từ lâu. Phủ lấp qua khung cửa ấy là bóng hình Yoon Seo Joo – người mà tôi mới chạm mặt hôm qua – đang nghiêng đầu mỉm cười chào tôi.</p>
+<p>“Cậu bảo là ăn trưa xong sẽ qua cơ mà, sao mà đến muộn thế?”</p>
+<p>“…”</p>
+<p>“Từ nhà cậu đến nhà tôi đi bộ chắc chưa đầy 10 phút nữa mà.”</p>
+<p>Càu nhàu vài câu xong, cậu ta cứ thế thản nhiên bước lững thững vào trong nhà. Tôi chẳng buồn liếc mắt nhìn ngó xung quanh lấy một lần, cứ thế cắm chặt tầm mắt vào tấm lưng của Yoon Seo Joo rồi lầm lũi bước theo sau.</p>
+<p>“Cậu định học ở đâu?”</p>
+<p>Vừa lê dép lẹt xẹt, cậu ta vừa quay đầu lại nhìn trước câu hỏi của tôi. Yoon Seo Joo liếc nhìn chiếc cặp tôi đang đeo, rướn người sát hơn để xác định độ dày của chiếc cặp rồi thở hắt ra một tiếng.</p>
+<p>“Chà…”</p>
+<p>“…”</p>
+<p>“Cậu thực sự định đến đây để học cơ à.”</p>
+<p>Yoon Seo Joo cười như thể không thể tin nổi rồi hất cằm về hướng có cầu thang.</p>
+<p>“Phòng khách tầng hai. Cậu lên đó trước đi.”</p>
+<p>Nói xong, Yoon Seo Joo bước thẳng vào khu vực bếp. Tôi đứng ngẩn ra nhìn tấm lưng rộng ấy một lúc lâu rồi mới hướng thẳng tầm mắt về phía trước và tiến về hướng cầu thang. Tôi nhanh chóng bước lên lầu, đặt chiếc cặp xuống bên chiếc bàn ở phòng khách, và vừa định ngồi phịch xuống ghế sofa thì khựng lại. Ánh mắt tôi dán chặt vào khung ảnh được treo trên tường sofa.</p>
+<p>“… Ơ?”</p>
+<p>Lời tuyên thệ sẽ không nhìn bất cứ thứ gì bỗng chốc trở nên vô nghĩa. Nói là nhìn thì chi bằng bảo là bị cướp mất tầm mắt thì đúng hơn. Dù đó chỉ là một bức ảnh gia đình bình thường chẳng có gì đặc biệt, nơi bố mẹ và các con quây quần bên nhau một cách hòa thuận.</p>
+<p>Phải. Là ‘các con’.</p>
+<p>Cậu ta không hề ở một mình. Yoon Seo Joo lúc đó chắc chừng mười tuổi đang đứng cùng ba đứa con gái khác. Tôi đưa mắt lướt qua ba đứa bé gái đang đứng cười khúc khích quanh Yoon Seo Joo thuở nhỏ. Hai đứa đứng phía sau có gương mặt giống nhau đến ngạc nhiên, và cả đứa bé ngồi bên cạnh nữa – cả ba đều trông y hệt Yoon Seo Joo. Cặp mắt phượng cong dài và cả khóe miệng khi cười nữa. Một bức ảnh khiến tâm trạng người ta trở nên vui vẻ chỉ bằng việc ngắm nhìn đang được treo trên ghế sofa.</p>
+<p>“… Là gì thế nhỉ.”</p>
+<p>Trong lúc tôi đang tò mò đưa mắt quan sát xung quanh, tôi phát hiện ra một chiếc tủ trưng bày. Tôi tiến lại gần kiểm tra chiếc tủ đầy ắp những khung ảnh… quả nhiên, dù nhìn vào bức ảnh nào cũng thế. Bố mẹ, ba đứa con gái, và Yoon Seo Joo cùng tồn tại một cách hạnh phúc trong khung hình. Điểm khác biệt duy nhất chính là độ tuổi. Bắt đầu từ những bức ảnh hồi còn là trẻ sơ sinh cho đến lứa tuổi trông giống học sinh tiểu học. Đủ mọi khoảnh khắc của Yoon Seo Joo đều nằm gọn trong chiếc tủ trưng bày đó.</p>
+<p>Rõ ràng lúc trước cậu ta bảo mình là con một cơ mà.</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong51.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong53.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "about-mind";
+const NOVEL_TITLE = "ABOUT MIND (어바웃 마인드)";
+const CHAPTER_TITLE = "CHAP 52 ĐỤNG CHẠM";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

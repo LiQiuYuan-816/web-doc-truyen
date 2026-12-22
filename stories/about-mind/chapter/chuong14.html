@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>CHAP 14</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        ABOUT MIND (어바웃 마인드)
+      </h1>
+      <div class="novel-meta">
+        <span>CHAP 14</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong13.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong15.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Phòng Mỹ thuật được kê bàn theo kiểu ghép hai chiếc bàn đôi đối diện nhau tạo thành một cụm bốn người. Nhờ việc ngồi theo thứ tự bảng chữ cái, Kwon Sang Ho – người ngồi đối diện với tôi – đang làm bài thực hành mỹ thuật dở bỗng ngẩng lên hỏi:</p>
+<p>“Cậu với Yoon Seo Joo là thân nhau hay là ghét nhau thế?”</p>
+<p>Nghe thấy cái tên chẳng mấy vui vẻ gì lọt vào tai, tôi khựng lại. Cái tên mà tôi đã phải nhọc lòng cố quên đi. Khẽ thở dài một tiếng rồi nhìn về phía trước, tôi bắt gặp vẻ mặt bán tín bán nghi của Kwon Sang Ho. Thấy Yoon Seo Joo niềm nở tìm đến tôi thì hẳn là cậu ta tưởng hai đứa thân thiết lắm, nhưng trông thái độ của tôi thì lại thấy có gì đó sai sai. Thảo nào từ nãy tới giờ cứ thấy cậu ta trưng ra bộ mặt nghiêm trọng, chắc hẳn là sau khi chứng kiến cảnh tượng hai đứa tôi ở ngoài hành lang thì cậu ta đang tự mình vắt óc suy ngẫm đây. Tôi dứt khoát đáp:</p>
+<p>“Không thân.”</p>
+<p>Ngồi bên cạnh tôi, Kim Tae Kyung từ lúc nào chẳng hay cũng đang lén lút liếc nhìn sang. Thấy hắn có vẻ cũng tò mò không kém, tôi bèn gằn từng chữ nhắc lại thêm một lần nữa:</p>
+<p>“Đã. Bảo. Không. Thân.”</p>
+<p>“… Làm gì mà trừng mắt đỏ ngầu lên nói câu đó ghê vậy.”</p>
+<p>Trước cái gật đầu đầy e dè của Kim Tae Kyung, tôi ngoắt đầu quay đi chỗ khác. Đôi môi dưới bất giác bĩu ra phụng phịu. Rõ ràng là chẳng có tí ti thân thiết nào cơ mà.</p>
+<p>Sau đó, tôi cặm cụi vẽ lên giấy vẽ thêm vài phút, nhưng ký ức cứ liên tục chiếm trọn lấy tâm trí rốt cuộc khiến tôi phải cắn chặt môi. Cơn đau đầu lại ập tới.</p>
+<p>‘Đáng yêu thật.’</p>
+<p>Lần trước khi chạm mặt nhau nơi hành lang, Yoon Seo Joo rõ ràng đã thốt ra câu nói xàm xí kinh hoàng đến thế. Hắn đăm đăm nhìn tôi rồi khi lướt qua người, hắn chắc chắn đã nói câu đó. Rằng đ… đáng… yêu. Xét theo bất kỳ phương diện nào thì câu đó là nhắm vào tôi, thế nhưng tôi vẫn cố chối bỏ, tự nhủ đời nào hắn lại nói với mình mấy lời như vậy. Tôi vừa mới chật vật làm ngơ cho qua, ai ngờ người tính không bằng trời tính.</p>
+<p>Ai mà ngờ nổi hắn lại dám thẳng thừng thốt ra câu đó ngay trước mặt tôi chứ.</p>
+<p>Cúi nhìn tờ giấy vẽ đã loang lổ đủ sắc màu, tôi ngẩng đầu lên. Kwon Sang Ho tự lúc nào đã lại mải miết tập trung vào bức vẽ của cậu ta. Đăm đăm quan sát đôi tay đang thoăn thoắt của Kwon Sang Ho một hồi, tôi mở lời:</p>
+<p>“Kwon Sang Ho.”</p>
+<p>Kwon Sang Ho chỉ khẽ nhướng mắt ngước nhìn tôi. Sau một thoáng chần chừ, tôi khẽ hỏi cậu ta:</p>
+<p>“Tôi… có thuộc dạng đáng yêu không?”</p>
+<p>Lời vừa dứt, Kwon Sang Ho lập tức ngẩng phắt đầu dậy, cơ mặt nhăn nhúm lại như thể vừa nghe thấy thứ âm thanh gớm ghiếc nhất trần đời. Cả đứa bạn ngồi ở vị trí chéo góc nãy giờ im lặng vẽ tranh lẫn Kim Tae Kyung đều đưa mắt nhìn tôi bằng vẻ mặt chết lặng vì hoang đường.</p>
+<p>“Cậu bị điên à.”</p>
+<p>“Mẹ kiếp. Tôi biết thừa là tôi vừa nói một câu quái gở rồi.”</p>
+<p>Đối diện với vẻ mặt thối hoắc của Kwon Sang Ho, tâm trạng của tôi cũng thối rữa theo. Vừa rồi tôi đã thốt ra thứ lời lẽ điên khùng gì vậy trời. Tôi cũng nhăn nhó mặt mày rồi nhấn mạnh từng chữ:</p>
+<p>“Quên đi.”</p>
+<p>“Không bảo thì tôi cũng quên. Cái thằng điên này.”</p>
+<p>Phớt lờ Kwon Sang Ho đang há hốc mồm với vẻ mặt tràn ngập khinh bỉ, tôi rũ mi nhìn xuống. Mặt dày giả bộ chăm chú cắm cúi vẽ tranh, Kwon Sang Ho lẩm bẩm chửi thề vài tiếng rồi cũng cắm mắt trở lại tờ giấy vẽ của cậu ta.</p>
+<p>Phải rồi. Đây mới là phản ứng của một người bình thường. Cái loại có thể tỉnh bơ thốt ra mấy câu đáng yêu này nọ với một đứa con trai cùng tuổi như Yoon Seo Joo quả nhiên chẳng bình thường chút nào.</p>
+<p>Tôi tự biết thân biết phận mình. Nỗi bất hạnh kéo dài từ thuở ấu thơ đã sớm thức tỉnh tôi trước hiện thực trần trụi, và nhờ đó tôi đã lớn lên thành một thiếu niên có khả năng nhìn nhận bản thân một cách vô cùng khách quan. Cứ đà này, tôi chắc chắn sẽ lớn lên thành một người cằn cỗi chẳng có chút cảm xúc mộng mơ.</p>
+<p>Một kẻ như tôi, ngay cả bản thân tôi cũng tự thấy chẳng có lấy nửa nét đáng yêu nào. Cười cũng chẳng biết cách cười cho tử tế, tính tình thì gai góc như thể thiếu mất một chiếc đinh ốc, cả cuộc đời tôi chỉ biết nói dối từ ngày này sang tháng nọ – một kẻ vô vị.</p>
+<p>Chỉ là một thằng nhóc nam sinh cấp ba tầm thường chẳng có gì nổi bật. Một kẻ chỉ có thế mà thôi.</p>
+<p>“…”</p>
+<p>Thế nhưng tại sao. Mẹ kiếp.</p>
+<p>Cớ sao hắn lại thốt ra mấy lời đó với tôi chứ?</p>
+<p>Dù có lùi cả trăm bước thì tôi vẫn chẳng thể nào hiểu nổi. Rõ ràng là hắn cố tình muốn trêu ngươi tôi, chắc chắn không sai vào đâu được. Chẳng phải thế sao? Nếu không phải muốn bắt nạt tôi thì là cái gì chứ. Chắc chắn đây chỉ là màn kéo dài của trò làm bộ thân thiết đầy ngứa mắt suốt mấy ngày qua. Bởi vì cứ mỗi lần nhìn thấy tôi, gương mặt hắn lúc nào cũng hiện lên vẻ khoái trá như thể tìm được trò vui chết đi được.</p>
+<p>‘Trông ngốc nghếch lắm.’</p>
+<p>Nếu thế thì lý do kia cũng hoàn toàn ăn khớp. Hẳn là việc trêu chọc tôi, ngắm nhìn dáng vẻ ngơ ngác của tôi mang lại cho hắn niềm vui thích. Bất chợt, cảnh tượng hắn hôn người khác mà tôi từng chứng kiến ở tòa nhà mới lại hiện về. Khi ấy hắn bật cười như thế có lẽ cũng cùng một lý do. Là vì thấy bộ mặt ngây ngô của tôi nực cười quá đỗi. Những mảnh ghép một khi đã bắt đầu ăn khớp thì cứ thế nối đuôi nhau về đúng vị trí của chúng.</p>
+<p>Xưa nay tôi vẫn luôn tò mò rốt cuộc điều gì đã khơi dậy sự hứng thú của hắn, ai ngờ lý do lại chỉ thuần túy vì trò tiêu khiển tầm thường đến thế. Đúng là nực cười hết chỗ nói.</p>
+<p>Một đứa trẻ chơi đùa với món đồ chơi ưa thích của mình. Hoặc là, một người chủ vừa vuốt ve chọc ghẹo thú cưng vừa chờ đợi phản ứng từ nó.</p>
+<p>Chẳng phải rành rành ra là bộ dạng như thế hay sao.</p>
+<p>Rầm.</p>
+<p>“Á, mẹ ơi. Hết hồn! Gì thế!”</p>
+<p>“Giật cả mình.”</p>
+<p>Tôi dùng nắm đấm đang run lên bần bật đập mạnh xuống mặt bàn. Cú đập đau điếng đến mức ứa cả nước mắt. Thế nhưng cơn thịnh nộ cuộn trào trong đầu tôi đã hoàn toàn lấn át cơn đau ấy.</p>
+<p>‘Tưởng tôi là con cún cho cậu đùa giỡn chắc. Cái thằng dở người này.’</p>
+<p>Tôi gục mạnh cái đầu đang đau nhức vì phẫn nộ xuống mặt giấy vẽ. Bầu không khí ngột ngạt lập tức bao trùm lấy không gian. Người phá vỡ khoảng lặng ấy chính là Kwon Sang Ho:</p>
+<p>“… Này Kim Tae Kyung à. Tôi bỗng nảy ra một suy nghĩ này.”</p>
+<p>“Suy nghĩ gì thế, Sang Ho.”</p>
+<p>“Tôi nghĩ có khi nào Kim Hee Su cắm đầu học nhiều quá nên cuối cùng phát điên rồi không….”</p>
+<p>“Tôi hoàn toàn đồng tình.”</p>
+<p>Mặc kệ những lời bàn tán dội vào sau gáy, tôi cố tình bịt chặt lỗ tai. Tôi chẳng muốn nghĩ ngợi thêm bất cứ điều gì nữa. Ai cho phép hắn mở mồm nói mấy câu đáng yêu này nọ với tôi cơ chứ. Cái đồ chó chết. Hắn tưởng hắn là ai chứ.</p>
+<p>Đúng là đồ xúi quẩy đáng ghét…</p>
+<p>Âm thầm rủa xả trong bụng, tôi cứ thế nằm gục mặt suốt một hồi lâu. Đầu óc nóng bừng vì cơn đau nhức, trong lồng ngực tôi dâng lên một nỗi bức bối ngút ngàn. Cảm giác khó chịu mơ hồ ấy cứ kéo dài mãi không thôi. Dù cho tiết Mỹ thuật đã kết thúc, nó vẫn cứ bám riết lấy tôi, rất lâu, rất lâu về sau.</p>
+<p>*****************</p>
+<p>Khác với dự báo thời tiết rằng mưa sẽ tạnh sau buổi chiều, những giọt mưa vẫn rả rích kéo dài cho tới tận giờ tan trường. Trong suốt khoảng thời gian ấy, tôi vẫn tiếp tục bị Yoon Seo Joo hành hạ theo cái cách chẳng giống bắt nạt mà lại là bắt nạt.</p>
+<p>Giờ tan trường cuối cùng cũng đến sau bao mòn mỏi ngóng chờ. Mùi nước mưa ngai ngái nồng nặc mùi gỉ sét bao trùm, đâu đó giữa dãy hành lang hỗn loạn đông đúc học sinh qua lại tứ phía, tôi lại rơi vào một cuộc đấu mắt chẳng hề có trong dự tính.</p>
+<p>“Này này. Cậu có nhìn chằm chằm như thế thì cái ô bay mất cũng đâu có tự quay về được?”</p>
+<p>“…”</p>
+<p>“Cứ đi thôi. Tôi che cho cậu tới đằng trước kia là được chứ gì.”</p>
+<p>Ô của tôi không cánh mà bay.</p>
+<p>Cái ô tôi đã cẩn thận cắm vào ống cắm sau khi trở về từ phòng Mỹ thuật bỗng biến mất tăm. Học sinh đã lấy hết ô của mình mang về, thứ duy nhất còn trơ trọi lại chỉ là một chiếc ô nilon trong suốt đã hỏng từ thuở nào. Đúng là ma xui quỷ khiến. Dù có lục lọi nhìn quanh ngó quất khắp nơi thì sự thật vẫn chẳng hề thay đổi. Tôi khẽ thở dài một tiếng rồi ngẩng đầu lên, Kwon Sang Ho với gương mặt sốt ruột lại tiếp tục hối thúc tôi:</p>
+<p>“Trước khi vào lớp học thêm tôi phải ăn hamburger nữa đấy. Đã bảo là tôi phải đi gấp rồi mà?”</p>
+<p>Đối với Kwon Sang Ho thì chiếc hamburger còn quan trọng hơn cả việc bạn mình bị mất ô hay sao? Cố nén câu hỏi ‘Tôi hay là hamburger?’ chực trào nơi đầu lưỡi, tôi khó nhọc nhấc đôi chân đang chôn chặt tại chỗ. Thấy vậy, khuôn mặt Kwon Sang Ho lập tức tươi tỉnh trở lại, lon ton bám sát theo tôi.</p>
+<p>“Phải thế chứ. Đi nhanh là đúng rồi. Dưới sảnh Cha Dong Hyuk cũng đang đứng đợi nữa.”</p>
+<p>Tôi thầm nghĩ may mà mình đã không hỏi câu đó. Nếu mà hỏi thật, dám chắc 99% câu trả lời tôi nhận được sẽ là hamburger. Tôi liếc xéo hắn một cái rồi vịn tay vào lan can cầu thang. Nghĩ cho cùng thì lời Kwon Sang Ho nói cũng chẳng sai chút nào. Có trừng mắt nhìn chằm chằm thì cái ô mất tích cũng chẳng tự quay về, vả lại dưới sảnh Cha Dong Hyuk cũng đang đứng đợi một mình.</p>
+<p>Trong lúc cẩn thận bước từng bước xuống những bậc cầu thang trơn trượt, tôi ngẫm nghĩ về tung tích của chiếc ô. Liệu có ai đó cầm nhầm do sơ ý, hay là có kẻ mang theo mưu đồ nào đó mà lấy đi? Nếu là vế trước thì đáng lẽ phải có một chiếc ô khác bị cầm nhầm để lại trong ống cắm, vậy nên khả năng cao là vế sau.</p>
+<p>Là ai được chứ? Tôi vắt óc nghĩ ngợi nhưng chẳng thể nhớ ra ai đặc biệt. Tôi đâu có xích mích lớn với ai, cũng chưa từng gây thù chuốc oán với người nào. Hay chỉ đơn giản là một đứa nào đó không có ô, tiện chân đi ngang qua hành lang nên táy máy thó mất?</p>
+<p>Cứ cho là như thế nhưng nơi đáy lòng tôi vẫn vương lại chút cảm giác lợn cợn không yên. Thế nhưng dù có nát óc suy đoán thế nào, tôi cũng chẳng nghĩ ra một cái tên cụ thể. Cực chẳng đã, tôi đành ôm mối hoài nghi ấy bước xuống tầng 1 của tòa nhà chính. Và rồi cả tôi lẫn Kwon Sang Ho đều ngơ ngác vô cùng. Bởi lẽ Cha Dong Hyuk – người luôn đứng đợi chúng tôi ở tầng 1 – lại chẳng thấy tăm hơi đâu.</p>
+<p>Khi tôi gọi điện thoại, đầu dây bên kia vang lên giọng đáp ấp úng:</p>
+<p>– Ờ… xin lỗi cậu nhé, Hee Su à. Hôm nay vì bài tập về nhà nên tôi phải tạt qua nhà một lát rồi mới đi học thêm được, thế nên tôi về trước mất rồi.</p>
+<p>“À, ừ. Tôi biết rồi. Vậy hẹn mai gặp nhé.”</p>
+<p>Tôi kết thúc cuộc gọi ngắn ngủi với Cha Dong Hyuk, rồi nép sát vào người Kwon Sang Ho, chật vật cùng cậu ta bước ra khỏi trường dưới một chiếc ô.</p>
+<p>“Rồi cậu về nhà bằng cách nào?”</p>
+<p>“Chắc bắt taxi về thôi. Cậu che cho tôi tới trạm xe buýt là được.”</p>
+<p>Cổng trường khi chúng tôi đến nơi đã đông nghịt học sinh đứng chờ xe buýt. Số người từ bỏ ý định đi xe buýt mà chuyển sang bắt taxi cũng nhiều vô kể. Hừ. Bật ra một tiếng rên rỉ ngán ngẩm, tôi khó khăn lắm mới chen chúc vào được bên trong trạm xe buýt. Trong lúc đó thì gấu quần của tôi cùng khắp nơi trên bộ đồng phục đã ướt sũng tự lúc nào. Tâm trạng của tôi lúc này đích thị là chạm đáy tồi tệ.</p>
+<p>“Cậu bắt taxi về đấy nhé? Xe buýt của tôi tới rồi.”</p>
+<p>“… Ừ. Đi đi. Đi ăn hamburger của cậu đi.”</p>
+<p>“Này, tôi đi đây nhé!”</p>
+<p>Kwon Sang Ho nãy giờ sốt ruột dậm chân tại chỗ liền nhanh nhảu nhảy tót lên xe buýt. Ba chuyến xe buýt nối đuôi nhau cập bến khiến dòng người xô đẩy một đợt lớn. Tôi ngồi xuống mép băng ghế ở trạm chờ vừa vơi bớt người, chậm rãi thở phào một hơi. Cứ thế này ngồi đợi cho đám đông vãn bớt rồi hẵng đi có khi lại là phương án hay hơn.</p>
+<p>Trạm xe buýt chẳng mấy chốc lại hỗn loạn bởi những đợt học sinh vừa túa ra từ cổng trường. Phủi qua loa những vệt nước đọng trên quần áo, tôi phóng tầm mắt ra phía lòng đường. Lộp bộp, lộp bộp. Những hạt mưa nặng hạt dội xuống các vũng nước đọng, tạo nên từng đợt sóng gợn lăn tăn. Lắng nghe tiếng mưa rơi hỗn độn, cõi lòng tôi bỗng phẳng lặng đến lạ. Tuy ghét cay ghét đắng việc bị nước mưa bắn bẩn ướt át, nhưng bản thân cảnh tượng trời mưa thì tôi lại khá thích. Tôi cứ ngồi đó ngắm nhìn quang cảnh trước mắt chẳng rõ đã bao lâu, cho tới khi một chuyến xe buýt ghé trạm rồi rời đi, những âm thanh ồn ào bỗng truyền đến tai. Và ngay sau đó, chỗ trống bên cạnh tôi bị đè chặt xuống.</p>
+<p>“Mẹ kiếp, ông trời bị thủng một lỗ rồi hay sao ấy. Mưa cái đéo gì mà kinh thế không biết.”</p>
+<p>Kẻ vừa huých mạnh vào vai tôi rồi ngồi thụp xuống sát rạt bên cạnh chính là Hwang Seok Hoon. Từ người tên đang buông những tiếng chửi thề khàn đặc ấy xộc lên một mùi thuốc lá nồng nặc. Thứ mùi hăng hắc xuyên qua mùi ẩm ướt của nước mưa xộc thẳng vào cánh mũi khiến mặt tôi bất giác nhăn nhúm lại. Liếc mắt nhìn sang, bên cạnh Hwang Seok Hoon là đám học sinh ban Tự nhiên đứa thì tôi chỉ biết tên, đứa thì đến tên tôi còn chẳng rõ, đang lục tục kéo nhau bước vào trạm xe buýt. Trong số đó có cả thằng mũi to. Lũ rác rưởi đầu gấu. Chẳng tài nào ngửi nổi mùi thuốc lá quen thuộc ấy, tôi khẽ thở dài một tiếng rồi đứng dậy. Ngay khoảnh khắc đó, tôi cảm nhận được Hwang Seok Hoon đang ngoắt đầu trừng mắt ngước nhìn tôi.</p>
+<p>“Gì đấy? Nhìn ngứa mắt vãi cả lồn.”</p>
+<p>“Hả? Mày nói gì? Sao thế?”</p>
+<p>“Không… Cái thằng chó này nó thở dài thườn thượt rồi né tao kìa.”</p>
+<p>Hầu hết đám học sinh ăn chơi lêu lổng ở trường tôi đều tự nhận vào ban Xã hội, nhưng cũng có một số ít trường hợp hiếm hoi dạt sang ban Tự nhiên. Một trong những ví dụ điển hình chính là cái tên trước mắt này và thằng mũi to bên cạnh hắn. Ánh mắt đầy tính thù địch của Hwang Seok Hoon như đè nặng lên khóe mắt tôi. Rõ ràng là hắn muốn gây sự. Thấy tôi không hề lảng tránh ánh mắt, hắn lầu bầu chửi rủa điều gì đó. Thằng mũi to vội túm lấy cánh tay hắn như để can ngăn:</p>
+<p>“Này, này. Đợi tí đã. Bố nó…”</p>
+<p>Lời của thằng Mũi To đứt quãng tại đó. Khi hắn ra hiệu bằng mắt, Hwang Seok Hoon liền khịt mũi cười khẩy một cách khinh bỉ:</p>
+<p>“Biết rồi. Bố nó nhiều tiền vãi lồn chứ gì. Thì đã sao?”</p>
+<p>“Thôi bỏ đi. Tự dưng mày bị cái gì thế hả?”</p>
+<p>“Mẹ kiếp. Tại cái thằng lồn này làm người ta tụt mẹ hết cả hứng….”</p>
+<p>Thật là cạn lời. Rốt cuộc tôi đã làm cái gì chứ? Bản thân đang bực bội vì nước mưa dính nhớp thì chớ, hắn ngồi bên cạnh huých vào người tôi, tôi ngửi thấy mùi thuốc lá nồng nặc nên đứng dậy, thế mà cũng khiến hắn thấy tụt hứng được à? Sao tự dưng lại vô duyên vô cớ gây sự thế hả?</p>
+<p>Nỗi uất ức cùng cơn bực dọc bỗng chốc bùng lên. Tôi cố giữ vẻ mặt bình thản, trừng mắt nhìn Hwang Seok Hoon, trong khi thằng mũi to đứng phía sau liên tục ra hiệu bằng mắt bảo tôi mau đi đi. Cậu ta dùng khẩu hình bảo:</p>
+<p>‘Giờ nó đang điên đấy. Cứ đi đi. Đi đi.’</p>
+<p>Dĩ nhiên là tôi chẳng có ý định nghe theo. Tại sao tôi phải trốn tránh xung đột với Hwang Seok Hoon mà rời khỏi chỗ này cơ chứ? Người đến đây trước là tôi, còn lũ đến sau là bọn họ cơ mà. Nếu muốn can ngăn đánh nhau thì đáng lẽ phải lôi cổ Hwang Seok Hoon rời khỏi đây mới đúng chứ?</p>
+<p>Lòng tự ái bắt đầu ngóc đầu dậy một cách bướng bỉnh. Bỏ ngoài tai lời can ngăn của thằng mũi to, tôi chỉ nhìn thẳng về phía trước. Cứ mặc xác coi chúng như không khí đi. Xem hắn làm gì được tôi.</p>
+<p>“Buông tao ra coi. Mẹ nó chứ…. Nhiều tiền thì làm cái đéo gì được tao?”</p>
+<p>Hwang Seok Hoon nhổ toẹt một bãi đờm ngay dưới chân tôi. Nhìn bãi đờm rơi suýt soát sát cạnh chiếc giày đang bị nước mưa ngấm dần, đôi mày tôi chầm chậm nhíu chặt lại. Quyết tâm phớt lờ lúc ban đầu bỗng chốc trở nên vô nghĩa, một góc dây thần kinh trong tôi bị cào xước dữ dội. Tôi dời tầm mắt cúi xuống nhìn Hwang Seok Hoon lần nữa, hắn lập tức nhướng mày khiêu khích:</p>
+<p>“Uầy, nhìn cái bản mặt trừng mắt lườm tao kìa.”</p>
+<p>“Này. Thôi đi, cả hai đứa.”</p>
+<p>“Phải đấy. Thôi đi. Kim Hee Su à, tôi bảo cậu mau đi đi cơ mà.”</p>
+<p>Đám nam sinh trong hội bắt đầu lục tục can ngăn. Những học sinh xung quanh cũng tò mò đưa mắt liếc nhìn về phía này. Mấy học sinh khác không muốn dính dáng vào rắc rối, vừa đánh hơi thấy bầu không khí bất thường liền lập tức né sang hướng khác. Trước lời giục mau đi đi của thằng mũi to, tôi vẫn một mực giữ im lặng, lạnh lùng cúi nhìn Hwang Seok Hoon.</p>
+<p>“Thôi cái đéo gì mà thôi. Nhìn cái bản mặt thằng chó này là biết nó có thèm thôi đâu.”</p>
+<p>Hwang Seok Hoon lại nhổ thêm một bãi nước bọt xuống sát mũi chân tôi. Máu trong đầu tôi bốc lên ngùn ngụt. Tôi vốn là một kẻ theo chủ nghĩa phi bạo lực, thế nhưng đôi khi trong đầu tôi lại không kìm được mà hiện lên những ảo tưởng bạo lực nằm ngoài ý muốn. Chẳng hạn như lúc này đây.</p>
+<p>Ảo tưởng về việc vung một cú đấm thật mạnh, giáng thẳng vào sống mũi của Hwang Seok Hoon.</p>
+<p>“Thằng đần này. Bày đặt giữ chút sĩ diện hão đấy à? Nhìn cái biểu cảm gớm chưa kìa, muốn giết người tới nơi rồi đấy? Hả?”</p>
+<p>Hắn bảo là tâm trạng không tốt cơ đấy. Rõ ràng là bản mặt hắn đang điên cuồng muốn kiếm chuyện đánh nhau thì có. Nói một cách dễ hiểu thì tôi xui xẻo đụng phải của nợ rồi. Xui xẻo đến tận mạng.</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong13.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong15.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "about-mind";
+const NOVEL_TITLE = "ABOUT MIND (어바웃 마인드)";
+const CHAPTER_TITLE = "CHAP 14";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

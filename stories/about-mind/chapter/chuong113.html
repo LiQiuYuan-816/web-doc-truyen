@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>12. Chiếc gương vỡ</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        ABOUT MIND (어바웃 마인드)
+      </h1>
+      <div class="novel-meta">
+        <span>12. Chiếc gương vỡ</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong112.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong114.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Cuộc xô xát diễn ra vào giờ nghỉ trưa chưa đầy mười phút đã làm náo loạn cả trường. Seo Gyu Min bê bết máu được đưa lên xe cấp cứu, còn Yoon Seo Joo với chiếc áo sơ mi trắng tinh nhuốm đầy vết máu thì bị gọi thẳng lên phòng giáo viên. Trận đánh nhau của hai người đã trở thành một chủ đề bàn tán vô cùng thú vị đối với đám học sinh vốn đang chán ngán vì phải ôn thi.</p>
+<p>‘Nghe bảo hai đứa đó đánh nhau đấy. Ôi trời, điên thật. Thế ai thắng? Yoon Seo Joo. Cậu ta thắng đấy. Điên rồ thật sự, đệt. Bạn tao tận mắt nhìn thấy bảo Seo Gyu Min chẳng kịp trở tay tí nào luôn.’</p>
+<p>Tin đồn cứ thế lan truyền chóng mặt. Sự thật thì đó không phải là một cuộc ẩu đả mà là một trận đánh đập một chiều, nhưng chẳng có ai đứng ra đính chính cái chi tiết nhỏ nhặt ấy cả. Mọi người chỉ đơn thuần bàn ra tán vào trước một chủ đề nóng hổi hiếm hoi vừa xảy ra mà thôi.</p>
+<p>“Nào, nào. Trật tự hết đi. Mau về lớp! Tụ tập ở đây làm cái gì thế. Hả?”</p>
+<p>Hay tin muộn màng, các giáo viên vội vàng đứng ra thu dọn tàn cuộc. Giữa lúc các thầy cô đang lau sạch những vệt máu loang lổ trên sàn lớp học và giải tán đám học sinh, thầy chủ nhiệm xuất hiện với gương mặt tái nhợt đến lạ. Có vẻ thầy đang khá lúng túng trước sự cố bất ngờ này. Thế nhưng tôi cũng chẳng có tư cách gì để cười nhạo thầy. Bởi chính bản thân tôi lúc này cũng đang mất hết hồn vía.</p>
+<p>Suốt cả ngày hôm đó, với tâm trạng thấp thỏm không yên, cứ mỗi giờ ra chơi tôi lại lảng vảng trước cửa phòng giáo viên và phòng tư vấn. Thứ đáp lại tôi hết lần này đến lần khác chỉ là tiếng quát lạnh lùng của thầy giáo đang đi tuần quanh khu vực phòng giáo viên: ‘Cậu kia, không mau quay về lớp đi à?’</p>
+<p>“Chà, đệt. Nghe bảo Seo Gyu Min bị đánh một chiều tơi tả luôn đấy? Trông cũng hơi tội nghiệp.”</p>
+<p>“Này. Thằng đó thì có gì mà tội nghiệp? Tao thấy hả dạ vãi ra ấy chứ.”</p>
+<p>Lần thứ ba bị quát lớn, tôi chần chừ quay trở về lớp học vẫn còn đang nhốn nháo. Ồn ào nhất chính là đám học sinh ăn trưa xong sớm và quay về lớp đúng lúc sự việc xảy ra. Như thể đang kể lại một câu chuyện anh hùng ca, xung quanh mấy đứa nhân chứng đang huyên thuyên thuật lại sự việc là vô số ánh mắt tò mò bám chặt lấy.</p>
+<p>“Lần đầu tiên tao thấy có người đánh nhau ghê rợn đến mức đó đấy.”</p>
+<p>“Lúc đó mà Kim Hee Su không lao vào cản thì thằng ranh kia có khi đi đời nhà ma thật rồi.”</p>
+<p>“Thế rốt cuộc là tại sao lại đánh nhau thế?”</p>
+<p>“Mày không biết à? Lúc bọn tao về tới lớp là hai đứa nó đã đánh nhau sẵn rồi. Còn Kim Hee Su thì đứng ngay bên cạnh.”</p>
+<p>Trong căn phòng học lộn xộn ấy chẳng hề có lấy một chút nghiêm túc nào. ‘Thú thật thì trông cũng ngầu phết.’ Có kẻ còn thốt ra được cả câu đó thì đủ hiểu rồi đấy. Tất cả mọi người đều hưng phấn bàn tán xôn xao về lời đồn đại. Và trong câu chuyện đó, tên của tôi xuất hiện với tư cách là một nhân chứng.</p>
+<p>Không phải kẻ gây án, mà chỉ đơn thuần là một nhân chứng. Điều đó càng khiến tôi bồn chồn không yên hơn bao giờ hết. Suốt ngày hôm đó, Yoon Seo Joo giam mình trong phòng giáo viên và phòng tư vấn, không ló mặt ra ngoài cho đến tận lúc tan học. Cuối cùng, cho đến tận giờ sinh hoạt cuối ngày, tôi vẫn không thể nhìn thấy lấy một sợi tóc của cậu ta mà đành phải trở về nhà.</p>
+<p>Và ngày hôm sau. Sau một đêm trằn trọc mất ngủ, khi tôi quay trở lại trường, hành lang vẫn còn giữ nguyên vẻ náo loạn.</p>
+<p>Đúng vào lúc mọi người đang bận rộn thu dọn, xử lý hậu quả và lấy lời khai nhân chứng. Trên đường được thầy chủ nhiệm gọi xuống phòng giáo viên, tôi cuối cùng cũng chạm mặt Yoon Seo Joo đang từ phòng giáo viên đi ra để quay trở về lớp. Ngay giữa hành lang ồn ào. Tôi định phớt lờ gương mặt sau trọn một ngày mới gặp lại mà bước thẳng qua, thế nhưng khi vừa lướt ngang qua nhau, Yoon Seo Joo bỗng tóm chặt lấy cánh tay tôi, giữ im lặng một thoáng rồi hạ giọng nói thật khẽ.</p>
+<p>“Cứ đứng yên.”</p>
+<p>“…”</p>
+<p>“Đừng làm gì cả.”</p>
+<p>Tất nhiên là tôi chẳng hề có ý định nghe theo. ‘Để có lợi cho ai chứ?’ Tôi không bao giờ có ý định đổ tội mình gây ra lên đầu người khác, mà tôi cũng ghét phải mang nợ ân tình. Đặc biệt là tôi càng không muốn mang nợ Yoon Seo Joo. Bởi trong lòng tôi lúc này vẫn đang cuộn trào cảm giác bị phản bội và cơn phẫn nộ tột cùng.</p>
+<p>“Nói nhảm nhí gì thế. Đã thế thì ngay từ đầu cậu làm cái trò vô bổ đó làm gì?”</p>
+<p>Đây là chuyện tôi làm sau khi đã chuẩn bị sẵn tinh thần sẽ bị bố đánh cho thừa sống thiếu chết rồi. Bởi vì tôi nghĩ mình bắt buộc phải làm như vậy. Trong đầu tôi chỉ có duy nhất ý nghĩ phải trả lại cho Seo Gyu Min đủ mọi đau đớn y hệt như những gì hắn đã gây ra. Trước lời nói của tôi, Yoon Seo Joo khẽ để lộ một nụ cười nhạt.</p>
+<p>“Tôi nói trước kẻo cậu lại hiểu lầm, không phải vì cậu đâu.”</p>
+<p>“Cái gì?”</p>
+<p>“Chẳng qua thấy cái bộ dạng giở trò sau lưng cậu của nó chướng mắt quá nên tôi mới đánh thôi.”</p>
+<p>Như thể thấy mọi chuyện thật phiền phức, Yoon Seo Joo hơi nhíu đuôi mắt lại.</p>
+<p>“Cậu không cần phải đứng ra đâu. Tôi đã nhận tội hết rồi. Cậu có đứng ra thì cũng chẳng thể xóa bỏ sự thật là tôi đã ra tay đánh nó…”</p>
+<p>“…”</p>
+<p>“Và tôi cũng không có ý định thay đổi lời khai.”</p>
+<p>“…”</p>
+<p>“Một người gánh chẳng phải tốt hơn là hai người sao?”</p>
+<p>Giọng nói của cậu ta như đang giăng sẵn một cái bẫy ngay dưới chân tôi. Cậu ta nói thêm câu cuối như muốn trấn an.</p>
+<p>“Cũng sẽ chẳng có chuyện gì lớn xảy ra đâu.”</p>
+<p>‘Dựa vào đâu mà cậu tự tin như thế? Cậu tin vào cái gì mà dám khẳng định chắc nịch như vậy chứ?’ Khi tôi ngẩng đầu lên định cất lời chất vấn, Yoon Seo Joo đã sải bước đi xa khỏi lưng tôi tự bao giờ. Và rồi giờ phút lấy lời khai đã tới.</p>
+<p>“Thầy mong em hãy kể lại đúng những gì mình đã nhìn thấy.”</p>
+<p>Ngồi trong phòng tư vấn, tôi đã phải trải qua một cuộc đấu tranh tư tưởng lớn nhất trong đời. Giữa công lý và bất công, giữa sự thật và dối trá, giữa niềm tin và sự ngờ vực. Rốt cuộc tôi nên chọn đứng về phía nào đây? Nhìn thầy chủ nhiệm tiều tụy trước mặt, tôi vắt óc suy nghĩ đến mức đau nhức cả đầu. Và kết luận mà tôi đưa ra sau cùng chính là…</p>
+<p>“Tại em cũng chỉ vừa mới tới giữa chừng nên… em không rõ chi tiết cho lắm ạ.”</p>
+<p>“… Vậy sao?”</p>
+<p>“Vâng ạ. Nhưng mà, thưa thầy…”</p>
+<p>Đó là sự lựa chọn giữa công lý, dối trá, và cả niềm tin.</p>
+<p>**********</p>
+<p>Cuộc ẩu đả giữa hai nam sinh lớp 12 từng làm náo loạn cả trường suốt mấy ngày trời đã khép lại một cách lặng lẽ và nhạt nhẽo đến mức khó tin. Một hình thức lao động công ích trong trường có cũng như không. Hình phạt dành cho Yoon Seo Joo chỉ dừng lại ở mức đó. Và rồi một tin tức bất ngờ đã truyền tới: Seo Gyu Min sắp chuyển trường. Một cuộc bàn tán sôi nổi lập tức nổ ra xung quanh việc rốt cuộc làm sao mà tên đó lại phải chuyển trường.</p>
+<p>“Nhục mặt thế thì còn vác mặt đi học nổi nữa à?”</p>
+<p>“Với lại thằng khốn đó, nghe bảo lại vừa vỡ lở thêm vụ nữa đấy? Nghe đồn trước khi chuyển lớp tới đây, nó từng hành hạ một đứa cùng lớp cũ đến thừa sống thiếu chết luôn.”</p>
+<p>Còn một chuyện nữa cũng đã thay đổi. Vụ việc của Cha Dong Hyuk vốn tưởng sẽ bị chìm xuồng mãi mãi cuối cùng đã bị lôi tuột ra ánh sáng. Mà lại còn phơi bày một cách vô cùng thẳng thắn và chi tiết. Trước vụ bạo lực học đường bị vạch trần tường tận, chẳng những nhiều học sinh lên tiếng mà cả phụ huynh cũng gọi điện tới phản đối tới tấp. Lập trường của họ rất rõ ràng: không thể gửi gắm con cái vào một ngôi trường thiếu an toàn như vậy được.</p>
+<p>Phía nhà trường đành bất đắc dĩ phải tiến hành họp bàn về hình thức kỷ luật. Dù suy cho cùng cũng chỉ là làm cho có lệ để trấn an dư luận, nhưng chỉ riêng động thái đó thôi cũng đủ biến Seo Gyu Min thành kẻ thủ ác trong chớp mắt, trở thành đề tài bàn tán không ngớt trên cửa miệng của đám học sinh đang rảnh rỗi.</p>
+<p>“Thằng đó chẳng có lấy một ngày nào yên ổn nhỉ.”</p>
+<p>“Thế rốt cuộc là nó chuyển trường thật à?”</p>
+<p>“Nghe bảo thế. Bố nó là đại biểu Quốc hội mà. Chắc nhân dịp này tính ém nhẹm mọi chuyện cho êm xuôi luôn đây.”</p>
+<p>Rồi khi tin đồn chuyển trường lần đầu rộ lên, khắp nơi đều râm ran suy đoán rằng vì hắn vốn đã gây ra quá nhiều tai tiếng nên gia đình mới nhân cơ hội này dìm mọi chuyện xuống trong im lặng. Suy đoán đó cũng đúng phần nào.</p>
+<p>‘Nếu Yoon Seo Joo bị kỷ luật, thì em thấy hơi bất công đấy ạ… Đúng không thầy? Seo Gyu Min cũng đâu phải người trong sạch gì.’</p>
+<p>Ngay trong ngày lấy lời khai hôm ấy, tôi đã khéo léo châm chọc cách xử lý bao che tội lỗi của Seo Gyu Min từ phía nhà trường. Thầy chủ nhiệm thừa hiểu ẩn ý của tôi. Tôi không chớp mắt lấy một cái, nói tiếp.</p>
+<p>‘Tệp ghi âm đó, em vẫn còn giữ đấy ạ. Nếu nhà trường không xử lý kỷ luật đến nơi đến chốn, em sẽ phát tán hết ra ngoài.’</p>
+<p>‘Hee Su à. Nếu em tự ý làm chuyện đó thì…’</p>
+<p>‘Thầy định bảo nhà Seo Gyu Min sẽ không để yên cho em chứ gì?’</p>
+<p>‘…’</p>
+<p>‘Thầy cứ bảo họ làm thế đi. Em chẳng sợ mấy thứ đó đâu. Bởi em cũng hiểu rõ mà. Lý do thầy luôn thiên vị em, và dốc sức nâng đỡ hồ sơ đại học cho em.’</p>
+<p>‘…’</p>
+<p>‘Đâu phải vì em chăm chỉ hay học giỏi. Mà là vì gia thế nhà em thôi.’</p>
+<p>Gương mặt thầy chủ nhiệm trắng bệch, thậm chí chuyển sang vàng vọt như người bị bệnh vàng da. ‘Thầy cũng thừa biết mà. Gia đình Seo Gyu Min không đời nào dám đụng đến em đâu.’ Dù không thốt ra thành lời, nhưng chắc hẳn trong bụng thầy chủ nhiệm cũng đang nghĩ y hệt như vậy. Tiến thoái lưỡng nan, giữ im lặng suốt một hồi lâu, cuối cùng thầy mới chật vật mở lời.</p>
+<p>‘Haa… Thầy chẳng có chút quyền hành nào cả, Hee Su à. Ý thầy là bản thân thầy cũng không hề muốn làm như vậy đâu.’</p>
+<p>Phải chăng cuộc đối thoại ngày hôm đó đã ít nhiều tác động đến cách giải quyết sự việc? Tôi không rõ nội tình ra sao, nhưng có lẽ cũng chẳng phải là hoàn toàn vô can. Bởi việc các giáo viên ngấm ngầm đối xử thiên vị với số ít học sinh xuất thân từ gia đình giàu có trong trường vốn là sự thật mà tôi đã biết thừa từ lâu rồi.</p>
+<p>Sau khi chuyện vỡ lở, hẳn là thầy chủ nhiệm đã phải khốn đốn đủ đường khi bị kẹt giữa tôi, Yoon Seo Joo và gia đình Seo Gyu Min. Và kết quả của mớ hỗn độn đó chính là việc khép lại mọi chuyện trong im lặng bằng quyết định chuyển trường. Bởi đứng trên lập trường của bố Seo Gyu Min, chẳng có gì bất lợi bằng việc để chuyện này bị thổi bùng lên rầm rộ cả.</p>
+<p>Kể từ ngày hôm đó, tôi không còn nhìn thấy Seo Gyu Min ở trường thêm lần nào nữa. Có lẽ đó cũng là điều đương nhiên thôi. Hắn đã bị đánh cho nhừ tử đến mức không còn nhận ra hình dạng cơ mà. Chắc giờ này hắn vẫn còn đang phải nằm viện điều trị.</p>
+<p>Thế nhưng, có một hôm tôi đã vô tình nhìn thấy bố mẹ của Seo Gyu Min tìm đến trường. Bấy giờ ngôi trường vẫn còn đang nhốn nháo, và tôi đang đi dạo quanh khuôn viên để làm dịu bớt tâm trí rối bời. Khi đi ngang qua khu vực gần bãi đỗ xe, tôi bắt gặp một người đàn ông mặc vest đang từ trong trường bước ra với vẻ mặt hầm hầm tức giận. Chỉ cần liếc qua là tôi đã nhận ra ngay ông ta chính là bố của Seo Gyu Min. Một chính trị gia mà tôi từng thấy mặt trên truyền hình vài lần.</p>
+<p>‘Thằng khốn nạn này. Tao phải gạch tên thằng ranh này khỏi hộ khẩu mới được. Mẹ kiếp…’</p>
+<p>‘Mình à. Trước mắt cứ thu dọn hậu quả đã. Mấy chuyện này sơ sẩy một chút là lên báo như chơi đấy. Thằng nhóc lúc nãy, nghe bảo là người bên phía Haewon phải không?’</p>
+<p>‘Bà cũng biết mà? Là nhà cô con gái cả bên đó. Cái đợt ngày xưa mình từng đi dự đám tang ấy.’</p>
+<p>‘Làm sao mà tôi quên được chứ. Tôi vẫn còn nhớ như in hình ảnh đứa bé đứng ở đó ngày hôm ấy. Mẹ nó thì khóc lóc như phát điên, còn một đứa nhóc bé tẹo như thế lại mở to mắt tròn xoe, không rơi lấy một giọt nước mắt nào mà cứ ngẩng cao đầu thẳng tắp. Ý ông bảo đứa nhóc đó chính là thằng bé vừa nãy à? Sao mà… chẳng thay đổi chút nào thế không biết.’</p>
+<p>‘Ừ, đúng rồi. Lần này rắc rối to thật rồi…’</p>
+<p>Căng tai lắng nghe những giọng nói vọng lại mơ hồ từ phía bãi đỗ xe, tôi đã chật vật nghe lỏm được câu chuyện ấy. Xem ra trong quá trình đến trường giải quyết sự việc, họ đã chạm mặt kẻ gây án là Yoon Seo Joo. Tôi ngồi xổm xuống gần bãi đỗ xe, dùng ngón tay vạch vạch lên nền cát. Bởi tôi vừa vô tình nghe được một câu chuyện mà trước đây tôi chưa từng biết, và có lẽ nếu không có hôm nay thì cả đời tôi cũng sẽ chẳng bao giờ hay biết.</p>
+<p>Đám tang. Đứa trẻ ngẩng cao đầu mà không rơi lấy một giọt nước mắt. Câu nói ấy cứ đọng lại mãi trong tâm trí tôi.</p>
+<p>Câu chuyện diễn ra sau đó hoàn toàn dễ đoán. Muốn khép lại mọi chuyện một cách êm thấm nhất có thể, bố mẹ Seo Gyu Min đã giải quyết bằng cách lặng lẽ làm thủ tục chuyển trường cho con trai mình. Dù chỉ là chuyển trường thông thường chứ không phải chuyển trường bắt buộc bị ghi vào học bạ, đám học sinh trong trường vẫn coi như chẳng khác gì bị đuổi học và ra sức chửi rủa Seo Gyu Min. ‘Thằng hèn. Sống kiểu gì thế không biết? Đồ bỏ đi. Có nhiều tiền là ngon à?’ Đại loại là những lời như thế.</p>
+<p>Trái ngược lại, Yoon Seo Joo chỉ phải nhận một hình phạt nhẹ hều rồi lại ung dung xuất hiện ở trường như thường lệ. Chẳng khác gì ngày bình thường. Một cái kết hụt hẫng đến mức như muốn chứng minh cho câu nói ‘sẽ chẳng có chuyện gì lớn xảy ra đâu’ của cậu ta. Nhắm mắt gạt bỏ lòng tự tôn để tin vào lời nói đó, cái giá mà tôi nhận lại được chính là sự bình yên vô sự.</p>
+<p>Không biết đây là chuyện tốt hay xấu. Tôi chẳng rõ nữa. Nếu chỉ xét riêng việc chuyện này không lọt đến tai bố tôi, thì có lẽ đây cũng là một sự may mắn. Vấn đề duy nhất chỉ là trong lòng tôi lúc này lại thấy khó chịu đến tột cùng.</p>
+<p>“… Cậu nghĩ sao, Kim Hee Su?”</p>
+<p>Tôi vẫn đang trong tình trạng chiến tranh lạnh với Yoon Seo Joo. Chính vì thế mà mấy ngày nay tôi toàn đi bộ về nhà một mình, duy chỉ có hôm nay là ngoại lệ. Nơi đây là sân chơi trong khu phố, và người đang ngồi trên chiếc xích đu bên cạnh tôi với vẻ mặt nghiêm trọng khác hẳn ngày thường chính là Kwon Sang Ho. Kể từ sau khi biết chuyện của Cha Dong Hyuk, trông cậu ta lúc nào cũng bần thần không yên. Ngồi trên chiếc xích đu kêu cót két, cậu ta cứ dậm chân xuống đất suốt một hồi lâu, thi thoảng lại buông ra những tiếng thở dài thườn thượt.</p>
+<p>“Này. Nghe bảo là tận chín tháng trời đấy. Chín tháng liền. Suốt từng ấy thời gian cậu ấy toàn bị thằng Seo Gyu Min đánh đập. Tôi thật sự… phải làm thế nào với chuyện này đây.”</p>
+<p>Những cảm xúc hiện rõ mồn một trên gương mặt Kwon Sang Ho cũng chính là thứ mà tôi đã quá quen thuộc mỗi khi nhìn mình trong gương. Cảm giác tội lỗi, trách nhiệm, phẫn nộ và cả sự bất lực.</p>
+<p>“Tôi thật sự không hề biết gì cả… Thật đấy. Tôi không ngờ lại là vì chuyện như thế.”</p>
+<p>“… Tôi cũng vậy. Tôi cũng thế. Tôi thật sự không biết.”</p>
+<p>‘Nhưng buồn cười thật đấy. Yoon Seo Joo thì lại biết tất cả.’</p>
+<p>Điều đó khiến tôi không tài nào chấp nhận nổi. Tôi ghét Yoon Seo Joo. Ghét đến mức chán ngán. Cảm giác lấn cấn nơi góc lòng này suy cho cùng chắc là bắt nguồn từ sự khó chịu khi phải mang nợ ân tình. Bởi nhờ có cậu ta mà dù đã đánh Seo Gyu Min một trận cho hả giận, tôi vẫn chẳng phải chịu bất kỳ bất lợi nào.</p>
+<p>Bố tôi vẫn bận rộn với công việc ở công ty, còn bầu không khí trong gia đình thì chông chênh như đang bước đi trên lớp băng mỏng. Thế nhưng mọi thứ vẫn im ắng và tĩnh lặng. Cơ thể tôi cũng lành lặn không một vết xước.</p>
+<p>Dẫu vậy, chẳng thể biết được khi nào sóng gió sẽ lại nổi lên. Bởi dạo gần đây, mỗi lần vô tình chạm mặt ở nhà, bố tôi đều đang trong trạng thái giận dữ tột độ.</p>
+<p>“Không biết Cha Dong Hyuk định nghỉ học đến bao giờ nữa. Liên lạc kiểu gì cậu ấy cũng tránh mặt hết. Cậu có nói chuyện được với cậu ấy câu nào chưa?”</p>
+<p>“Tôi liên lạc thì có gì khác cậu đâu.”</p>
+<p>“… Cậu ấy… Vụ chuyển trường rốt cuộc là sao đây? Có liên quan gì đến chuyện này không?”</p>
+<p>“Cót két. Cót… két.” Tiếng dây xích đu rỉ sét nghiến vào màng nhĩ đầy khó chịu. Đó cũng là điều mà tôi đang thắc mắc. Rốt cuộc Cha Dong Hyuk sẽ ra sao đây? Mọi chuyện đã vỡ lở đến mức này rồi, tôi thật sự muốn được ngồi xuống nói chuyện thẳng thắn với cậu ta một lần. Vấn đề là Cha Dong Hyuk vẫn đang tìm cách né tránh bọn tôi. Khi mọi việc đã tạm lắng xuống và kẻ đầu sỏ cũng đã biến mất rồi, tôi không hiểu nổi cậu ta còn đang sợ hãi điều gì nữa.</p>
+<p>“Nếu cậu ấy cứ thế mà chuyển trường đi thật, thì tôi thật sự đệt… chắc trong lòng sẽ thấy trống trải lắm.”</p>
+<p>Nhìn theo cái gáy của Kwon Sang Ho đang cắm mũi giày xuống bãi cát, cúi gằm đầu đầy ủ rũ, tôi bất giác cất lời. Phía sau lưng cậu ta, ánh chiều tà đã buông xuống tự bao giờ.</p>
+<p>“Nếu Cha Dong Hyuk chuyển trường… chắc sẽ buồn lắm nhỉ.”</p>
+<p>“Cậu nói thế mà nghe được à. Đừng có làm tôi muốn khóc chứ.”</p>
+<p>“Thật tình. Cậu có bao giờ khóc đâu mà bày đặt.”</p>
+<p>“Đệt. Tôi khóc thật đấy nhé? Ngay lúc này tôi cũng có thể rơi nước mắt được luôn đấy! Chẳng qua đàn ông cả đời chỉ được khóc ba lần nên tôi mới nhịn thôi.”</p>
+<p>“Buồn cười quá đi mất. Từ hồi tiểu học đến giờ tôi đã tận mắt thấy cậu khóc biết bao nhiêu lần rồi.”</p>
+<p>Thật ra ngay tại chính nơi này tôi cũng từng nhìn thấy rồi. Là vào hồi tiểu học. Khi hai đứa mới thân thiết với nhau chưa được bao lâu, Kwon Sang Ho lúc đang chơi đùa ở đây đã vô ý trượt chân ngã từ trên cao xuống. Hình ảnh cậu ta khóc lóc ầm ĩ với hai đầu gối trầy xước tươm máu – khoảnh khắc mà ngày ấy từng khiến tôi hoảng hốt luống cuống không biết phải làm sao – giờ đây chỉ còn hiện về thật mơ hồ trong ký ức. ‘Nghĩ lại thì hai đứa mình cũng quen biết nhau lâu thật rồi nhỉ.’ Suy nghĩ đó bất chợt thoáng qua trong đầu tôi.</p>
+<p>“Nếu ngay cả tôi cũng bảo sắp chuyển trường… chắc cậu sẽ khóc thật mất.”</p>
+<p>‘Rõ ràng mình cứ ngỡ sẽ có thể bình an tốt nghiệp khỏi ngôi trường này cơ mà.’ Tôi cũng đã từng nghĩ như vậy.</p>
+<p>“Tự dưng cậu nói cái gì thế. Đừng có nói mấy lời xui xẻo như vậy.”</p>
+<p>Khoảnh khắc đó, tôi chợt nghĩ rằng gương mặt nhăn nhó đầy vẻ bất mãn của Kwon Sang Ho khi nhìn mình có lẽ sẽ còn đọng lại rất lâu trong tâm trí tôi mà chẳng thể nào phai nhòa được.</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong112.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong114.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "about-mind";
+const NOVEL_TITLE = "ABOUT MIND (어바웃 마인드)";
+const CHAPTER_TITLE = "12. Chiếc gương vỡ";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

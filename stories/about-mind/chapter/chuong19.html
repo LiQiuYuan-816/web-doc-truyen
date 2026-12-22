@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>CHAP 19 GHEN</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        ABOUT MIND (어바웃 마인드)
+      </h1>
+      <div class="novel-meta">
+        <span>CHAP 19 GHEN</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong18.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong20.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Thời gian trôi qua thật suôn sẻ. Ngày qua ngày, tôi cặm cụi học hành và bị Yoon Seo Joo hành hạ đủ điều.</p>
+<p>Suốt khoảng thời gian đó, tôi đã trở thành một trợ thủ đắc lực cho Son Ji Hye. Dù bản thân chẳng thể hiểu nổi tại sao, nhưng tôi vẫn nhiệt tình giúp đỡ Son Ji Hye khi cậu ấy cất lời nhờ vả. Biết đâu được chứ. Cứ thản nhiên giúp đỡ chuyện tình cảm của Kang Shin Woo thế này, nhỡ đâu lòng tôi sẽ dịu bớt phần nào thì sao. Biết đâu tôi sẽ thấy được dẫu chỉ một chút manh mối cho thấy điểm kết thúc thì sao.</p>
+<p>Trong quá trình tận tâm đưa ra lời khuyên cho Son Ji Hye, tôi đã bị mắng yêu một trận. Đó là câu nói tôi nghe được khi vô tình thốt lên “Cái nào cũng ổn cả” lúc chọn giấy viết thư giúp cậu ấy.</p>
+<p>“Cậu đúng là có hơi vô tâm đấy.”</p>
+<p>Tôi chẳng thấy đồng tình chút nào. Tôi vốn là người cực kỳ nhạy cảm cơ mà. Thay vì cãi lại câu đó, tôi chỉ lẳng lặng tiếp tục giúp đỡ Son Ji Hye.</p>
+<p>Nước hoa để tặng Kang Shin Woo được quyết định là loại màu xanh đậm mà Yoon Seo Joo đã chọn. Khi tôi lén lút cầm theo rồi hỏi thử, có vẻ như hyung cũng thích nhất loại màu xanh đậm ấy nên cuối cùng cậu ấy đã chốt lại loại đó. Có lẽ tôi đã thấy hơi nhẹ nhõm vì đó không phải là những chai nước hoa từng được xịt lên cổ tay mình. Bởi vì nếu chọn trúng một trong số những loại đó, cảm giác trong lòng tôi chắc chắn sẽ rất kỳ quặc.</p>
+<p>“Kim Hee Su, cùng về nhà thôi.”</p>
+<p>Đương nhiên người tôi giúp không chỉ có mỗi Son Ji Hye. Bởi vì tôi chính là một gián điệp hai mang mà. Nếu với Son Ji Hye tôi chủ yếu liên lạc qua tin nhắn, thì với Kang Shin Woo, tụi tôi thường trực tiếp gặp mặt trò chuyện ở bất cứ đâu. Có một hôm, cùng bước đi trên đường đi học về với Kang Shin Woo – người đã tìm đến tôi, tôi cất lời gợi ý:</p>
+<p>“Tặng hoa có lẽ cậu ấy sẽ thích đấy.”</p>
+<p>“Hoa á?”</p>
+<p>Kang Shin Woo nhìn tôi với vẻ mặt đầy khó hiểu. Cũng phải thôi. Tặng hoa thường dễ mang lại cảm giác quê mùa, sến sẩm mà. Tôi gật đầu xác nhận.</p>
+<p>“Ừ… Kiểu như cậu ấy có chút mong ước lãng mạn về điều đó ấy mà.”</p>
+<p>Vì cứ thấy cậu ấy mãi luyến tiếc không chịu từ bỏ việc tặng hoa nên tôi mới thắc mắc tại sao lại thế. Cho đến một hôm, tôi mới nhận ra hóa ra là vì chính bản thân cậu ấy có sự khao khát được nhận hoa nên mới làm vậy.</p>
+<p>“Thế à? Sao em lại biết chuyện đó hay vậy. Em đã hỏi thẳng em ấy à?”</p>
+<p>“Dạ không, em có hỏi gì đâu… Thì… em tình cờ biết được thôi.”</p>
+<p>Khuôn mặt Kang Shin Woo bừng sáng hẳn lên. Nhìn gương mặt hyung lấp lánh sự biết ơn, tôi thầm thấy tự hào trong lòng, nhưng rồi tâm trạng tôi nhanh chóng chùng xuống, đôi vai buông thõng. ‘Thật tình. Rốt cuộc thì mình đang tự hào vì cái gì chứ. Đúng là hết nói nổi bản thân mình mà.’</p>
+<p>Đang lững thững bước đi trong vô định thì đột nhiên Kang Shin Woo vòng tay ôm lấy vai tôi. Dù thoáng giật mình nhưng tôi cũng chẳng thấy lạ lẫm gì. Hành động bá vai bá cổ này vốn là thói quen mà hyung vẫn hay làm với tôi từ hồi nhỏ xíu.</p>
+<p>Cảm xúc mâu thuẫn đồng thời dâng lên trong lòng. Tôi vừa thích lại vừa ghét, đại loại là cảm giác như thế. Trước cái chạm quen thuộc nhưng lại khiến lòng trĩu nặng nỗi buồn, tôi cắn chặt môi, dùng móng tay ấn mạnh vào lòng bàn tay mình. Hy vọng làm thế có thể vơi bớt đi cơn đau nhói ở tận đáy lòng.</p>
+<p>“Cảm ơn em nhé, Kim Hee Su. Nếu mọi chuyện suôn sẻ, anh nhất định sẽ thực hiện cho em một điều ước.”</p>
+<p>Trong lúc day lòng bàn tay đến mức đau rát, tôi ngẩng lên thẫn thờ nhìn Kang Shin Woo – người có chiều cao xấp xỉ mình.</p>
+<p>Hồi nhỏ thì đúng là chênh lệch chiều cao khá nhiều nên hễ có cơ hội là hyung lại gác tay lên vai tôi, nhưng bây giờ thì đâu còn như trước nữa. Thế mà cánh tay anh vẫn đang choàng lấy tôi chặt chẽ nhường này lại chỉ khiến tôi thêm tủi thân.</p>
+<p>“Dạo trước chẳng phải em cứ nài nỉ đòi đi du lịch cùng anh mãi đó sao. Còn bảo đó là điều ước cơ mà. Em còn nhớ không hả?”</p>
+<p>“… Anh lôi chuyện từ đời nào ra thế hả.”</p>
+<p>“À thế à. Chuyện cũ quá rồi ư?”</p>
+<p>“Vâng. Chuyện từ đời tám hoánh nào rồi ấy.”</p>
+<p>Dù có thế thì biết làm sao đây. Dù tôi có đủ sức để hất cánh tay này ra đi chăng nữa, thì trong lòng tôi lại chẳng có lấy một chút ý chí nào để làm điều đó.</p>
+<p>“Thi đại học xong, hay là đi du lịch với anh nhé?”</p>
+<p>Nhìn Kang Shin Woo đang khúc khích cười, tôi gượng kéo khóe môi lên cười theo. Dù chẳng biết có gì đáng cười nữa. Nhưng thấy hyung đang cười mà bản thân lại cứ trưng ra cái bộ mặt đưa đám một mình thì quả thực không phải phép cho lắm.</p>
+<p>Cố nặn ra nụ cười, tôi bước xuống con đường tan trường mà trong lòng đắng ngắt.</p>
+<p>Và rồi, buổi tối chủ nhật đại sự cũng đã đến. Cuối cùng tôi cũng nhận được mấy tin nhắn từ Son Ji Hye và Kang Shin Woo – những người đã thực hiện thành công kế hoạch. Tin nhắn cảm ơn và tin nhắn hứa sẽ báo đáp. Trong số vô vàn những tin nhắn ấy, câu nói “Chỉ có mỗi mình em thôi” của Kang Shin Woo cứa sâu vào lồng ngực tôi đau nhói.</p>
+<p>************</p>
+<p>Họ đã hôn nhau rồi.</p>
+<p>Tôi lại nghe được một sự thật mà dù có chết đi sống lại tôi cũng chẳng mảy may muốn biết. Hơn nữa lại còn nghe từ chính miệng người trong cuộc.</p>
+<p>“Không, vì thấy kỳ lạ lắm chứ bộ. Cùng một ngày luôn ấy. Nên lúc anh gặng hỏi thì…”</p>
+<p>Đứng tựa người gần cánh cửa sau, tôi lẳng lặng lắng nghe lời Kang Shin Woo kể. Họ đã làm gì ở đâu, đối phương đã vui mừng nhường nào và ra sao.</p>
+<p>Rồi câu chuyện chuyển hướng sang cả tôi. Anh ấy bảo khi nhận ra tôi đã giúp đỡ cả hai bên, cả hai đã cùng ngạc nhiên thế nào. Cứ trò chuyện qua lại như thế, rồi đến lúc chia tay thì… cả hai đã hôn nhau và vân vân… Mọi chuyện là thế đấy.</p>
+<p>“Á à… Vậy sao.”</p>
+<p>Lắng nghe lời Kang Shin Woo, tôi len lén thở dài một hơi. Tâm trạng tôiquả thực vô cùng phức tạp, nhưng trông thái độ gần đây của hyung thì có vẻ như bây giờ là lúc anh ấy vui vẻ nhất. Nghĩ rằng thế cũng coi như ổn rồi, tôi không sao kìm lại được cảm giác chán nản dành cho chính mình.</p>
+<p>Đúng là cái đồ ngu ngốc hết thuốc chữa. Vừa thầm tự mắng mỏ bản thân, tôi vừa nhìn Kang Shin Woo với vẻ mặt rạng rỡ.</p>
+<p>“Hèn chi, tự dưng em lại đòi anh chọn nước hoa hộ cho.”</p>
+<p>“… Anh có thấy điều gì bất thường không ạ?”</p>
+<p>“Không. Hoàn toàn không luôn? Anh cứ nghĩ chắc là em mua quà cho ai thôi.”</p>
+<p>Hyung cười sảng khoái rồi khoác tay lên vai tôi. Dù biết bản thân không nên có những biểu hiện khác thường, nhưng cơ thể cứ cứng đờ lại khiến tôi chẳng tài nào kiểm soát nổi. Ah, thật tình chứ. Hôm nay tôi vốn không hề muốn phải trải qua thế này chút nào.</p>
+<p>Đứng giằng xé nhìn cánh tay đang vắt trên vai mình, cuối cùng tôi vẫn chẳng thể gạt ra được mà chỉ đành u uất quay mặt đi chỗ khác. Đúng lúc vô tình xoay đầu lại một cách bâng quơ. Kỳ lạ thay, ánh mắt tôi lại chạm phải Yoon Seo Joo đang đứng ở hành lang lớp bên cạnh.</p>
+<p>“Á- Cái thằng khốn này. Buồn cười vãi!”</p>
+<p>“Im mồm đi xem nào.”</p>
+<p>Mấy nam sinh lớp bên ở ngoài hành lang đang ồn ào đùa giỡn. Yoon Seo Joo đang đứng ở tận cùng nhóm người đó, tấm lưng dựa vào khung cửa sổ. Không biết hắn đã nhìn về phía này từ bao giờ, mà ngay vừa lúc tôi quay đầu lại là ánh mắt hai người giao nhau ngay lập tức. Cảm giác trào dâng ngay khi nhìn thấy hắn chính là sự bực dọc đến nghẹn cổ. Trong lòng tôi đã đủ rối bời chết đi được rồi mà sao còn phải chạm mặt cái tên này nữa chứ. Bộ hắn thuê nguyên cái hành lang này hay gì? Hắn không học hành gì à?</p>
+<p>‘Nhìn cái gì.’</p>
+<p>Tôi mấp máy môi truyền đạt trọn vẹn sự thật tâm vào đó. Với ý nghĩa rõ ràng là đừng có nhìn nữa. Thế nhưng Yoon Seo Joo không những không thu lại ánh mắt mà đột nhiên đứng thẳng người dậy, thậm chí còn sải những bước chân dũng mãnh tiến thẳng về phía này.</p>
+<p>Cái gì thế. Sao lại tiến đến đây? Hành động đột ngột ấy khiến tôi khẽ ho khan một tiếng. Yoon Seo Joo nhanh chóng tiến đến ngay trước mặt, khóe mắt cong cong nở nụ cười nhìn Kang Shin Woo.</p>
+<p>“Em chào tiền bối ạ.”</p>
+<p>“À, chào Seo Joo nhé.”</p>
+<p>Giữa lúc tôi đang cứng đờ vì ngạc nhiên trước sự xuất hiện của kẻ không mời mà đến, thì cả hai đã chào hỏi nhau khá thân thiết. Khoảnh khắc ấy tôi ngớ người nhìn Kang Shin Woo một cái, rồi nhìn sang Yoon Seo Joo, lại nhìn Kang Shin Woo, rồi cuối cùng nhìn lại Yoon Seo Joo. Gì thế này. Rốt cuộc hai người bọn họ quen biết nhau từ khi nào vậy trời?</p>
+<p>Mối quan hệ xã giao không có điểm dừng của Yoon Seo Joo giờ đây đã đạt đến mức khiến người ta phải kinh ngạc rồi đấy. … Hắn đến đây chỉ để chào hỏi vì dẫu sao cũng là người quen thôi chắc? Trong lúc tôi còn đang đờ đẫn quan sát, Yoon Seo Joo – người vừa trò chuyện lướt qua với Kang Shin Woo – bất chợt phát ra một tiếng rên rỉ “ưm”.</p>
+<p>“Nhưng mà này, tiền bối.”</p>
+<p>“Ơi?”</p>
+<p>“Đứng như thế này không thấy vướng víu lắm à?”</p>
+<p>Đúng khoảnh khắc đó, cánh tay đang quàng trên vai tôi bỗng buông thõng xuống. Không phải do tự nguyện, mà là bị tác động từ bên ngoài.</p>
+<p>Yoon Seo Joo thản nhiên gạt cánh tay của Kang Shin Woo ra, ép sát người vào tôi không một kẽ hở rồi vòng tay mình lên vai tôi. Hệt như cách mà Kang Shin Woo đã làm khi nãy.</p>
+<p>Tôi ngẩn ngơ ngước lên nhìn Yoon Seo Joo – kẻ đang tự nhiên gác tay lên vai mình. Ánh mắt chạm nhau. Gương mặt vốn mang biểu cảm mơ hồ ban nãy nay bỗng nở một nụ cười ẩn ý khi nhìn tôi. Một nụ cười chẳng khác nào kẻ phá rối chính hiệu.</p>
+<p>Cảm giác bất an bỗng chốc trào dâng.</p>
+<p>“Cậu đang làm cái quái gì…”</p>
+<p>“Hee Su ấy mà.”</p>
+<p>Giọng tôi vội vã thốt lên liền bị cắt đứt bởi một chất giọng trầm trầm. Nhanh chóng chuyển hướng ánh mắt, Yoon Seo Joo nhìn về phía Kang Shin Woo và cất lời:</p>
+<p>“Có vẻ hợp làm chỗ gác tay của em hơn là chỗ dựa của tiền bối đấy…”</p>
+<p>“…”</p>
+<p>“Anh thấy sao?”</p>
+<p>Tôi chớp chớp mắt. Đây là cái quái gì nữa chứ. Nếu chỉ xét riêng nội dung câu nói thì rõ ràng là đang khiêu khích ngầm, thế nhưng giọng điệu lanh lảnh cùng biểu cảm tươi tắn ấy lại cách xa sự khiêu khích cả vạn dặm khiến tôi chẳng thể nào hiểu nổi. Hyung hình như cũng đang bán tín bán nghi. Kang Shin Woo gượng cười, ánh mắt đảo qua đảo lại giữa tôi và Yoon Seo Joo.</p>
+<p>“Cậu em này. Khoe mình cao à? Mà hai đứa thân nhau lắm à?”</p>
+<p>“Vâng ạ.”</p>
+<p>“Không.”</p>
+<p>Hai câu trả lời vang lên cùng một lúc. Tôi trừng mắt lườm Yoon Seo Joo – kẻ đang dính sát vào người tôi như thể đang dựa dẫm. ‘Làm ơn cút đi. Cút đi. Tránh ra khỏi mặt tôi. Không, tốt nhất là cút khỏi cuộc đời tôi luôn đi thì hơn.’ Tôi vội vã giãy giụa muốn thoát khỏi tay hắn. Thật may là cánh tay của tên đó rất dễ buông ra. Thoáng nhìn cánh tay đang lững lờ giữa không trung của mình, Yoon Seo Joo khẽ nắm tay lại rồi buông lỏng, sau đó kéo thốc tôi – người đã lùi ra xa – lại gần.</p>
+<p>“Tụi em rất, cực kỳ, vô cùng, thân nhau luôn ấy ạ.”</p>
+<p>“Hả, thế á? Anh không biết đấy.”</p>
+<p>“Thế tiền bối có thân với Hee Su không ạ?”</p>
+<p>“… Hyung. Sắp đánh chuông rồi đấy. Mau lên lớp đi thôi.”</p>
+<p>Thật sự là bọn họ định giở trò gì thế này không biết. Sau khi lườm nguýt Yoon Seo Joo với cái mục đích chẳng tài nào đoán nổi, cuối cùng tôi đành giục hyung. Kang Shin Woo – người nãy giờ vẫn đứng cách một bước chân để xem kịch vui – nở nụ cười gượng gạo rồi đáp:</p>
+<p>“Anh thì thân chứ. Với Hee Su ấy mà.”</p>
+<p>“À à… Quen biết nhau lâu năm rồi à?”</p>
+<p>“Cũng mấy năm rồi chứ bộ? Là đứa em thân thiết nhất của anh đấy.”</p>
+<p>Sao tự dưng nghe câu nói ấy, tim tôi lại hẫng đi một nhịp thế này.</p>
+<p>Vươn cánh tay vừa khựng lại ra, tôi đẩy lưng hyung lên. Cất lời chào qua loa với Kang Shin Woo đang mang vẻ mặt có chút bối rối, tôi vội vàng giục anh ấy đi lên tầng trên. Ngay sau đó, tôi quay phắt lại nhìn thẳng vào Yoon Seo Joo. Đối mặt với cái vẻ mặt nhơn nhơn đó, khóe mắt tôi bỗng nóng bừng lên.</p>
+<p>“Cậu điên…”</p>
+<p>Định quát lên thật to nhưng rồi tôi khựng lại, bước đến gần hắn hơn một chút rồi hạ giọng nói nhỏ:</p>
+<p>“Cậu điên à?”</p>
+<p>Nghe vậy, Yoon Seo Joo liền giả vờ đảo mắt nhìn xung quanh một lượt rồi nói nhỏ vào tai tôi. Hệt như đang thì thầm chuyện cơ mật vậy.</p>
+<p>“Không điên.”</p>
+<p>“Cậu đang làm cái trò gì đấy hả. Ban nãy tự dưng lại đi khiêu khích hyung làm gì?”</p>
+<p>“Cậu thân với hắn đến mức nào chứ?”</p>
+<p>“Đừng có mà đánh trống lảng. Với lại sao lại nói chuyện trống không thế hả? Lại còn gọi hyung là ‘hắn’ nữa chứ.”</p>
+<p>“Vì tôi thích thế.”</p>
+<p>“Cậu đúng là điên thật rồi.”</p>
+<p>Thật quá sức tưởng tượng. Trên đời này sao lại có thể loại người ngông cuồng đến thế cơ chứ. Ừ đấy, chắc tôi phải vỗ tay khen ngợi hắn tài giỏi lắm. Trước lời chửi thề vô thức thốt ra từ miệng tôi, tên nãy giờ vẫn giữ nguyên vẻ mặt vô cảm bỗng phì cười. Bị mắng mà hắn vẫn hớn hở được cơ đấy. Lườm hắn một cái cháy mặt, tôi tiếp tục gặng hỏi:</p>
+<p>“Rốt cuộc ban nãy cậu giở chứng gì với hyung ấy hả.”</p>
+<p>Yoon Seo Joo lầm bầm như thể đang độc thoại một mình.</p>
+<p>“Tôi cũng chẳng nghĩ ngợi gì nhiều đâu… Chỉ là.”</p>
+<p>“…”</p>
+<p>“Thấy có vẻ nên làm thế thôi.”</p>
+<p>Đó là một câu nói đầy ẩn ý. Việc dùng những lời lẽ mang tính châm chọc để hất cánh tay của Kang Shin Woo ra khỏi người tôi mà lại bảo chỉ vì cảm thấy nên làm thế ư. Rốt cuộc cái câu đó có ý nghĩa gì.</p>
+<p>Cái gì mà cảm thấy nên làm thế cơ chứ?</p>
+<p>Rất muốn hỏi cho ra nhẽ nhưng tôi lại chẳng tài nào thốt lên được. Bởi vì khoảnh khắc ấy, hình ảnh của tôi lúc trước chợt hiện về trong tâm trí. … Chính bản thân tôi là kẻ từng khao khát muốn rời xa Kang Shin Woo cơ mà.</p>
+<p>Lồng ngực tôi đập thình thịch đầy hỗn loạn. Cảm giác giống như vừa nhúng đầu ngón chân xuống một vũng nước sâu hoắm mà nếu sảy chân bước vào thì sẽ tiêu đời. Nỗ lực kìm nén sự hỗn độn vừa chớm nở trong vũng bùn, thứ tôi thốt ra chỉ là một câu đáp trả hời hợt:</p>
+<p>“Cậu đang nói cái quái gì thế. Dù sao thì, đúng là đồ dở hơi. Bực mình quá.”</p>
+<p>Với vẻ mặt bình thường nhất có thể, tôi lẩm bẩm như không có chuyện gì rồi nhanh chóng chuyển chủ đề. ‘Mà nhắc mới nhớ, tiết sau của cậu là môn gì đấy?’</p>
+<p>Yoon Seo Joo không hề bắt bẻ gì thêm trước câu hỏi của tôi. Hắn chỉ cười cợt nhả như mọi khi rồi đáp lại. Tôi gượng gạo hùa theo, cố gắng đẩy lùi mối hoang mang vào tận góc khuất vô thức trong tâm trí. Cứ thế, chúng tôi tạm thời dập tắt ngọn lửa sắp bùng lên và duy trì sự bình yên vốn có. Ít nhất là… tạm thời là thế.</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong18.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong20.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "about-mind";
+const NOVEL_TITLE = "ABOUT MIND (어바웃 마인드)";
+const CHAPTER_TITLE = "CHAP 19 GHEN";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>CHAP 37</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        ABOUT MIND (어바웃 마인드)
+      </h1>
+      <div class="novel-meta">
+        <span>CHAP 37</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong36.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong38.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Hôm sau, soi mình trong chiếc gương ở phòng thay đồ, tôi thấy thân thể mình chẳng khác nào một bãi chiến trường tơi tả. Dọc theo cánh tay và tấm lưng hằn lên những vết xước dài in nguyên hình dáng của cây gậy đánh golf, thậm chí còn có cả những vết bầm tím tròn vo là “thành quả” của những cú đá bồi. Bố không bao giờ tạo ra sẹo ở những vùng da lộ ra ngoài. Thế nên mỗi khi bị đòn vào mùa hè, tôi thường hứng chịu những trận đòn tập trung chủ yếu vào lưng và đầu, còn khi vào mùa mặc quần áo dài thế này, tôi sẽ bị quật tơi bời ở mọi bộ phận ngoại trừ khuôn mặt.</p>
+<p>Cứ thế nằm bệt trên giường với một cơ thể nhức nhối ê ẩm, tôi phó mặc thời gian trôi đi vô định. Chẳng mấy chốc đã đến giờ ăn trưa. Đang thẫn thờ nhìn ra ngoài cửa sổ, tôi chợt nhớ đến một chuyện.</p>
+<p>Không biết anh thi có tốt không nhỉ.</p>
+<p>Giữa lúc này mà tôi vẫn có thể nghĩ đến chuyện đó. Rõ ràng mới hôm qua thôi, cho đến tận lúc chia tay Kang Shin Woo, tôi còn tưởng chừng như mình đang ôm trọn cả thế giới trong tay cơ mà. Rốt cuộc thì mọi chuyện đã thành ra thế này từ lúc nào chứ. Tưởng đâu dạo này vận may mỉm cười, hóa ra trên đời này làm gì có chuyện đó dành cho cuộc đời tôi. Cuộc đời nát bét này đời nào lại có chỗ cho may mắn ghé thăm…. Tôi khẽ thở dài một tiếng thườn thượt.</p>
+<p>Điện thoại đã bị tịch thu, và tôi thì chẳng thiết tha gì đến việc học hành nữa. Đó chính là sự phản kháng lớn nhất mà tôi có thể làm với bố mẹ. Từ bỏ việc học. Buông xuôi để sống trong sự uể oải. Người đến gọi tôi dậy giữa lúc tôi đang nằm lả ra vô lực ấy chính là bác giúp việc.</p>
+<p>“Mẹ bảo cháu  xuống ăn cơm kìa.”</p>
+<p>“… Bố ạ?”</p>
+<p>“Là phu nhân. Chủ tịch đã đi từ sáng sớm rồi.”</p>
+<p>Ừ nhỉ. Chắc giờ này bố đã đi làm từ lâu, tôi thật đúng là ngốc nghếch hết chỗ nói. Tôi lê tấm thân xiêu vẹo bước ra khỏi giường. Vừa bước ra khỏi phòng, lê bước chân nặng nhọc đi xuống cầu thang thì vai tôi đột ngột bị giữ chặt mà không có lấy một tiếng báo trước. Trúng ngay chỗ vừa bị bầm tím tôi nhăn mặt vì cơn đau nhói, cô giúp việc nhận ra cái giật mình của tôi liền vội vã buông tay ra.</p>
+<p>“Cái…. Cậu chủ. Cậu không sao chứ? Chuyện hôm qua…”</p>
+<p>Bác quan sát tôi với ánh mắt đượm vẻ dò xét. Tôi gượng gạo nở một nụ cười tỏ ra mình ổn.</p>
+<p>“Cháu không sao đâu ạ. Bác đừng lo. Đây cũng chẳng phải lần đầu tiên, có gì mà phải xoắn.”</p>
+<p>Bác giúp việc đăm đăm nhìn tôi bằng ánh mắt rối bời đầy phức tạp. Nhận ra đó là ánh nhìn ngập tràn sự thương hại, tôi lập tức đanh mặt lại, lạnh lùng vạch rõ ranh giới.</p>
+<p>“Bác không cần phải bận tâm đâu ạ.”</p>
+<p>Thà cứ vờ như không biết còn hơn là bày đặt thốt ra mấy lời an ủi nửa mùa. Dù gì bác ấy cũng đâu thể đưa ra cho tôi một giải pháp nào. Chẳng lẽ bác ấy thực sự không biết rằng việc nhìn tôi bằng ánh mắt thương hại đó mới chính là điều tàn nhẫn nhất đối với tôi hay sao? Đôi khi, lòng tốt còn tàn độc hơn cả ác ý. Thật sự là tôi căm ghét thứ lòng trắc ẩn giả tạo này đến tận xương tủy. Dời tầm mắt khỏi người bác giúp việc vẫn đang nhìn tôi với ánh mắt xót xa, tôi lê bước đi nốt những bậc cầu thang còn lại. May là bác ấy không nói thêm lời nào nữa.</p>
+<p>Bước vào phòng ăn, mẹ đang ngồi sẵn ở đó. Tôi đảo mắt lướt qua bàn ăn toàn những món hợp khẩu vị của mẹ rồi kéo ghế ngồi xuống. Bữa trưa diễn ra trong không khí tĩnh lặng với đúng một câu “Về rồi đấy à” của mẹ. Trong không gian yên ắng chỉ thỉnh thoảng vang lên tiếng va chạm lách cách của bát đũa, khi tôi đang ngậm đũa ăn qua loa vài miếng, mẹ nâng cốc uống một ngụm nước rồi cất lời.</p>
+<p>“Hôm qua sao lại về muộn thế.”</p>
+<p>“…”</p>
+<p>“Không thể sống yên ổn được một ngày à? Biết điều gì nên giữ thì giữ. Có khó khăn gì đâu cơ chứ. Đâu phải không biết hậu quả thảm hại thế nào mà cứ thích rước họa vào thân.”</p>
+<p>Khuôn mặt mẹ lộ rõ vẻ chán chường đến tột độ. Trong khi tôi mới là kẻ oan ức nhất đây này. Làm gì có chuyện ai đó lại đi chủ động chuốc họa vào thân chứ? Đâu phải tôi thích thú gì việc bị bố nện nhừ tử. Ai mà lường trước được cơ chứ. Rõ ràng tuần sau bố mới về cơ mà, sao ông lại đùng đùng quay về chỉ sau vỏn vẹn có hai ngày thế không biết. Im thin thít ngậm chặt miệng lại, tôi nghe thấy tiếng thở dài nhè nhẹ phát ra. Mẹ khẽ xoa trán rồi hỏi.</p>
+<p>“Đã bôi thuốc chưa đấy.”</p>
+<p>“… Rồi ạ.”</p>
+<p>“Tự lo mà quản lý cái thân mình cho đàng hoàng vào. Mất mặt chết đi được, có ho gì đâu mà cho thiên hạ biết.”</p>
+<p>“Vâng.”</p>
+<p>“Bố con lại sang Anh rồi. Hôm qua chỉ vì đột ngột có buổi tụ họp gia đình nên mới ghé về một chốc.”</p>
+<p>“…”</p>
+<p>“Thế nên mẹ cũng phải tất tả từ Busan phóng lên đây đấy. Chỉ vì con không chịu nhấc máy nên rốt cuộc mẹ cũng chẳng đi nổi. Con biết tính bố con thế nào rồi đấy? Cứ thấy có điểm gì chướng mắt là ngắt ngang, không thèm mở miệng nói lấy một câu. Cái tính kỹ tính đến mức cực đoan ấy. Thế nên con nghĩ xem ông ấy bực bội đến mức nào. Tại con xui xẻo chọn nhầm thời điểm thôi.”</p>
+<p>Cái gọi là tụ họp gia đình chính là buổi gặp mặt đầy đủ họ hàng nội tộc bao gồm cả ông bà. Nói là họp mặt gia đình cho sang mồm, nhưng thực chất đó chỉ là một chiến trường ngột ngạt và máu lạnh, nơi người ta đem chuyện con cái ra làm bàn cân để đong đếm xem nhà ai giỏi giang hơn nhà ai. Là người con út trong số bốn anh em ba trai một gái, bố cực kỳ nhạy cảm với những buổi gặp mặt kiểu đó. Thảo nào mà hôm qua bố lại nổi cơn lôi đình vô lý đến thế. Hóa ra là có uẩn khúc đằng sau đó.</p>
+<p>Tôi vô tình chơi khăm bố một cú ngoạn mục. Lẽ ra tôi phải vui mừng mới phải. Nhưng ngẫm lại thì cái giá phải trả quá ư là đày ải.</p>
+<p>“Thế mà còn dám lang thang ở ngoài đến tận giờ đó mà không thèm liên lạc.”</p>
+<p>“…”</p>
+<p>“Nói cho mẹ nghe xem nào. Con, đang lén lút làm mấy cái trò đồi bại gì ở bên ngoài đấy hả?”</p>
+<p>Ánh mắt đầy vẻ nghi ngờ của mẹ chiếu thẳng vào tôi. Phảng phất đâu đó trong ánh nhìn ấy còn mang theo cả một tia hoảng sợ. Sau cú đánh úp vỡ mặt từ người anh cả, bố mẹ tôi trở nên cực kỳ nhạy cảm với những chuyện thế này. Họ sợ rằng tôi sẽ sa ngã. Sợ rằng tôi sẽ nhiễm thói hư tật xấu hay có những biểu hiện bất thường. Sợ tôi sẽ lại dẫm lên vết xe đổ của anh trai.</p>
+<p>Bố nhạy cảm với chính bản thân sự việc đó, còn mẹ vì không muốn phải đối mặt với một ông bố đang nhạy cảm tột độ nên cũng đành hùa theo mà trở nên căng thẳng không kém. Nếu như bố bạo hành và kiềm kẹp tôi cốt là vì lợi ích của chính ông, thì mẹ lại xem tôi chẳng khác nào một đống rắc rối cần phải lưu tâm để bảo vệ sự yên bình và tĩnh lặng cho riêng mình.</p>
+<p>“Nếu ông ấy mà nổi điên lên thì người phiền phức nhất chính là mẹ đấy. Muốn dàn xếp thì khai mau trước khi quá muộn đi.”</p>
+<p>Mẹ và tôi có một điểm chung. Đó chính là không ưa nổi bố. Đối với một người mẹ như thế, tôi chẳng khác nào quả bom hẹn giờ có thể phát nổ bất cứ lúc nào. Tôi cắt ngang dòng suy nghĩ của mẹ, dõng dạc khẳng định chắc nịch.</p>
+<p>“Không có chuyện đó đâu ạ. Chỉ là… Con đi gặp bạn một chút thôi. Do trung tâm của bạn tan học muộn. Con đứng đợi nên mới về hơi muộn một chút. Con không làm chuyện gì bậy bạ đâu ạ.”</p>
+<p>“Thật chứ.”</p>
+<p>“… Thật ạ.”</p>
+<p>Đây hoàn toàn không phải là lời nói dối. Tôi thẳng thắn đối diện với ánh mắt của mẹ mà không hề chớp mắt né tránh. Thấy vậy, mẹ khẽ gật đầu rồi quay sang cầm lại đôi đũa. Vừa tiếp tục ăn cơm vừa cất lời hỏi tôi.</p>
+<p>“Hee Su này. Đừng có làm mẹ mệt mỏi thêm nữa.”</p>
+<p>“… Con biết rồi ạ.”</p>
+<p>“Không có con thì mẹ cũng đủ mệt mỏi lắm rồi.”</p>
+<p>“…”</p>
+<p>“Thế kết quả thi thế nào rồi?”</p>
+<p>“Con được hạng hai ạ. … Hạng hai toàn trường.”</p>
+<p>Gương mặt bình thản của mẹ bỗng xuất hiện một vết rạn nứt. Chẳng mấy chốc, một tiếng thở dài ngao ngán buông thõng xuống bàn ăn.</p>
+<p>“Đúng là hết chỗ nói.”</p>
+<p>Chậc lưỡi một cái, mẹ buông lời chì chiết “Dạo này chẳng có lấy một ngày được yên ổn”. Mỗi khi nhìn thấy cái vẻ mặt thờ ơ và phiền toái đó của mẹ, tôi lại có cảm giác mình chẳng khác nào một đống hành lý thừa thãi vô tích sự. Nếu như tối hôm qua tôi có cảm giác mình bị đối xử như một con súc vật không bằng, thì lúc này đây tôi lại thấy mình giống như một bãi rác vô chủ lăn lóc giữa đường. Ai dẫm lên cũng được, ai vứt bỏ cũng xong. Một sự tồn tại thừa thãi đến mức chẳng ai thèm bận tâm.</p>
+<p>Đó là một chuyện đã quá quen thuộc và tình cảnh cũng chai lì đến mức chẳng còn cảm giác gì nữa. Dù chẳng có gì mới mẻ để mà bận lòng, nhưng thỉnh thoảng. Thỉnh thoảng trong lồng ngực tôi vẫn nhói lên một nhịp. Vì thực ra tôi đâu phải là một cỗ máy vô tri không có cảm xúc.</p>
+<p>Cảm giác như thứ vừa nuốt xuống chực trào ngược lên cổ họng. Bữa ăn khó chịu cuối cùng cũng kết thúc, tôi cất tiếng gọi níu chân mẹ lại khi thấy bà chuẩn bị đứng dậy đi thẳng về phòng. Mở lời với người mẹ đang ngoái đầu nhìn lại với vẻ khó hiểu vì không biết tại sao tôi lại gọi mình.</p>
+<p>“Con đi gặp bạn một lát được không ạ?”</p>
+<p>“Hả?”</p>
+<p>“Không phải bạn xấu đâu ạ, con sẽ không làm chuyện kỳ quái gì đâu. Con chỉ gặp để ăn bữa cơm rồi xem phim thôi. Do thời gian xem phim có vẻ hơi muộn nên con xin phép mẹ đấy ạ.”</p>
+<p>Tôi nhớ Kang Shin Woo quá. Tôi nhớ người hyung từng mang lại cho tôi chút giá trị dù chỉ là nhỏ nhoi. Hình như tôi cũng đang khát khao được an ủi nữa.</p>
+<p>Mẹ ngoảnh cổ nhìn tôi trân trân rồi khoanh tay lại. Tôi đinh ninh rằng bà sẽ đồng ý. Một người mẹ vốn dĩ chẳng mảy quan tâm cũng chẳng ôm ấp lấy một chút kỳ vọng nào ở tôi hóa ra lại vô cùng khoan dung trong những chuyện thế này. Để duy trì sự yên bình, đôi khi mẹ còn âm thầm che giấu những lỗi lầm nhỏ nhặt của tôi trước mặt bố. Dù bà chưa từng là một vị cứu tinh đúng nghĩa, nhưng ít ra thì mẹ vẫn là một kẻ đứng ngoài cuộc vô cùng đắc lực đối với tôi.</p>
+<p>“Thế nhỡ đâu bố con lại đùng đùng quay về thì con tính sao?”</p>
+<p>“…”</p>
+<p>Và câu nói vang lên ngay sau đó khiến mặt tôi cứng đờ lại. Chuyện đó thì tôi hoàn toàn chưa nghĩ tới. Tôi lúng túng không thốt nên lời, mẹ bật cười khô khốc một tiếng.</p>
+<p>“Gan thì bé bằng hạt mè mà không hiểu sao hôm qua lại dám làm ra cái trò tày trời đó thế không biết.”</p>
+<p>“…”</p>
+<p>“Đến lúc bảng điểm được phát ra chắc chắn ông ấy lại nổi điên lên cho xem, thế mà vẫn nhởn nhơ đòi đi chơi với bạn cho được.”</p>
+<p>Lầm bầm như đang tự nói một mình, mẹ ném lại cho tôi một câu cụt lủn rồi biến mất tăm vào sâu bên trong khu vực tầng một.</p>
+<p>“Bố con một tuần nữa mới về. Sẽ không có chuyện về nước sớm đâu, nên tự lo mà cư xử cho khôn hồn vào.”</p>
+<p>‘Tự lo mà cư xử cho khôn hồn vào.’ Đó vừa là lời đe dọa ngầm cảnh cáo tôi đừng có gây thêm chuyện rắc rối nào nữa, nhưng đồng thời cũng là sự cho phép chẳng mấy mặn nồng. Đứng thẫn thờ nhìn mẹ bước vào phòng, ngay khoảnh khắc cánh cửa phòng khép lại khuất bóng bà, tôi liền cắm cổ chạy ào lên cầu thang với tốc độ nhanh nhất có thể.</p>
+<p>********</p>
+<p>Buổi gặp gỡ với Kang Shin Woo diễn ra vào lúc vừa quá sáu giờ một chút. Vì không có phương tiện liên lạc nên tôi đã rời nhà từ sớm và phải đứng thẫn thờ chờ đợi suốt khoảng ba mươi phút. Ngay giây phút nhìn thấy tôi từ đằng xa, Kang Shin Woo đã tươi cười rạng rỡ rồi vẫy tay chào. Bước đến gần với những sải chân dài, anh tự nhiên quàng tay qua vai tôi hệt như đang ôm lấy.</p>
+<p>“Này, Kim Hee Su.”</p>
+<p>Từ người đứng sát bên cạnh, một mùi hương quen thuộc sộc thẳng vào mũi tôi. Hình như đó là mùi nước hoa mà Son Ji Hye đã tặng cho anh. Tôi gồng cứng mặt để che giấu sự bối rối trước cái ôm bất ngờ ấy. Nhìn sang Kang Shin Woo lúc này, khuôn mặt anh đang rạng ngời vô cùng.</p>
+<p>“… Thi cử thế nào rồi anh?”</p>
+<p>“Trông có vẻ ổn. Mà ai biết được. Sợ tâm trạng tệ đi nên anh không chấm điểm đáp án trước đâu. Hôm nay anh muốn gạt hết mọi thứ ra khỏi đầu.”</p>
+<p>Dù anh nói vậy nhưng chắc chắn là làm bài rất tốt rồi. Bởi vì anh vốn là một người cực kỳ nhạy cảm với điểm số mà. Vào thời điểm còn đi học chung ở lò luyện thi, mỗi khi làm bài không tốt hoặc lỡ làm sai câu nào là mặt mũi anh lại ủ rũ, tối sầm lại ngay lập tức. Tôi nhớ lại đoạn ký ức đang mờ dần trong tâm trí rồi tự nhiên bước ra khỏi vòng tay anh. ‘Thấy anh vui vẻ thế này thì em cũng mừng.’ Tôi thầm nghĩ thế.</p>
+<p>Chúng tôi đi thẳng đến rạp chiếu phim. Cầm bỏng ngô và coca bước vào phòng chiếu, chúng tôi vừa thẫn thờ ngắm nhìn đoạn quảng cáo vừa trò chuyện. Đa số đều là những chủ đề liên quan đến trường lớp. Nào là chuyện thi đại học, chuyện nộp nguyện vọng vào các trường đại học. Tôi nghe giọng nói của anh đang giải thích rằng có lẽ anh có thể thuận lợi bước chân vào một trường đại học nào đó ở Seoul, rồi mới cất lời.</p>
+<p>“… Nếu chúng ta được học cùng trường thì tốt biết mấy nhỉ.”</p>
+<p>“Hả?”</p>
+<p>Đó chỉ là một câu lầm bầm vô thức bật ra từ trong tiềm thức. Lẽ ra nó phải bị lấn át bởi âm thanh quảng cáo ồn ào mới phải, thế nhưng Kang Shin Woo đã nghe rõ mồn một và phì cười.</p>
+<p>“Em đang nói nhảm gì thế hả. Hai đứa mình sao lại vào cùng trường được chứ? Chẳng mấy chốc mà em cũng sẽ đường đường chính chính vào Đại học Hàn Quốc thôi.”</p>
+<p>Đó là sự thật. Trong một năm ngắn ngủi còn lại, tôi sẽ phải vắt kiệt sức lực và nỗ lực hết mình để có thể bước chân vào Đại học Hàn Quốc. Sau khi lễ tốt nghiệp kết thúc, tôi sẽ không thể gặp lại anh ở trường học được nữa, và dù cho có bước sang tuổi trưởng thành đi chăng nữa thì việc khác trường cũng khiến chúng tôi khó lòng mà gặp nhau thường xuyên được. Dù biết đó là điều hiển nhiên nhưng lòng tôi bỗng chùng xuống. Liệu rằng khi những điểm chung dần biến mất, có phải chúng tôi cũng sẽ phai nhạt rồi cách xa nhau không? Tôi chẳng muốn thế chút nào. Dù trong lòng có muốn chôn vùi tình cảm này đi chăng nữa, tôi cũng không hề muốn mối quan hệ giữa mình và anh trở nên xa cách. Nếu có thể, chỉ cần có thể thôi, tôi vẫn muốn được ở bên anh dài lâu và tồn tại như một người em trai được anh cưng chiều nhất. Người em trai thân thiết nhất.</p>
+<p>“… Chỉ là. Tụi mình lên đại học rồi thì sẽ ít gặp nhau lắm.”</p>
+<p>Vì tôi thấy tiếc nuối và sợ rằng mối quan hệ đó sẽ rạn nứt.</p>
+<p>“Thì… đúng vậy nhỉ? Giờ em cũng là học sinh năm ba rồi còn gì.”</p>
+<p>Kang Shin Woo chỉ thản nhiên gật đầu. Hình như chỉ có mỗi mình tôi là thấy luyến tiếc mà thôi. Cảm giác hụt hẫng trào dâng khiến tôi vô thức bĩu môi rồi cắn nhẹ môi dưới. Sau đó, tôi gượng gạo tiếp nối câu chuyện cho tự nhiên.</p>
+<p>Đó là lúc mạch trò chuyện chuyển từ kỳ thi đại học sang chuyện tốt nghiệp. Khi tôi đáp lời hờ hững trước câu nói muốn nhanh chóng tốt nghiệp của anh, Kang Shin Woo liền quay sang nhìn tôi, đôi mắt mở to ngạc nhiên rồi khép lại rồi hé mở.</p>
+<p>“Có chuyện gì à?”</p>
+<p>Nghe câu đó, tôi bừng tỉnh và nhận ra từ nãy đến giờ sắc mặt mình đang tối sầm lại từ lúc nào. Tâm trạng chùng xuống xuất phát từ những cảm xúc hỗn độn đan xen. Sự tiếc nuối vì không thể gặp anh nhiều như trước, cùng với cảm giác bất lực không thể kháng cự bắt nguồn từ trận đòn roi đêm qua. Chỉ cần lơ đễnh một chút thôi là mọi thứ lại thành ra thế này. Tôi vội vàng nới lỏng cơ mặt, nở nụ cười thật tự nhiên.</p>
+<p>“Không. Có gì đâu ạ.”</p>
+<p>“Thật á?”</p>
+<p>“Vâng. …Em thì có chuyện gì được chứ. Sao tự dưng anh lại hỏi thế?”</p>
+<p>“Không. Anh thấy hình như em chẳng tập trung vào câu chuyện gì cả.”</p>
+<p>Kang Shin Woo nhướng một bên mày lên, quan sát mặt tôi thêm vài giây rồi mới buông một câu “không có gì thì thôi vậy” và thu lại ánh mắt. Quả thật là mặt dày hết chỗ nói. Thỉnh thoảng tôi vẫn hay tự hỏi không biết nếu mình đi làm diễn viên thì có thành công rực rỡ không. Vừa thản nhiên bốc bỏng ngô ăn vừa liếc nhìn góc nghiêng của Kang Shin Woo đang mải mải bấm điện thoại bên cạnh. Không biết đang nhắn tin với ai mà trên mặt anh nở một nụ cười ẩn hiện vô cùng rạng rỡ. Liệu có phải là Son Ji Hye không… Tôi thoáng nghĩ vẩn vơ, rồi đến lúc không gian xung quanh chìm vào bóng tối mịt mùng, tôi khẽ lắc đầu để xua tan mớ suy nghĩ ấy đi.</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong36.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong38.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "about-mind";
+const NOVEL_TITLE = "ABOUT MIND (어바웃 마인드)";
+const CHAPTER_TITLE = "CHAP 37";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

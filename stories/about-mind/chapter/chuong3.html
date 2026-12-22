@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>CHAP 3</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        ABOUT MIND (어바웃 마인드)
+      </h1>
+      <div class="novel-meta">
+        <span>CHAP 3</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong2.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong4.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Vừa ngắm nhìn gương mặt vô hại ấy, tôi vừa tặc lưỡi trong lòng. Tôi vốn dĩ rất ghét những kẻ chẳng có ý đồ gì nhưng lại cứ gieo rắc hy vọng rồi khiến người khác phải xao xuyến. Trước đây đã ghét, mà từ vài ngày trước lại càng ghét hơn. Cả ngày lẫn đêm, tôi liên tục chạm mặt Kang Shin Woo – người lặn lội xuống đây để gặp Son Ji Hye. Dù đây không phải lần đầu tiên anh ấy yêu đương, nhưng đây lại là lần đầu tiên mà tôi phải chứng kiến quá trình đó một cách thường xuyên và chi tiết ở cự ly gần như thế này, vậy nên, dạo gần đây tôi đang phải trải qua những ngày tháng vô cùng khổ sở.</p>
+<p>Trong lúc hâm nóng chiếc bánh mì, tôi cứ mải ngắm nhìn tấm lưng của Yoon Seo Joo và cô nữ sinh kia, trông hệt như mùa xuân đang gõ cửa cuộc đời họ vậy. Với một tâm trạng nửa bồn chồn nửa ngổn ngang, kèm theo cả một chút giận dữ không biết nên trút lên đầu ai cho phải, sau khi trừng mắt lườm nguýt với tấm lưng rộng ấy một hồi, cuối cùng tôi cũng lấy chiếc bánh mì vừa được hâm đến mức bỏng tay rồi rời khỏi căng-tin. Không, đúng ra là tôi đã có thể rời đi, nếu như không va phải ai đó.</p>
+<p>Khoảnh khắc tôi vừa đẩy tung cánh cửa kính của căng-tin ra, đen đủi thay, tôi lại đâm sầm vào một nam sinh đang cắm cổ chạy về phía mình. Đương nhiên là cái bánh mì vốn dĩ đã nóng bỏng tay đến mức tôi chỉ dám túm lấy phần mép túi ni-lông liền rơi thẳng xuống đất theo chiều thẳng đứng. Cùng lúc chiếc bánh pizza rơi lăn lóc một cách thảm hại xuống sàn, tâm trạng tôi cũng lao dốc không phanh xuống tận đáy vực sâu. Ngay lúc ấy, trận chiến khốc liệt diễn ra cách đó không lâu bỗng chốc hiện lên trước mắt tôi như một cuốn phim quay chậm. ‘Á. Mẹ kiếp. Mình đã phải vất vả lắm mới mua được nó cơ mà.’</p>
+<p>Tôi cười nhạt một tiếng đầy bất lực, người đối diện bỗng trưng ra vẻ mặt “chết cha”, quả nhiên là một gương mặt quen thuộc. Tôi không biết tên hắn, nhưng vì cái mũi to quá mức bình thường nên tôi đã tự đặt cho hắn cái biệt danh là “mũi to”, rồi cứ thế gọi thầm trong đầu, là một nam sinh cùng khối.</p>
+<p>“À. Sorry.”</p>
+<p>Tên đó thản nhiên thốt lên một câu với vẻ mặt vội vã rồi lướt ngang qua người tôi. Thế là hết, hoàn toàn chẳng có nổi một câu đền bù, thậm chí cũng chẳng có lấy một lời xin lỗi tử tế, hắn cứ thế phóng vút qua bên cạnh tôi. Tôi ngẩn người đứng chớp mắt.</p>
+<p>‘Cái quái gì thế này?’</p>
+<p>Tôi nhìn xuống bàn tay trống không của mình, nhìn xuống mặt đất, rồi lại nhìn lên bàn tay một lần nữa, để rồi cuối cùng bật ra một tiếng thở hắt đầy bực dọc. Ha… Tôi cúi xuống nhìn hiện trường thảm hại dưới mặt đất, dòng người qua lại cứ thế tấp nập khiến tôi chẳng còn cách nào khác ngoài việc nhặt nhanh mấy món đồ nhét đại vào túi rồi xách lên. Đúng là xui xẻo hết chỗ nói. Vừa lầm bầm chửi rủa vừa tiện tay ném thẳng cái túi vào thùng rác ngay cạnh máy bán hàng tự động, tôi chợt nghe thấy một giọng nói trầm thấp vang lên từ phía sau.</p>
+<p>“Yoon Seok à. Mày vứt cái lương tâm đi đâu mất rồi hả?”</p>
+<p>Bốp. Đi kèm theo đó là một âm thanh va chạm có phần nặng nề.</p>
+<p>Cái quái gì thế này? Tôi đứng chôn chân trước thùng rác, vểnh tai lên nghe ngóng, quả nhiên là một giọng nói quen thuộc. Mà nhân tiện thì tiếng đánh đấm gì thế kia? Lại có ẩu đả hả trời? Dù tò mò thật nhưng tôi cũng chẳng muốn hóng hớt đến mức thò đầu vào trong căng-tin ngó nghiêng nên chỉ thu ngắn bước chân lại, chậm rãi cất bước, thậm chí còn đi thong thả hơn cả bình thường.</p>
+<p>“Hả?”</p>
+<p>“Người ta vất vả lắm mới mua được một cái bánh mì, mày làm rơi mất mà còn mở miệng ra nói một câu sorry là xong hả… sorry cơ đấy.”</p>
+<p>Giọng nói vương vấn chút ý cười nghe sao mà lạnh lùng đến lạ. Yoon Seo Joo vừa nhấn mạnh từng chữ một vừa chậm rãi cất lời, đồng thời chẳng biết nương tay giáng cho cơ thể của cái tên “mũi to” kia tận năm cú đánh. Tới lúc đó tôi mới nhận ra tên của tên “mũi to” kia là Yoon Seok, và Yoon Seo Joo đang bất bình thay cho chiếc bánh mì pizza chẳng được ăn miếng nào đã phải nằm chỏng chơ trong thùng rác của tôi. Dù tôi chẳng hiểu sao tự dưng hắn ta lại đi bao đồng chuyện này.</p>
+<p>Tốc độ bước chân của tôi bỗng chốc chậm lại một nhịp.</p>
+<p>“Thằng này… Mày nói cái quái gì thế hả? Nó có phải bạn tao đâu?”</p>
+<p>“Cùng trường cùng khối thì là bạn bè chứ sao. Đừng có tuyệt tình thế chứ.”</p>
+<p>“Đúng là đồ điên.”</p>
+<p>Giọng nói của tên mũi to run lên bần bật, trông có vẻ như vừa uất ức lại vừa cay cú. Mà khoan đã, có gì phải uất ức cơ chứ? Người bị hại rõ ràng là tôi đây này, bữa trưa của tôi cơ mà, nguồn dinh dưỡng duy nhất để tôi lấp đầy cái bụng đói này đấy.</p>
+<p>“Rồi mắc gì mày đánh tao? Đau vai chết đi được, thằng khốn.”</p>
+<p>Dù sao đi nữa, cục tức đang sôi sục trong lòng tôi cũng vơi đi phần nào. Tên mũi to hình như cũng ngậm miệng lại chứ không dám lải nhải thêm câu nào nữa. Bất ngờ thật đấy. Suy cho cùng thì kể từ khi lên cấp ba, tên nhóc đó vẫn chẳng thể bỏ được cái thói hư tật xấu hồi cấp hai nên thỉnh thoảng vẫn gây ra chuyện thị phi, thế nên tôi mới chọn cách phớt lờ đi chứ chẳng thèm túm cổ bắt hắn đền bù làm gì cho mệt xác. Quan hệ trên dưới ở đây là thế à? Nghĩ lại thì, dù ở góc độ nào đi chăng nữa thì Yoon Seo Joo vẫn hoàn toàn áp đảo so với cái tên mũi to kia. Trong lúc tôi đang mải nghĩ về hệ thống phân cấp ngầm giữa đám học sinh khối chúng tôi, à không, chính xác hơn là đám nam sinh, thì Yoon Seo Joo cất tiếng.</p>
+<p>“À- sorry nhé.”</p>
+<p>Trước câu trả lời tỉnh bơ ấy, tôi không kìm được mà bật thành tiếng “phụt”. Ngay sau lưng tôi, một tràng cười lớn chợt vang lên rôm rả. Bầu không khí vốn tưởng chừng sắp đóng băng bỗng chốc được giải tỏa một cách tự nhiên, và sự việc cứ thế xem như khép lại. Một kẻ kỳ lạ. Quả thực là một kẻ kỳ lạ hết thuốc chữa. Hắn không những giúp tôi nhặt nhạnh lại tâm trạng đang vứt xó cùng chiếc bánh mì dưới thùng rác, mà còn phủi sạch sẽ cho tôi, rồi nhét nó ngược lại vào tay tôi nữa chứ.</p>
+<p>Tôi mang theo tâm trạng nhẹ nhõm, rồi sải bước nhanh hơn. Suy cho cùng thì đây cũng chẳng phải ơn huệ gì to tát. Nhưng mà, nếu sau này có cơ hội trò chuyện, chắc là tôi sẽ cảm ơn hắn một câu vì ban nãy đã giúp tôi xả giận.</p>
+<p>Tôi mải mê suy nghĩ, rồi cứ thế bước đi một bước, hai bước, rồi bước thứ ba, cho đến khi hoàn toàn không thể nghe thấy tiếng động nào phát ra từ trong căng-tin nữa, tôi buộc phải khựng lại bước chân của mình. Tất cả chỉ vì một giọng nói dịu dàng bất chợt vang lên bên tai.</p>
+<p>“Kim Hee Su.”</p>
+<p>Đó không phải là thứ giọng khàn đặc thường thấy ở đám con trai trạc tuổi, cũng chẳng phải là kiểu giọng cố tình hạ thấp tông xuống cho ra vẻ ngầu lòi, mà là một chất giọng trầm ấm vừa phải. Một thứ âm thanh chỉ cần lắng nghe thôi cũng đủ khiến người ta cảm thấy rũ rượi và chìm vào giấc ngủ êm đềm. Tôi vừa thầm nghĩ thảo nào xung quanh hắn ta lại nhiều bạn bè đến như vậy, vừa quay người lại.</p>
+<p>Yoon Seo Joo thò nửa thân trên qua khung cửa kính đang mở toang, nhìn tôi rồi cong mắt cười tít. Con trai gì mà… khéo cười thật chứ.</p>
+<p>“Đợi đã nào.”</p>
+<p>Hắn cười lên trông xinh đẹp làm sao. Tôi ngẩn người gật đầu một cách lúng túng.</p>
+<p>“Cậu có muốn ăn cái này không?”</p>
+<p>Tôi đứng khựng lại khi đối phương tiến đến ngay trước mặt, và thứ mà hắn ta đưa cho tôi là một chiếc bánh mì kem có in hình nhân vật hoạt hình đang cực kỳ thịnh hành kèm theo sticker ngẫu nhiên bên trong.</p>
+<p>“Không cần đâu. Tôi ổn mà.”</p>
+<p>“Ồ, từ chối thẳng thừng mà không thèm suy nghĩ luôn cơ à.”</p>
+<p>Thấy tôi đáp lại ngay lập tức, Yoon Seo Joo bĩu môi hờn dỗi như thể đang bị tổn thương sâu sắc. Thì tôi vốn dĩ đâu phải là kiểu người vô liêm sỉ đến mức thản nhiên nhận đồ ăn của một kẻ không quen biết gì, mà còn chẳng tốn lấy một cắc nào chứ. Tôi ghét nhất là việc phải mang ân huệ của người khác.</p>
+<p>“Tôi ăn trưa rồi, mua cái này để tráng miệng thôi.”</p>
+<p>Tôi cứ tưởng hắn ta sẽ tiến sát lại gần, thế nhưng nơi mà Yoon Seo Joo dừng bước lại chính là chiếc máy bán hàng tự động gần đó. Hắn lấy chiếc ví từ trong túi sau ra, nhét tiền vào máy rồi rút ra một lon đồ uống thể thao. Tiếng lon nước va vào nhau lạch cạch vang lên vô cùng giòn giã.</p>
+<p>“Cậu có ăn trưa đâu cơ chứ, phải ăn uống đàng hoàng thì làm bài thi mới tốt được.”</p>
+<p>Hắn cầm lon nước trên tay, rồi tiến sát lại phía tôi. Khi hắn ta chỉ còn cách tôi đúng một bước chân, tầm nhìn của tôi tự động hướng lên trên. Yoon Seo Joo rất cao, dù tôi chẳng phải dạng có chiều cao khiêm tốn gì, thế mà vẫn phải ngước mắt lên nhìn đối phương thế này đây.</p>
+<p>Gương mặt cân đối của hắn nở nụ cười đầy thân thiện. Yoon Seo Joo cầm chiếc bánh mì và lon nước bằng một tay rồi đưa về phía tôi, thế nhưng tôi cũng không thể nào dễ dàng nhận lấy được. Bởi vì tôi không hiểu tại sao người ta lại đột ngột tốt với mình như thế. Việc hắn ta xen vào chuyện của tên mũi to thì còn có thể xem như một hành động trượng nghĩa chấp nhận được. Ngay cả là tôi đi chăng nữa, nếu thấy Cha Dong Hyuk hay Kwon Sang Ho bị ai đó làm rơi đồ ăn mà còn dám lơ đẹp thì tôi cũng sẽ nhảy vào dằn mặt kẻ đó một trận.</p>
+<p>Đúng vậy. Chỉ dừng lại ở mức độ đó thôi thì còn hợp lý.</p>
+<p>“Với cả, lúc làm bài thi mà bụng kêu ục ục thì quê chết đi được.”</p>
+<p>Yoon Seo Joo cư xử tự nhiên như thể chúng tôi đã quen biết nhau từ nửa năm nay rồi vậy. Tôi ngẩn người nhìn chằm chằm vào biểu cảm đùa cợt quen thuộc ấy của hắn ta, rồi lại dịch chuyển tầm mắt xuống nhìn chằm chằm vào chiếc bánh mì và lon nước.</p>
+<p>Rốt cuộc là sao đây, cái màn làm thân đột xuất gì thế hả?</p>
+<p>Bình thường hắn ta đối xử với người khác cũng không có cái kiểu chớp nhoáng như thế này mà? Dù ngoài mặt ra vẻ điềm tĩnh, chứ thực ra trong lòng tôi đang hoảng loạn lắm rồi. Cũng phải thôi, bởi vì từ trước đến nay tôi và Yoon Seo Joo làm quái gì có lấy một lần trò chuyện  tử tế với nhau. Cùng lắm là thỉnh thoảng có lướt qua nhau rồi hỏi kiểu “Cậu có biết đứa kia đang ở đâu không?” hay “Cậu gọi hộ tôi đứa lớp bên ra đây được không?”, và tôi chỉ đáp lại ngắn ngủi vài câu là cùng.</p>
+<p>Bọn tôi đâu có thân đến mức hắn phải nhọc công mang bánh mì đến tận đây rồi còn mua cả nước cho tôi thế này.</p>
+<p>Phải làm sao đây. Trong lúc tôi đang do dự, Yoon Seo Joo thấy thái độ ỡm ờ của tôi liền tựa vai vào chiếc máy bán hàng tự động. Nhìn động tác chậm chạp đó, đầu óc tôi quay cuồng để tìm ra những cái cớ hợp lý nhằm thoát khỏi tình cảnh hiện tại.</p>
+<p>“Cậu không thấy đói à?”</p>
+<p>“Đã bảo tôi bảo ăn cơm rồi mà.”</p>
+<p>Bỗng chốc tôi nhớ đến thực đơn bữa trưa ngày hôm nay. Canh tương chạch, cơm đậu, và món gì nữa ấy nhỉ… Đại loại thế. Cái món dở tệ ấy mà cũng ăn được á? Hắn không kén ăn à? Bỗng nhiên trông hắn có vẻ chững chạc đến bất ngờ.</p>
+<p>“Tôi cũng có tiền mà.”</p>
+<p>“Có tiền cũng chưa chắc đã mua được gì đâu, căng-tin bị vét sạch hết rồi mà.”</p>
+<p>“Vậy tôi đưa tiền cho cậu.”</p>
+<p>“Có ai đi làm ơn mà lại đi thu tiền không chứ?”</p>
+<p>“…”</p>
+<p>Tôi á khẩu. Thế rốt cuộc hắn muốn tôi phải làm thế nào hả, bộ cứ nhận đại đi là xong chắc?</p>
+<p>“Tôi mỏi tay lắm rồi đấy.”</p>
+<p>Sự dằn vặt của tôi chẳng kéo dài được bao lâu. Việc chắn cứ trừng mắt nhìn chằm chằm khiến tôi thấy áp lực, dây dưa ngần ấy thời gian mà cuối cùng lại từ chối lòng tốt của hắn thì có vẻ thất lễ, và trên hết là…</p>
+<p>… Tôi đang đói. Thành thật mà nói, lý do cuối cùng này mới là quan trọng. Dù đúng là tôi thấy gượng gạo và không thích mang ơn người khác chút nào. Nhưng cảm giác không thích đó đã hoàn toàn thua cuộc trước cơn thèm ăn. Sáng nay tôi đã chẳng ăn gì, lại còn phải vắt kiệt năng lượng để làm bài thi nên đói thế này cũng là điều đương nhiên.</p>
+<p>Kết luận cuối cùng của tôi là cứ lấp đầy cái bụng trước rồi tính sau. Tôi cầm lấy gói bánh mì và chai nước vẫn đang được chìa về phía mình. Miệng khó khăn lắm mới hé mở ra được một khe hở, tôi ngượng ngùng lên tiếng.</p>
+<p>“C… cảm ơn.”</p>
+<p>“Ừ. À, chốc nữa mà bóc ra trúng sticker Ryan thì cho tôi nhé.”</p>
+<p>“Tôi thích cái đó lắm.”</p>
+<p>Vừa nói hắn vừa cười tủm tỉm rồi quay người bước ngược lại con đường mình vừa đi qua. Nghe câu đó, tôi chỉ biết ngẩn người nhìn chằm chằm xuống gói bánh mì trên tay.</p>
+<p>Sticker á? Hắn nói thật luôn hả? Không, ý tôi là, sao không bóc ra kiểm tra luôn lúc này đi cho rồi?</p>
+<p>Nghĩ đoạn, khi tôi ngẩng đầu lên thì đối phương đã đi xa đến mức chẳng thể với tới được nữa. Hết cách, tôi đành ngắm nhìn tấm lưng của Yoon Seo Joo, và sau khi bóng dáng hắn khuất hẳn khỏi tầm mắt, tôi mới nhấc đôi chân nãy giờ vẫn đứng yên một chỗ. Hóa ra hắn lại thích sticker nhân vật hoạt hình, đúng là không hợp chút nào. Vừa thầm suy nghĩ, tôi vừa bước đi.</p>
+<p>“Này. Trên tay cậu cầm cái gì đấy? Hửm?”</p>
+<p>Mang theo cõi lòng bất an mơ hồ trở về lớp, tôi né tránh ánh mắt đang thèm thuồng dòm ngó chiếc bánh mì kem của Kwon Sang Ho để ngồi phịch xuống ghế. Đói quá. Dạ dày đang cồn cào biểu tình đòi ăn kìa. Vừa lôi thẳng ổ bánh mì kem ra, tôi bỗng nhớ lại chuyện vừa nãy nên khẽ lắc lắc phần bên trong vỏ bao bì. Lập tức, một tờ sticker hình vuông được bọc trong lớp giấy bóng bên ngoài liền rơi xuống mặt bàn.</p>
+<p>Đó là sticker hình chú gấu Ryan ngộ nghĩnh đang tập thể dục.</p>
+<p>Buổi thi hôm đó không hiểu sao tôi làm bài cực kỳ tốt mà không hề thiếu thời gian, mấy câu phân vân cũng chẳng có nên tôi cứ thế giải quyết vèo vèo hết các câu hỏi. Dù kỳ thi thử không tạo áp lực nặng nề như thi học kỳ, nhưng dẫu sao thì làm tốt vẫn là điều quan trọng. Đã lâu lắm rồi tôi mới có cảm giác nhẹ nhõm đi thi như vậy, thế nên tâm trạng hiếm hoi lắm mới phấn khởi đến thế.</p>
+<p>Ngay sau khi kỳ thi kết thúc, lúc tự chấm điểm bằng bảng đáp án được phát, tôi đã hơi bất ngờ. Môn Ngữ văn sai hai câu, môn Khoa học xã hội sai một câu. Tổng cộng toàn bộ các môn mà tôi chỉ sai vỏn vẹn có ba câu. Đó là một thành tích chưa từng có tiền lệ. Đặc biệt, lần đầu tiên trong đời tôi giải đúng tất cả đề Toán trong một kỳ thi thử, điều đó khiến tôi vô cùng bàng hoàng. Tôi mà lại giải đúng hết toán á? Cảm giác như những tảng đá đè nặng trên vai bỗng chốc rơi xuống cùng một lúc khiến tâm trạng tôi bay bổng.</p>
+<p>*********</p>
+<p>Tôi tình cờ phát hiện ra chiếc sticker Ryan suýt bị lãng quên khi đang dọn dẹp lại đống sách vở trong phòng, sau bữa tối hiếm hoi dùng chung với mẹ vào tối hôm đó. Chẳng hiểu sao chiếc sticker được cất cẩn thận trong túi quần lại có cảm giác như một chiếc bùa hộ mệnh, thế nên đêm đó tôi thậm chí còn kẹp nó dưới gối rồi mới đi ngủ. Và rồi, tôi cất đi thật kỹ để sang ngày hôm sau mua một chai nước rồi mang đến đưa cho Yoon Seo Joo.</p>
+<p>Có vẻ như hắn cũng đã quên béng mất tiêu rồi, Yoon Seo Joo ban đầu còn ngẩn ngơ hỏi tôi gọi hắn ra có chuyện gì, nhưng khi thấy tôi đưa chai nước kèm theo tấm sticker thì hắn ngẩn ra nhìn một lúc lâu rồi đưa tay khẽ che khóe môi.</p>
+<p>“Hử, mang cái này đến trả tôi à?”</p>
+<p>Cuối câu nói vẫn còn vương vấn ý cười. Ưm… Phụt… Cổ họng hắn khẽ động đậy như đang cố nén lại, để rồi cuối cùng không nhịn được mà bật cười phì một tiếng. Lấy tay vịn lấy khung cửa, Yoon Seo Joo cúi gằm đầu xuống. Người ngơ ngác lúc này lại chính là tôi. Chẳng phải hắn bảo thích lắm nên mới xin tôi sao? Thế nên tôi mới phải giữ lại cẩn thận trong túi chứ có dám vứt đi đâu.</p>
+<p>Cứ ngỡ hắn đang đùa giỡn với mình, mặt tôi vô thức cứng đờ lại, thấy vậy hắn vội vàng điều chỉnh lại biểu cảm.</p>
+<p>“À… xin lỗi, xin lỗi nhé. Tôi không nghĩ là cậu sẽ cho tôi thật.”</p>
+<p>“… Ừ.”</p>
+<p>“Tôi thích cái này thật mà. Thật đấy.”</p>
+<p>Vừa nói, hắn vừa lôi chiếc điện thoại đang bọc ốp lưng ra cho tôi xem. “Cậu nhìn này-” Hướng ánh mắt theo lời hắn, ở mặt lưng chiếc điện thoại dán một chiếc sticker Ryan đang nhảy múa cực kỳ dễ thương. Tiện thể, hắn bóc phăng chiếc sticker cũ trên điện thoại mình ra, rồi ấn chặt chiếc sticker tôi vừa đưa vào vị trí đó. Chiếc sticker vốn dán ở đấy từ trước bị vò nát không thương tiếc ngay trong lòng bàn tay Yoon Seo Joo. ‘ … Hắn bảo là thích cơ mà.’ Nhìn chằm chằm vào chiếc sticker đã sớm biến dạng chẳng còn nhận ra hình thù ban đầu, tôi ngẩng đầu lên khi nghe thấy giọng nói trầm thấp vang lên bên tai.</p>
+<p>“Cảm ơn nhé. Đồ uống tôi cũng sẽ uống ngon miệng.”</p>
+<p>“Không có gì. Chuyện hôm qua ấy mà…. Là tôi nợ cậu.”</p>
+<p>“Cậu thích cái nào?”</p>
+<p>“Hả?”</p>
+<p>“Ý tôi là trong chuỗi nhân vật này.”</p>
+<p>Sao cuộc đời này không có nổi một cuộc hội thoại nào có đầu có đuôi thế nhỉ. Đang định kết thúc cuộc trò chuyện bằng câu chào hỏi thì tôi lại bị hút ngược trở lại tâm điểm bởi câu hỏi bất thình lình đó.</p>
+<p>“Tôi á…. Apeach hả?”</p>
+<p>“Mặt màu hồng còn thân màu trắng, cái đó phải không?”</p>
+<p>“Ừ. Cái đó trông cưng nhất. Chính xác là Little Apeach.”</p>
+<p>“À. Dòng Little ít khi ra lắm đấy.”</p>
+<p>Hai thằng con trai mười tám tuổi mà lại có một cuộc trò chuyện đáng yêu hết nấc thế này. Yoon Seo Joo vừa mân mê tờ giấy dán sticker vừa gật đầu, đoạn ánh lên ánh mắt đầy vẻ kiên quyết.</p>
+<p>“Lần tới bóc trúng, tôi sẽ đưa cho cậu.”</p>
+<p>**********</p>
+<p>Ba ngày sau, vào giờ dọn dẹp vệ sinh, Yoon Seo Joo đã ghé qua lớp tôi để thực hiện lời hứa. “Đưa tay đây xem nào.” Theo lời nói kèm theo nụ cười tươi tắn, tôi ngoan ngoãn chìa tay ra, một mẩu giấy vuông vức được đặt vào lòng bàn tay tôi. Sticker hình Little Apeach đang ôm trọn trái tim vào lòng.</p>
+<p>Ngẩng đầu lên, Yoon Seo Joo đang trưng ra bộ mặt vô cùng tự mãn.</p>
+<p>“Bóc ra được cái này cực lắm đấy nhé.”</p>
+<p>Giọng điệu hệt như đang đợi người ta khen ngợi vậy. Không biết nên phản ứng thế nào cho phải nên tôi đành chần chừ rồi cuối cùng cũng nói cảm ơn một cách vô hồn. Dù chẳng biết có gì đáng cảm ơn ở đây nữa, nhưng cứ đáp lại thế đã. Bằng không, có lẽ nụ cười tươi tắn kia sẽ bị bao phủ bởi những bóng mây u ám mất.</p>
+<p>Ba ngày sau đó, Yoon Seo Joo lại lết tấm thân đến lớp tôi. Lần này, một mảnh sticker vuông vức lại được đặt nhẹ nhàng lên lòng bàn tay tôi. Sticker hình Little Apeach đang đi xe đạp ba bánh.</p>
+<p>“Nhưng mà bây giờ thì đủ rồi….”</p>
+<p>“Dạo này cậu không bóc được sticker Ryan nào à?”</p>
+<p>“Hả?”</p>
+<p>“Lỡ có bóc được thì nhất định phải đưa cho tôi đấy nhé.”</p>
+<p>“Biết chưa hả?” Vì hắn cứ nhìn trừng trừng rồi kiên trì dặn dò như thế, nên tôi đành phải nuốt vào lòng câu định nói mà gật đầu đồng ý. Tôi có cảm giác như mình đang bị lừa vào tròng vậy… Sao mà quen thuộc thế nhỉ.</p>
+<p>Tôi đang ngẩn ngơ lục lọi lại trí ức hôm trước thì bờ vai Yoon Seo Joo đột nhiên bị ai đó tóm lấy một cách thô bạo. Bóng người lấp ló xuất hiện sau lưng hắn chính là người mà tôi cũng biết rõ. Yeo Ji Hoon. Học sinh lớp 7 cùng khối với Yoon Seo Joo. Nghe bảo hồi cấp hai hắn nổi danh là một học sinh quậy phá, thế mà không biết có phải đã hướng thiện kể từ khi lên cấp ba hay không mà hành vi cũng coi như không đến nỗi tệ. Hơn nữa, Yeo Ji Hoon cũng là người chơi thân nhất với Yoon Seo Joo kể từ khi hắn chuyển trường đến đây.</p>
+<p>“Mẹ kiếp thằng điên này. Buồn nôn quá đi mất, tởm chết đi được.”</p>
+<p>Sắc mặt của Yeo Ji Hoon ở cự ly gần trông tái mét hệt như vừa ăn phải món gì độc hại. Lúc hắn lững thững bước ra từ bên cạnh, thú thật là tôi còn tưởng mình gặp ma cơ. Tiến lại gần với khí thế như muốn lao vào xách cổ áo, hắn nhìn tôi rồi lập tức chuyển hướng sang Yoon Seo Joo, sau đó lại quay phắt sang phía tôi rồi nghiêng đầu sang một bên.</p>
+<p>“Gì thế này, thủ khoa toàn trường. Sao mày lại dính lấy cậu ta thế hả? Hai người quen nhau à?”</p>
+<p>“Ối chà – Kĩ năng xã giao của Yoon Seo Joo đỉnh thật đấy.” Trong lúc Yeo Ji Hoon đang làm quá lên vỗ tay bôm bốp, Yoon Seo Joo lại nhìn tôi bằng một biểu cảm ngạc nhiên.</p>
+<p>“Thủ khoa toàn trường?”</p>
+<p>“…”</p>
+<p>“Là cậu á?”</p>
+<p>Trong đôi tròng mắt nhạt màu lóe lên một tia sáng kỳ lạ. Câu nói tiếp theo cất lên nghe sao mà châm chọc thế không biết. Việc tôi là thủ khoa toàn trường thì có gì mà phải ngạc nhiên cơ chứ?</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong2.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong4.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "about-mind";
+const NOVEL_TITLE = "ABOUT MIND (어바웃 마인드)";
+const CHAPTER_TITLE = "CHAP 3";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

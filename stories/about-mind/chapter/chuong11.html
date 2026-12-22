@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>CHAP 11</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        ABOUT MIND (어바웃 마인드)
+      </h1>
+      <div class="novel-meta">
+        <span>CHAP 11</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong10.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong12.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Khoảnh khắc giọng nói đều đều kia vừa dứt cũng là lúc hồi chuông báo chuẩn bị vào lớp vang lên. Mặc kệ tiếng chuông, tôi nhíu chặt mày khó chịu. Nếu không phải thế thì rốt cuộc là cái quái gì chứ? Hắn định chơi chữ với tôi đấy à? Cơn bực mình bắt đầu nhen nhóm. Trong nỗi bức bối, tôi lườm hắn một cái, Yoon Seo Joo như hiểu ý liền nhếch môi cười rồi bồi thêm:</p>
+<p>“Cậu cảm thấy thế nào là quyền tự do của cậu. Tôi chẳng bận tâm lắm đâu. Cậu nghĩ gì về tôi cũng chẳng sao hết. Cho nên là, Hee Su à.”</p>
+<p>“…”</p>
+<p>“Dù có ghét tôi thì cũng đừng trốn tránh tôi.”</p>
+<p>Đây mới chính là điểm mấu chốt. Hắn bảo tôi đừng trốn tránh. Rõ ràng là tông giọng gần như ra lệnh, nhưng chẳng hiểu sao nghe lại cứ như một lời thỉnh cầu. Tôi vẫn không tài nào nắm bắt được tâm tư của hắn. Dù đã nhận được câu trả lời nhưng mọi chuyện chẳng hề sáng tỏ chút nào. Bởi lẽ những lời này vốn dĩ nằm ngoài mọi chuẩn mực thường thức của tôi.</p>
+<p>“Tôi chẳng hiểu cậu đang nói cái quái gì cả.”</p>
+<p>“Đúng như từng câu từng chữ đấy thôi. Cậu muốn cư xử thế nào tùy thích, tôi không quan tâ. Cậu ghét tôi hay chửi rủa tôi thế nào cũng được.”</p>
+<p>“…”</p>
+<p>“Chỉ cần đừng hễ vừa thấy mặt tôi là lại co giò bỏ chạy là được.”</p>
+<p>Nói đến đây, Yoon Seo Joo khẽ chau mày lại. Trông như thể hắn vừa sực nhớ lại điều gì đó.</p>
+<p>“Tôi ghét cay ghét đắng chuyện đó. Cứ mỗi lần cậu làm thế, thú thật là…”</p>
+<p>“…”</p>
+<p>“Tâm trạng tôi thấy như cứt vậy.”</p>
+<p>Thật là thành thật quá cơ. Trước từ ngữ trần trụi của hắn, tôi thoáng giật mình.</p>
+<p>Cuối cùng tôi cũng hiểu được lời hắn. Đại khái là hành động thế nào hắn chẳng thèm đoái hoài, chỉ cần đừng trốn tránh là được. Ý của hắn là như thế. Thoạt nhìn thì có vẻ đơn giản, nhưng thực tế lại chẳng hề đơn giản chút nào.</p>
+<p>Ý hắn thực sự là ngay trước mặt hắn, tôi có lộ rõ vẻ ghét bỏ cũng không sao hết ư? Thậm chí có chửi rủa cũng được sao? Lý trí thì hiểu đấy nhưng cõi lòng tôi lại chẳng thể thông suốt. Tôi hoài nghi không biết tai mình có nghe nhầm hay không. Làm sao mà chuyện đó lại ổn cho được chứ? Nén lại ý muốn bày ra vẻ mặt quái dị, tôi bình tĩnh hỏi:</p>
+<p>“Cậu đang có toan tính gì?”</p>
+<p>“Toan tính á?”</p>
+<p>Yoon Seo Joo hỏi ngược lại như thể chẳng hiểu tôi đang nói gì. Chẳng phải thế sao? Trốn tránh thì thấy hãm, nhưng ghét bỏ thì lại chấp nhận được. Thế mà cũng nghe cho lọt tai à? Dù chẳng rõ là chuyện gì, nhưng nếu không phải đang ủ mưu toan tính điều gì khác thì-</p>
+<p>Thấy tôi vẫn đầy vẻ nghi hoặc, Yoon Seo Joo chớp mắt chậm rãi. Rồi như muốn chứng minh sự trong sạch của mình, hắn nghiêng người ghé sát mặt lại. Trong cự ly bỗng chốc thu hẹp lại ấy, tôi thấy rõ bóng hình mình phản chiếu nơi đôi đồng tử nhạt màu của hắn.</p>
+<p>“Tôi chẳng có toan tính gì đâu. Dù cậu có ghét tôi đi chăng nữa.”</p>
+<p>“…”</p>
+<p>“Thì tôi vẫn thích cậu mà.”</p>
+<p>‘Chỉ có vậy thôi.’ Giọng lẩm bẩm của hắn nghe cứ ngỡ như một ảo thanh.</p>
+<p>Miệng tôi khẽ hé mở. Mang ánh mắt như thế mà lại thốt ra những lời như vậy ư? Trước sự bàng hoàng khiến tôi chẳng thốt nên lời, đôi mắt Yoon Seo Joo bỗng ánh lên tia sáng.</p>
+<p>“À. Dĩ nhiên không phải theo cái nghĩa kia đâu, đừng có hiểu lầm nhé.”</p>
+<p>Tôi thừa sức nhận ra lời nói ấy ngập tràn vẻ đùa cợt. Sau khi gắng gượng giữ cho nét mặt bình thản, tôi khẽ khịt mũi cười khẩy:</p>
+<p>“Cả hai đứa mình đều là con trai, tôi có bị điên đâu mà hiểu lầm kiểu đó?”</p>
+<p>Dẫu tôi là người hiểu rõ hơn bất cứ ai rằng giữa hai đứa con trai vẫn có thể nảy sinh thứ hiểu lầm như thế, nhưng trừ khi thực sự phát rồ thì tôi mới để lộ chuyện đó ra ngoài. Nghe tôi đốp chát lại, Yoon Seo Joo đảo tròn tròng mắt.</p>
+<p>“Sao lại không, biết đâu được đấy. Đâu có luật nào bắt chỉ nam nữ mới được phép hiểu lầm nhau.”</p>
+<p>“Tự dưng nói cái quái gì thế. … Cậu thích cả con trai à?”</p>
+<p>Trước đòn công kích mang tính phòng thủ của tôi, Yoon Seo Joo bật cười đầy ngỡ ngàng.</p>
+<p>“Không hề?”</p>
+<p>‘Tôi á?’ Vừa hỏi hắn vừa lấy ngón trỏ tự chỉ vào mình, chớp chớp mắt rồi bật cười như thể vừa nghe thấy một câu chuyện lạ lùng nhất trần đời. Nhìn thấy nụ cười ấy, lòng tôi mới trở nên nhẹ nhõm. Hóa ra cũng chỉ là một trò đùa không có ẩn ý gì sâu xa.</p>
+<p>“Dù sao thì.”</p>
+<p>“…”</p>
+<p>“Tôi mong là cậu sẽ chấp thuận lời nhờ vả của tôi.”</p>
+<p>Hòa cùng tiếng lá xào xạc trong gió, chất giọng êm ái của hắn vang lên tựa một giai điệu. Trong thanh âm dịu dàng ấy lại ẩn chứa một sức mạnh vô hình chẳng thể chối từ. Nhờ vả cái nỗi gì chứ. Chẳng qua là cưỡng ép đội lốt nhờ vả mà thôi.</p>
+<p>Phải làm sao bây giờ?</p>
+<p>Đầu tôi đau buốt. Kế hoạch ban đầu của tôi vốn là sẽ tiếp tục làm ngơ hắn như suốt một tuần qua, để rồi dần dần giữ khoảng cách với hắn, sau đó cứ thế quay về mối quan hệ xa cách như trước kia. Một mối quan hệ mà dẫu có lướt qua nhau nơi hành lang cũng chẳng buồn liếc mắt nhìn lấy một cái. Nếu hỏi lý do tại sao, tôi có thể trả lời một cách đơn giản. Rằng tôi,</p>
+<p>… Cực kỳ ngứa mắt cái tên này.</p>
+<p>Vậy mà đứng trước một kẻ như tôi, Yoon Seo Joo lại khẳng định rằng tôi cứ việc ghét hắn. Thậm chí có chửi rủa hắn cũng chẳng sao. Liệu việc tôi né tránh suốt thời gian qua đã khiến hắn khó chịu đến mức sẵn sàng chấp nhận cả những rủi ro ấy ư?</p>
+<p>Tôi chẳng tài nào biết được, nhưng có một điều tôi dám chắc. Đó là nếu tôi dám từ chối lời hắn lúc này, biết đâu chừng tôi sẽ lại phải chứng kiến một kẻ cáu bẳn, như bị vặn vẹo đến tận cùng thêm một lần nữa.</p>
+<p>Tôi ghét Yoon Seo Joo, nhưng một kẻ lạnh nhạt, cay nghiệt với mình thì tôi lại càng không muốn đối mặt hơn. Nói chính xác thì tôi không biết phải ứng phó ra sao. Một Yoon Seo Joo tùy hứng chỉ khiến tôi cảm thấy xa lạ và khó xử tột cùng. Nếu chỉ vì chuyện này mà mối quan hệ giữa tôi và hắn đổ vỡ theo chiều hướng tồi tệ, thì chuyện đó tôi chẳng đủ sức gánh vác nổi.</p>
+<p>“…”</p>
+<p>Sau hồi đắn đo ngắn ngủi, tôi hạ quyết tâm rồi ngẩng đầu lên.</p>
+<p>Đôi mắt trong veo của hắn đang hướng về phía tôi. Nhìn sâu vào con ngươi có đường nét rõ ràng ấy, tôi khẽ siết chặt nắm tay rồi chậm rãi mở lời:</p>
+<p>“Vậy thì cậu cũng phải giữ đúng lời mình nói đấy.”</p>
+<p>“Hửm?”</p>
+<p>“Cái câu bảo ghét hay làm gì cũng không sao ấy. Thú thật với cậu thì.”</p>
+<p>Nói đến đó, tôi khẽ ngừng lại để lấy hơi. Môi tôi mấp máy, khép lại rồi lại hé mở:</p>
+<p>“Đúng là tôi chẳng ưa gì cậu thật.”</p>
+<p>Tôi thốt ra câu ấy với vẻ thản nhiên nhất có thể. Yoon Seo Joo nghe vậy liền tròn xoe mắt, rồi ngay sau đó bật cười thành tiếng. Bị người ta bảo ghét mà hắn lại thấy buồn cười đến thế sao? Cái đầu của tôi chẳng tài nào hiểu nổi. Phải chăng bộ não của thủ khoa bài thi thử có tầm vóc khác hẳn người bình thường như tôi?</p>
+<p>“Cậu thành thật ghê.”</p>
+<p>Lời nhận xét đó khiến tôi thấy hơi gượng gạo. Bởi bản thân tôi vốn là một kẻ cách sự thành thật cả vạn dặm.</p>
+<p>Giữa cảm giác ngổn ngang, tôi chỉ biết ngậm chặt miệng rồi đứng dậy. ‘Cái ngữ vừa chửi thẳng vào mặt người ta là như cứt thì lấy tư cách gì nói câu đó chứ.’ Thay vì cãi lại, tôi xoay người về phía con dốc đi xuống. Yoon Seo Joo cũng đứng dậy ở phía đối diện, mặt mày hớn hở đầy vẻ thỏa mãn rồi sánh bước bên cạnh tôi. Liếc mắt nhìn trộm lên gương mặt nhẵn nhụi điển trai ấy, tôi chẳng tìm thấy lấy nửa phần khó chịu. Cứ ngỡ hắn sẽ thấy phật ý đôi chút, ai ngờ trông hắn lại có vẻ vui ra mặt. Lại còn cực kỳ vui vẻ nữa chứ.</p>
+<p>“Ừ.”</p>
+<p>Cùng với nỗi ngượng ngùng mơ hồ, trong lòng tôi lại dâng lên một tia an tâm. Thế này liệu có thực sự ổn không? Tôi cũng chẳng rõ nữa.</p>
+<p>“Tôi sẽ làm thế, Hee Su à.”</p>
+<p>Mà thôi…. Chính miệng hắn bảo không sao thì chắc cũng chẳng cần bận tâm làm gì. Cuối cùng tôi cũng có thể dẹp yên được mớ suy nghĩ rối ren trong đầu.</p>
+<p>*************</p>
+<p>Dù hoàn toàn có thể bước vượt lên trước, Yoon Seo Joo vẫn cứ lẽo đẽo bám sát sau lưng tôi. Mặc kệ hắn, tôi rảo bước về phía tòa nhà chính.</p>
+<p>“Tôi đi nhé. Hee Su à.”</p>
+<p>Khi đã đến hành lang, trước lời chào ngắn ngủi ấy, tôi chỉ gượng gạo gật đầu một cái rồi vừa vặn bước chân vào lớp học ngay sát khoảnh khắc tiếng chuông báo tiết chiều vang lên.</p>
+<p>Ngồi vào chỗ chuẩn bị sách vở cho tiết học, tôi bỗng cảm nhận được một ánh nhìn dán chặt lên người mình. Đảo mắt quanh lớp, tôi thấy Kwon Sang Ho ngồi bên cửa sổ đang nhìn tôi chằm chằm với vẻ mặt đòi hỏi một lời giải thích. Đúng lúc tôi định hé môi ngăn tên Kwon Sang Ho đang có ý định nhảy bổ sang bàn tôi lại, giáo viên bộ môn vừa khéo bước vào từ cửa trước. Sự xuất hiện của thầy giáo dạy Toán khó tính khiến cả lớp lập tức trật tự ngay tắp lự. Kwon Sang Ho liếc nhìn bục giảng một cái rồi bất đắc dĩ dùng khẩu hình mấp máy:</p>
+<p>‘Cậu đi đâu về đấy?’</p>
+<p>‘Tôi chỉ ở quanh quẩn đâu đó thôi.’</p>
+<p>Tôi biết thừa đây là lời chống chế chẳng đâu vào đâu. Y như dự đoán, Kwon Sang Ho nhăn nhó mặt mày.</p>
+<p>‘Cậu với Yoon Seo Joo có chuyện gì thế?’</p>
+<p>‘Không có gì đâu.’</p>
+<p>‘Không có gì cái nỗi gì. Ban nãy ở căng tin trông như sắp đấm nhau tới nơi rồi kìa. Sao lại thế hả?’</p>
+<p>‘Chỉ là có chút hiểu lầm thôi. Tôi vừa giải thích xong với cậu ta rồi.’</p>
+<p>Thấy tôi nói dối tỉnh bơ, Kwon Sang Ho trưng ra bộ mặt bán tín bán nghi. Mà cũng phải thôi, lúc ở căng tin bầu không khí căng thẳng đến thế cơ mà.</p>
+<p>‘Thật không đấy?’</p>
+<p>‘Thật mà.’</p>
+<p>Từ xưa đến nay cậu ta vốn là kiểu người hay lo lắng thái quá cho tôi. Có lẽ cậu ta vừa bực bội lại vừa bất an khi thấy một kẻ dù có chuyện gì xảy ra cũng chẳng bao giờ chịu mở miệng tâm sự như tôi. Nhìn qua là biết ngay tên này lại bật chế độ người giám hộ lên rồi. Để chứng minh mình thực sự ổn, tôi cố tình thẳng lưng, làm ra vẻ mặt hết sức bình thản.</p>
+<p>‘Không phải cậu bị tẩn cho một trận đâu đúng không?’</p>
+<p>‘Ừ. Không bị đánh.’</p>
+<p>‘… Cũng không phải cậu ta bắt nạt cậu hay gì chứ?’</p>
+<p>‘Đã bảo là không phải rồi mà.’</p>
+<p>‘Có chuyện gì thì cứ nói với tôi. Để tôi-’</p>
+<p>“Kwon Sang Ho. Em đang xì xào to nhỏ với ai đấy hả?”</p>
+<p>Tiếng nhắc nhở bất thình lình của thầy dạy Toán khiến mọi ánh mắt trong lớp đồng loạt đổ dồn về phía Kwon Sang Ho.</p>
+<p>“Em chỉ hỏi bài bạn một chút thôi ạ, thưa thầy.”</p>
+<p>Tên kia trơ trẽn bao biện rồi làm bộ chú tâm vào sách giáo khoa. Tôi cũng giật thót mình, vội vàng nhìn thẳng lên phía trước.</p>
+<p>‘Để tôi làm sao cơ?’ Tôi tò mò không biết vế sau câu nói của cậu ta là gì, nhưng không dám quay lại nhìn Kwon Sang Ho lần nữa. Tôi chẳng dại gì tự rước họa vào thân để rồi bị ông thầy dạy Toán tia trúng và ghi vào sổ đen. Tôi ngồi ngay ngắn lại, cẩn thận cầm lấy cây bút chì kim.</p>
+<p>“Hừm, hừm- Vậy bắt đầu tiết học nào.”</p>
+<p>Thầy giáo dạy Toán với mái tóc điểm hoa râm đảo mắt nhìn quanh lớp một lượt rồi bắt đầu viết công thức lên bảng đen. Tiếng phấn ken két vang vọng khắp phòng học yên tĩnh. Dõi mắt nhìn bảng đen dần bị lấp đầy bởi các hình học không gian một hồi, tôi cúi xuống nhìn cuốn sách giáo khoa.</p>
+<p>[Yoon Seo Joo.]</p>
+<p>Tôi nắn nót viết chậm rãi tên của hắn vào góc mép sách giáo khoa. Đoạn, tôi tiện tay chấm loạn xạ những dấu chấm xung quanh đó. Trong lúc vô thức vẽ bậy, tôi đăm đăm nhìn ba chữ tên hắn, rồi hí hoáy viết thêm một chữ nữa ở ngay bên dưới.</p>
+<p>[Thằng dở người.]</p>
+<p>Yoon Seo Joo và thằng dở người. Đúng là một cặp bài trùng xứng đôi vừa lứa tựa như kim với chỉ.</p>
+<p>Một Yoon Seo Joo thoắt ẩn thoắt hiện lại bất ngờ ẵm trọn điểm tuyệt đối kỳ thi thử với thành tích quái vật. Một Yoon Seo Joo hễ một tí là cười. Thậm chí ngay cả khi bị bắt quả tang đang hôn nhau cũng vẫn cười được. Một Yoon Seo Joo bảo tôi có chửi thẳng vào mặt hắn cũng chẳng sao.</p>
+<p>Tất cả những điều đó đều trở thành lý do chính đáng nhắc nhở tôi phải tránh xa hắn ra.</p>
+<p>Vì vậy, từ nay về sau tôi dự định sẽ chăm chỉ ghét bỏ hắn hết mình. Chẳng có gì phải thấy cắn rứt lương tâm cả. Chính miệng người trong cuộc đã bảo tôi cứ làm thế rồi cơ mà.</p>
+<p>“Kim Hee Su.”</p>
+<p>Đang mải mê suy nghĩ, tiếng gọi tên bất thình lình khiến tôi giật bắn mình. Cạch. Tiếng bàn học rung lên xô lệch khiến vài ba bạn học quay sang nhìn tôi.</p>
+<p>“Em đang làm việc riêng đấy à?”</p>
+<p>“Dạ không ạ. Em đang giải bài tập.”</p>
+<p>“… Hừm. Vậy lên bảng giải câu số 5 xem nào.”</p>
+<p>Thầy giáo dạy Toán nhìn tôi bằng ánh mắt đầy nghi hoặc rồi chỉ tay lên bảng. Tôi đã chìm đắm trong suy nghĩ miên man quá mức mất rồi. Giữa giờ học mà đầu óc lại để tận đẩu tận đâu thế này. Tôi cố xua đi hình bóng của một người đang chiếm trọn lấy tâm trí mình rồi đứng dậy.</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong10.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong12.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "about-mind";
+const NOVEL_TITLE = "ABOUT MIND (어바웃 마인드)";
+const CHAPTER_TITLE = "CHAP 11";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>

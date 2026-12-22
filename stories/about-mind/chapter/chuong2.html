@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>CHAP 2</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Style dùng chung -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="page-chapter">
+
+
+  <!-- ===== NÚT MỞ THƯ VIỆN (TRÁI) ===== -->
+  <div class="menu-toggle" onclick="toggleLibrary()">☰</div>
+
+  <div class="overlay" id="overlay" onclick="toggleLibrary()"></div>
+
+  <div class="library-sidebar" id="librarySidebar">
+    <div class="library-header">
+      📚 Thư viện
+      <span class="close-btn" onclick="toggleLibrary()">✕</span>
+    </div>
+
+    <input type="text" id="searchInput" placeholder="Tìm truyện..." />
+    <ul id="storyList"></ul>
+  </div>
+
+
+  <!-- ===== NÚT MỞ MỤC LỤC (PHẢI) ===== -->
+  <div class="chapter-menu-toggle" onclick="toggleChapterMenu()">📑</div>
+
+  <div id="chapterOverlay" class="chapter-overlay" onclick="toggleChapterMenu()"></div>
+
+  <div id="chapterSidebar" class="chapter-sidebar">
+    <div class="chapter-sidebar-header">
+      📚 Mục lục
+      <span class="close-btn" onclick="toggleChapterMenu()">✕</span>
+    </div>
+
+    <ul id="chapterList"></ul>
+  </div>
+<!-- ================= HEADER ================= -->
+<div class="fixed-top">
+  <div class="fixed-inner page-chapter">
+
+    <!-- LEFT -->
+    <div class="top-left">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <button id="bookmarkBtn" class="back-link">📌 Kẹp sách</button>
+    </div>
+    <!-- CENTER -->
+    <div class="novel-header top-center">
+      <h1 class="novel-title">
+        ABOUT MIND (어바웃 마인드)
+      </h1>
+      <div class="novel-meta">
+        <span>CHAP 2</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG -->
+    <div class="top-right">
+      <a class="back-link" href="chuong1.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong3.html">⏭ Chương sau</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<main>
+<div class="content chapter-content">
+<p>Kỳ nghỉ hè trôi qua nhanh như một giấc mơ, nghĩa là chưa kịp tận hưởng ngày nào thì khai giảng đã quay trở lại trước mắt. Từ sáng sớm, lũ học sinh trong lớp đã bị cái thời tiết oi bức cuối hè hành hạ đến mức đứa thì vật vờ nằm dài trên bàn, đứa thì bất mãn gào mồm với cái điều hòa. Có vẻ như chỉ có mỗi mình tôi thấy lạnh buốt thì phải.</p>
+<p>Cơ thể run lên bần bật khiến tôi phải khẽ kéo chặt lại chiếc áo khoác đang mặc trên người. Kwon Sang Ho – kẻ vừa lớn tiếng gào thét rằng thế này thì sống sao nổi, phải chạy ngay đến phòng giáo viên kiện mới được – vừa trông thấy tôi liền nhăn tít cả trán.</p>
+<p>“Sao một mình cậu lại mang mùa đông đến đây thế hả?”</p>
+<p>“Làm gì đến mức đó.” Tôi ho khan một tiếng rồi đáp gọn lỏn.</p>
+<p>“Cảm thôi.”</p>
+<p>Mới sáng sớm nay tôi đã vớ ngay phải cái loại cảm cúm mùa hè mà đến chó cũng phải chê. Nghe lại cái giọng khàn đặc phát ra một cách vô thức, tôi giật mình thon thót và phải hắng giọng lại ngay.</p>
+<p>“Mẹ kiếp. Đứng cách xa tôi ra ít nhất một mét nhé.”</p>
+<p>Tranh thủ lúc đó, Kwon Sang Ho lấy tay che mũi và miệng, làm bộ làm tịch lùi phắt lại phía sau với dáng vẻ vô cùng khoa trương. Rốt cuộc thế nào mới gọi là một người bạn tốt cơ chứ? Tiêu chuẩn của mỗi người có thể khác nhau một trời một vực, nhưng ít nhất tôi có thể chắc chắn rằng thằng ôn này tuyệt đối không phải loại đó.</p>
+<p>“Mẹ kiếp.” Tôi gằn mạnh giọng rồi giơ ngón giữa lên, Kwon Sang Ho cười hì hì trêu chọc rồi ngồi phịch xuống một cái chiếc ghế ở bàn trống phía trước. Tôi chỉnh lại khẩu trang và kéo kín áo khoác. Đầu tôi đau ê ẩm, những cơn ho cứ chực trào ra, còn cơ thể thì lạnh toát và đờ đẫn. Thủ phạm chắc chắn là chiếc điều hòa mà tối qua tôi đã để 15 độ C chạy suốt cả đêm do chỉnh nhầm chế độ. Sức lực thế này thì chết mất thôi.</p>
+<p>“Mới ngày khai giảng đầu tiên mà trời đã mưa gió thế này rồi, làm người ta mất hết cả hứng đến trường.”</p>
+<p>Trời vốn dĩ đã nóng nực sẵn rồi mà! Lải nhải xong, cậu ta bỗng vỗ đét một cái như vừa sực nhớ ra điều gì đó, rồi bắt đầu tuôn ra đủ thứ chuyện mà tôi chẳng thể nào biết nổi: đứa nào vừa chia tay ai, sáng nay trên đường đi học đứa nào vừa đánh nhau với đứa nào, v.v. Kwon Sang Ho là kiểu người cực kỳ tò mò chuyện thiên hạ và lắm điều, thường hay kể cho tôi nghe những chuyện lớn nhỏ diễn ra trong và ngoài trường như thế này, nhưng phần lớn cũng chỉ toàn là những tin nhảm nhí, và cũng giống như lúc này, tôi chả thấy tò mò chút nào. Tôi vẫn thản nhiên đáp lại bằng những tiếng cảm thán nhạt nhẽo như mọi khi, trong khi tay vẫn miệt mài giải đề toán.</p>
+<p>“À đúng rồi. Này, nghe bảo anh Kang Shin Woo với Son Ji Hye đang hẹn hò đấy. Cậu biết Son Ji Hye là ai đúng không? Năm ngoái học chung lớp với cậu đấy.”</p>
+<p>“… Hả?”</p>
+<p>Trước ba chữ cái vừa lọt vào tai, tôi không tài nào giữ được thái độ hờ hững như ban nãy được nữa. Tôi không tránh khỏi sự ngạc nhiên trước lời nói trông chẳng có gì đặc biệt của Kwon Sang Ho, hàng chân mày tôi lập tức nhíu chặt lại, đến mức chẳng thể giãn ra nổi. Nhận ra phản ứng của mình có phần bất thường, tôi vội vàng giãn nét mặt ra, nhưng tâm trạng thì đã sớm tụt dốc thê thảm chẳng khác gì đống rác lăn lóc dưới mặt đường.</p>
+<p>“À, hay là cậu biết rồi nhỉ? Cậu với ông anh đó thân nhau cơ mà.”</p>
+<p>Tuy có hơi khác thường một chút, nhưng ngẫm lại thì đó cũng là một phản ứng dễ hiểu. Bởi lẽ một trong hai người vừa được nhắc đến không phải là một nhân vật bình thường đối với tôi Nói đúng hơn thì người đó rất đặc biệt.</p>
+<p>“Ồn ào quá.”</p>
+<p>“Mẹ kiếp, cậu cáu gắt thật đấy.”</p>
+<p>“Hay cậu giải hộ tôi bài này đi được không?”</p>
+<p>Tôi khẽ nhấc một góc sách bài tập lên cho cậu ta xem, Kwon Sang Ho liền hạ giọng “Xin lỗi” một tiếng. Tôi bỏ mặc kẻ đang ỉu xìu như bánh đa nhúng nước ấy, rồi lại dán chặt mắt vào tập đề toán, cố gắng gạt bỏ suy nghĩ vẩn vơ để tập trung học, thế nhưng lồng ngực tôi lại cứ đập thình thịch một cách khó chịu. Đó là một cảm giác đau đớn quen thuộc, nó âm ỉ nhẹ nhàng đến mức đã trở nên chai sạn và chẳng còn khiến tôi bận tâm nữa. Thế nhưng, dẫu có yếu ớt đến mấy thì nỗi đau vẫn cứ hiên ngang phô bày sự tồn tại của mình, không khoan nhượng mà cào cấu tâm can tôi đến rách tươm.</p>
+<p>Cuối cùng, tôi đành buông bút đứng dậy khỏi chỗ ngồi, chữ nghĩa trong sách chẳng tài nào lọt nổi vào đầu nữa. Sáng ra đã gặp ngay vận hạn gì thế này. Dù sao thì bây giờ tôi cũng rất cần được hít thở không khí trong lành.</p>
+<p>“Cậu đi đâu đấy?”</p>
+<p>“Đi mua nước.”</p>
+<p>“Úi. Cho tôi xin một chai Powerade nhé, yêu cậu nhiều.”</p>
+<p>Tôi lờ đi cái bóng dáng đang vẽ hình trái tim to đùng trên đầu của Kwon Sang Ho rồi bước thẳng ra khỏi phòng học, và ngay khoảnh khắc vừa quay người lại, tôi đã phải hối hận ngay lập tức vì hành động của mình. Tất cả chỉ vì hai con người đang đứng giữa hành lang kia, Kang Shin Woo và Son Ji Hye. Giữa dòng học sinh tấp nập qua lại trên hành lang, bóng dáng hai người đang đứng đối diện nhau lại vô cùng nổi bật. Dẫu có là tôi đi chăng nữa thì việc vừa nghe xong một tin tức chẳng mấy tốt đẹp gì, xong lại còn phải tận mắt chứng kiến cảnh này ngay sau đó quả thực là một thử thách không nhỏ. Trước đòn tấn công kép bất ngờ ập đến, sắc mặt tôi tối sầm lại.</p>
+<p>‘Lẽ ra mình nên ngồi yên trong lớp thì hơn.’ Tôi định bụng quay đầu bước trở vào, nhưng rồi vẫn lê bước theo đúng dự định ban đầu. Đã nghe tin họ hẹn hò rồi thì kiểu gì sau này tôi cũng sẽ phải chứng kiến những cảnh tượng như thế này vài lần, thậm chí là vài chục lần, và điều đó có nghĩa là việc trốn tránh lần này chẳng giải quyết được vấn đề gì cả. Vả lại, việc tỏ ra nhạy cảm quá mức cũng chẳng phải tính cách của tôi. Hơn nữa, cơn thèm caffeine đang trỗi dậy, và cảm giác đau nhức bỗng trở nên tồi tệ hơn trước khiến tôi khẽ thở dài một hơi rồi chậm chạp bước đi.</p>
+<p>Càng tiến lại gần, dáng hình vốn mờ ảo ban nãy lại càng hiện lên rõ mồn một trước mắt. Kang Shin Woo đang cong mắt cười rạng rỡ như thể vừa nghe được câu chuyện thú vị nào đó, trong khi Son Ji Hye thì ngước lên nhìn anh với nét mặt vô cùng dịu dàng. Quả thực là hình ảnh của một đôi tình nhân hạnh phúc, kỳ thi thử đã đến sát nút rồi mà còn lãng phí thời gian vào chuyện này làm gì không biết. Tôi thầm tặc lưỡi chê bai, rồi vô thức liếc nhìn Son Ji Hye, một gương mặt tràn ngập vẻ dịu dàng.</p>
+<p>Trớ trêu thay, tôi chính là đối tượng từng nhận được ánh mắt dịu dàng đó suốt cả năm ngoái. Cô ấy từng thích tôi, và vào khoảng thời gian kết thúc năm học, tôi cũng từng nhận được lời tỏ tình. Tôi hồi tưởng lại trong một thoáng phản ứng luống cuống của Son Ji Hye lúc tôi từ chối cô ấy, rồi lại dời tầm mắt về phía trước.</p>
+<p>‘Yêu đương giữa người từng thích mình và người mình thầm thích sao. Cuộc đời này thật khéo trêu ngươi.’</p>
+<p>“…”</p>
+<p>Tiếng mưa rơi lất phất hòa lẫn vào nhau tạo nên những âm thanh ồn ào bên tai. Khi tôi đã tiến đến rất gần họ, Son Ji Hye – người nãy giờ vẫn đứng quay nghiêng – vô tình trông thấy tôi và để lộ rõ vẻ hoảng hốt. Kể từ cuối năm ngoái, sau khi tôi từ chối lời tỏ tình, lần nào chạm mặt cô ấy cũng đều cư xử ngượng ngùng như thế. Rõ ràng trước đó, với tư cách là bạn cùng lớp, chúng tôi vẫn trò chuyện với nhau rất tự nhiên cơ mà.</p>
+<p>Cảm thấy có đôi chút đắng ngắt trong lòng, tôi siết chặt rồi lại buông lỏng nắm tay. Sau khi để lộ sự ngượng ngùng một cách kín đáo, và đến khi tôi chỉ còn cách vài bước chân, Son Ji Hye cuối cùng cũng chào tạm biệt Kang Shin Woo rồi bước nhanh về lớp của mình. Tôi dõi theo bóng lưng đang vội vã khuất đi, rồi xoay ánh mắt về phía âm thanh đầy hoài niệm đang cất lên.</p>
+<p>“Ồ – Kim Hee Su.”</p>
+<p>Như thể anh đang rất vui mừng, Kang Shin Woo nở nụ cười rạng rỡ rồi giơ nhẹ một tay lên chào tôi.</p>
+<p>“Lâu lắm không gặp nhỉ, hyung.”</p>
+<p>“Ừ nhỉ. Sao mà lâu thế không biết.”</p>
+<p>“Tại anh có tham gia lớp bổ túc trong kỳ nghỉ đâu.”</p>
+<p>Đúng như lời anh nói, quả thực đây là gương mặt đã rất lâu rồi tôi mới được nhìn thấy lại. Bởi vì trong suốt kỳ nghỉ hè vừa qua, anh không tham gia các lớp học bổ túc mà đã vào ở hẳn trong một học viện nội trú. Chắc anh ấy đã vất vả lắm đây. Trông anh có vẻ như lại gầy đi một chút rồi thì phải.</p>
+<p>Dù sao đi nữa, sao hai người họ lại hẹn hò với nhau được nhỉ? Một người suốt ngày cắm mặt vào học viện ôn thi như anh thì bắt đầu từ khi nào cơ chứ? Hay là, họ đã quen biết nhau từ trước kỳ nghỉ hè rồi? Đang mải mê suy tính trong đầu, tôi giật thót mình, cắn chặt hàm răng khi cảm nhận được một hơi ấm áp lên trán.</p>
+<p>“Gì thế này? Thời tiết này mà cũng bị cảm à?”</p>
+<p>“… À. Tối qua em lỡ chỉnh nhầm điều hòa lúc ngủ.”</p>
+<p>Trái ngược với lồng ngực đang đảo lộn, tôi đáp lại một cách vô cùng bình thản. Kang Shin Woo lật qua lật lại bàn tay mình để kiểm tra nhiệt độ trên trán tôi. Những cái chạm da thịt không mấy hoan nghênh khiến đầu ngón chân tôi cứ co rút lại, đã thích người ta rồi thì sao lại không thích những cử chỉ thân mật đó chứ.</p>
+<p>Chính vì thích nên mới không muốn đón nhận, bởi vì đó là thứ cảm xúc tuyệt đối không được phép để lộ ra ngoài. Tôi vốn rất ghét việc phải cố gắng cư xử thật tự nhiên, và sự lo lắng rằng bản thân sẽ vô tình để lộ bí mật cứ thế dâng lên trước tiên. Thế nhưng, một kẻ không tài nào hất tay anh ra như tôi thì quả thực chẳng khác gì một tên ngốc. Nhưng mà, có đúng thật là như thế không?</p>
+<p>“Giỏi ghê cơ.”</p>
+<p>‘Làm sao mà có thể nhẫn tâm hất bỏ hơi ấm của người mình thích ra được chứ.’</p>
+<p>Sau trán, Kang Shin Woo tiếp tục dùng tay đo nhiệt độ ở hai bên má, rồi vòng tay qua vai kéo sát tôi lại và bắt đầu bước đi hướng về đâu đó. Tôi bị cuốn theo bước chân anh chẳng khác nào bị đẩy đi, sắp tới giờ vào lớp rồi cơ mà.</p>
+<p>“Đã đi viện khám chưa?”</p>
+<p>“Em tính tan học mới đi.”</p>
+<p>“Thuốc cũng chưa uống đúng không?”</p>
+<p>“À… vì em chưa ăn sáng mà. Mà giờ chúng ta đang đi đâu thế ạ?”</p>
+<p>“Phòng y tế. Anh phải biết em có ổn không chứ. Thể nào em cũng không đi khám cho xem.”</p>
+<p>“Sắp đánh trống rồi đấy ạ, tự em lo được mà.”</p>
+<p>“Vẫn còn chút thời gian, em có biết tình trạng hiện tại của mình tệ đến thế nào không hả?”</p>
+<p>Vị trí đang nhức nhối bắt đầu giở chứng và hành hạ tôi. Tôi cố gắng hít thở thật đều để trấn an trái tim đang nôn nao trong lồng ngực. Bực mình hết sức, chỉ vì chút chuyện cỏn con thế này thôi mà sao tôi cứ phải xốn xang cơ chứ. Dù trong lòng đang càu nhàu khó chịu nhưng tôi vẫn vô thức nghĩ đến một chuyện.</p>
+<p>“Mặt em đỏ bừng lên hết cả rồi đây này. Sốt cao lắm đấy, biết chưa.”</p>
+<p>‘Thật may vì mình đã bị cảm.’</p>
+<p>***********</p>
+<p>Căn bệnh cảm tưởng chỉ kéo dài độ ba hôm là lui, thế nhưng nó lại dai dẳng đeo bám và hành hạ toàn thân tôi. Hết ho, sốt, đau đầu rồi đến cả đau họng. Tóm lại là trải qua trọn vẹn một “combo” đầy đủ những thứ có thể mắc phải, mãi cho đến sát ngày thi thử tôi mới có thể thoát khỏi sự bủa vây của đám virus này.</p>
+<p>Giờ ăn trưa của ngày thi thử, tôi không xuống nhà ăn mà ở lại một mình trong phòng học, vừa ngồi học thuộc từ vựng tiếng Anh vừa đợi đến lúc muộn hơn một chút mới thong thả đi xuống căng-tin. Lý do tôi không xuống ăn cơm rất đơn giản, vì thực đơn hôm nay là một thảm hoạ. Cơm đậu, canh tương chạch, rau dưa xào, gỏi ốc bươu trộn, kim chi hành, sữa chua. Hừ. Ngoài sữa chua ra thì toàn là những món tôi ghét cay ghét đắng. Thực đơn bữa trưa vào ngày thi cử mà lại như thế này thì học trường tư thục xịn sò có ích gì chứ.</p>
+<p>Vừa rùng mình ngán ngẩm vừa bước đến căng-tin, lúc ấy tôi mới tự trách bản thân mình sao lại nông cạn đến mức chỉ nghĩ được một mà không thấy hai. Tôi phải trách bản thân vì đã quá chủ quan khi quên béng mất việc tôi là học sinh cấp ba, tụi trẻ con trạc tuổi đứa nào cũng có thói quen kén ăn như nhau, và vào những ngày căng-tin bán món dở tệ như hôm nay thì nơi đó chắc chắn sẽ chật kín người. Chuyện là thế đấy.</p>
+<p>Một không gian chỉ rộng bằng phòng học. Thế mà chừng ấy chỗ lại chen chúc đông nghẹt một lượng người chẳng kém gì tổng số học sinh toàn trường. Tôi ngước nhìn bên trong căng-tin hỗn loạn, khẽ thở dài một tiếng.</p>
+<p>“Á! Đừng đẩy mà!”</p>
+<p>“Mẹ kiếp, cho tôi ra ngoài cái coi!”</p>
+<p>Một khung cảnh gợi sự liên tưởng đến những từ ngữ như “bãi chiến trường”, “hỗn loạn tột cùng” hay “biển người chen chúc”. Tại cái nơi chẳng khác nào chốn hỗn mang ấy, sau hơn năm phút vật vã đấu tranh, cuối cùng tôi cũng cướp được một chiếc bánh mì pizza. Khi chật vật luồn lách qua biển người không một chỗ trống để bước ra ngoài, bộ đồng phục trên người tôi đã xộc xệch đi trông thấy, nhìn thật ngứa mắt làm sao. Tôi vừa phủi phủi bộ đồng phục bị nhăn nhúm và nhàu nát, vừa tiến về phía chiếc lò vi sóng.</p>
+<p>Trong lúc đứng chờ đến lượt, tôi vô tình đưa mắt nhìn sang chiếc bàn trống gần đó. Một nhóm học sinh cùng khối đang ngồi chật kín chiếc bàn đặt ở góc căng-tin, rôm rả cười đùa lớn tiếng. Giữa đám đông ấy, ánh mắt tôi dừng lại ở một tấm lưng rộng đang ngồi quay lưng về phía tôi một góc chéo. Chỉ cần nhìn mái tóc đang lơi lả bay phấp phới ấy là tôi cũng thừa biết đó là ai, là học sinh chuyển trường.</p>
+<p>“Woa. Nhanh tay thật đấy chứ. Nhường tôi một chút thì cậu mất miếng thịt nào à?”</p>
+<p>Chính là Yoon Seo Joo. Hắn vốn là kẻ năng động, hễ cứ sinh hoạt ở trường là thế nào cũng sẽ bắt gặp ở đủ mọi ngóc ngách. Tôi đứng dựa lưng vào tường, vừa nhìn hắn ta chơi trò đập tay với nữ sinh ngồi đối diện vừa thầm nghĩ.</p>
+<p>Hắn chuyển đến đây đã được hơn một tháng rưỡi rồi. Kể từ khi chuyển trường đến nay, Yoon Seo Joo không những nhanh chóng thích nghi với ngôi trường mới mà còn kết thân được với rất nhiều bạn bè, ngặt nỗi giữa tôi và hắn lại chẳng có lấy một điểm chung nào để giao du nên chỉ là kiểu người quen mặt biết tên hờ hững. Và có lẽ, chúng tôi cũng sẽ mãi duy trì mối quan hệ thế này cho đến hết quãng đời học sinh, tôi lơ đễnh nghĩ thế, mà cũng phải thôi.</p>
+<p>Bởi vì tên nhóc đó vốn là kiểu người khác hẳn tôi. Cái khả năng thích ứng siêu phàm hệt như sắp kết bạn với toàn bộ học sinh trong trường chỉ sau chưa đầy hai tháng chuyển đến đã nói lên điều đó, rồi cả cái không gian lúc nào cũng náo nhiệt xung quanh hắn nữa, và ngay cả việc thản nhiên văng tục chẳng khác gì mấy đứa con trai bình thường, để rồi sau đó lại cười tít mắt rạng rỡ với gương mặt lấp lánh không ai sánh bằng cũng vậy.</p>
+<p>‘Một người vừa kỳ lạ vừa khó hiểu.’</p>
+<p>Đó chính là cảm nhận của tôi về Yoon Seo Joo.</p>
+<p>Hắn ta có nhiều bạn bè xung quanh hơn cả một đứa sinh ra và lớn lên ở khu này như tôi. Cứ nhìn tình hình hiện tại thì biết, rõ ràng chỉ là một kẻ đến sau, thế mà hắn lại ngồi chễm chệ giữa bọn họ như một cây đinh đóng cột từ thuở nào. Thông thường khi mới chuyển trường, ai nấy đều phải rụt rè, chật vật mãi mới hòa nhập được giữa những học sinh đã thân thiết từ trước, đằng này thích nghi ư, quên chuyện đó đi. Yoon Seo Joo tự nhiên và trơ trẽn hòa mình vào làm thành viên của trường chúng tôi hệt như thể hắn đã tồn tại ở đây từ rất lâu rồi vậy. Thật sự quá mức kỳ lạ.</p>
+<p>Mà chỉ có thế thôi sao? Thậm chí, từ khi chuyển trường cho đến nay, tên nhóc đó đã hẹn hò tận hai lần. Một lần với người trường khác, một lần với nữ sinh cùng khối. Cả hai lần tôi đều biết được qua lời kể của Kwon Sang Ho. Đặc biệt, mối tình thứ hai thì có vẻ như đang tiến triển tốt đẹp. Những câu chuyện truyền tai nhau đại loại như “Tao vừa thấy bọn nó đi hẹn hò ở đâu đấy”, “Bọn chúng vừa nắm tay nhau tình tứ kìa” thỉnh thoảng vẫn lọt vào tai tôi qua miệng của mấy đứa trong trường.</p>
+<p>‘Một cuộc đời lúc nào cũng trở thành đề tài bàn tán trong miệng thiên hạ sao?’ Tôi thầm nghĩ chắc chắn là sẽ mệt mỏi chết đi được, nhưng nếu nghĩ lại thì cũng phần nào hiểu được. Bởi vì Yoon Seo Joo quả thực là một nhân vật có sự hiện diện cực kỳ rõ nét, dù có đặt vào bất cứ ngóc ngách nào đi chăng nữa.</p>
+<p>Mà… hơn hết là…</p>
+<p>“…”</p>
+<p>… Hắn ta cũng đẹp trai thật.</p>
+<p>Học sinh cấp ba vốn dĩ đều như thế, vẻ bề ngoài cũng trở thành một thứ quyền lực to lớn. Việc mấy tên trông lờ đờ và nhạt nhòa cứ tụm năm tụm ba xoay quanh Yoon Seo Joo chính là minh chứng rõ ràng nhất cho điều đó.</p>
+<p>Mặc kệ thiên hạ xung quanh, hắn ta – người mà tôi chẳng thể nhìn thấy nổi một nửa khuôn mặt – đang vừa chơi trò đập tay với nữ sinh ngồi đối diện, vừa cười cợt trêu chọc. Yoon Seo Joo vốn là kiểu người rất hay cười, hắn cứ thế cười toe toét với tất cả mọi người một cách công bằng chẳng từ một ai. Nếu mượn lời của ai đó để miêu tả thì trông hắn chẳng khác gì một thiên thần cả.</p>
+<p>“Ái chà, chơi giỏi thật đấy, đánh đau nữa chứ. Nương tay cho tôi nhờ cái, làm ơn đó.”</p>
+<p>Thế nhưng, nếu hỏi Yoon Seo Joo có phải là người sở hữu tướng mạo hiền lành, thiện cảm hay không thì lại hoàn toàn không phải. Nét mặt của hắn ta thiên về hướng sắc lạnh nhiều hơn là ôn hòa. Lúc giữ gương mặt vô cảm, trông hắn thậm chí còn có vẻ gì đó đang khó chịu, một bộ mặt hờ hững và sắc bén. Thế mà một kẻ như thế lại có thể cười tươi đến độ đáng yêu như vậy, bảo sao lại không thu hút đông đảo sự hâm mộ cơ chứ. Chứng kiến thái độ có vẻ thoải mái nhưng vẫn mang chút dè dặt của nữ sinh kia, tôi khẽ phát ra một tiếng thở hắt từ cổ họng. Cũng dễ hiểu thôi.</p>
+<p>“Làm gì có chuyện đó chứ?”</p>
+<p>Tranh thủ lúc ấy, Yoon Seo Joo hào hứng làm động tác khởi động cổ tay. Dù ra vẻ chuẩn bị vung tay đánh với toàn bộ sức mạnh, nhưng thực tế động tác lại nhẹ hều, hắn chỉ khẽ chạm một cái lên mu bàn tay đang đặt ngay ngắn trên mặt bàn, rồi sau đó lại bật cười ha hả.</p>
+<p>“Được rồi chứ? Đâu có đau đúng không?”</p>
+<p>“Này, thật tình. Sao lại dọa người ta thế hả?”</p>
+<p>Khoảnh khắc đó, tiếng trái tim của chủ nhân mu bàn tay kia dường như vang vọng đến tận tai tôi. Âm thanh đập thình thịch liên hồi, chắc là ngoài đời thực cũng đang đập nhanh đến thế. Bởi vì trông cô gái ấy hệt như một người đang chìm đắm trong tình yêu vậy. Dù không bộc lộ quá rõ ràng thì tôi vẫn nhận ra được, bởi lẽ tôi là người dày dặn kinh nghiệm trong chuyện đơn phương.</p>
+<p>“Vui mà.”</p>
+<p>Đúng là một tên tồi tệ hết chỗ nói, coi hắn ta kìa.</p>
+
+<!-- ===== NAV DƯỚI: CHỈ HIỆN NÚT KHI CÓ CHƯƠNG ===== -->
+<div class="nav">
+      <a class="back-link" href="../index.html">📑 Mục lục</a>
+      <a class="back-link" href="../../../index.html">🏠 Trang chủ</a>
+      <a class="back-link" href="../../../thu-vien-ten/name-library.html">📖 Thư viện tên</a>
+      <a class="back-link" href="chuong1.html">⏮ Chương trước</a>
+      <a class="back-link" href="chuong3.html">⏭ Chương sau</a>
+</div>
+  </main>
+<!-- ================= BOOKMARK ================= -->
+<script>
+const NOVEL_ID = "about-mind";
+const NOVEL_TITLE = "ABOUT MIND (어바웃 마인드)";
+const CHAPTER_TITLE = "CHAP 2";
+const btn = document.getElementById("bookmarkBtn");
+function getBookmarks() {
+  return JSON.parse(localStorage.getItem("bookmarks")) || {};
+}
+function isBookmarked() {
+  return !!getBookmarks()[NOVEL_ID];
+}
+function updateButton() {
+  const marked = isBookmarked();
+  btn.textContent = marked ? "✅ Đã kẹp" : "📌 Kẹp sách";
+  btn.classList.toggle("active", marked);
+}
+function toggleBookmark() {
+  const bookmarks = getBookmarks();
+  if (bookmarks[NOVEL_ID]) {
+    delete bookmarks[NOVEL_ID];
+    alert("❌ Đã bỏ kẹp sách");
+  } else {
+    bookmarks[NOVEL_ID] = {
+      novelTitle: NOVEL_TITLE,
+      chapterTitle: CHAPTER_TITLE,
+      url: location.href,
+      time: Date.now()
+    };
+    alert("📌 Đã lưu chương đang đọc");
+  }
+  localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+  updateButton();
+}
+updateButton();
+btn.addEventListener("click", toggleBookmark);
+</script>
+<!-- ================= HEADER SHRINK ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =========================
+     HEADER SHRINK + PADDING
+  ========================== */
+
+  const fixedHeader = document.querySelector(".fixed-top");
+  const main = document.querySelector("main");
+
+  function adjustMainPadding() {
+    if (!fixedHeader || !main) return;
+    main.style.paddingTop = fixedHeader.offsetHeight + 20 + "px";
+  }
+
+  function handleHeaderShrink() {
+    if (!fixedHeader) return;
+    fixedHeader.classList.toggle("shrink", window.scrollY > 80);
+    adjustMainPadding();
+  }
+
+  window.addEventListener("scroll", handleHeaderShrink);
+  window.addEventListener("resize", adjustMainPadding);
+  adjustMainPadding();
+
+
+  /* =========================
+     SIDEBAR THƯ VIỆN (TRÁI)
+  ========================== */
+
+  const sidebar = document.getElementById("librarySidebar");
+  const overlay = document.getElementById("overlay");
+  const storyList = document.getElementById("storyList");
+  const searchInput = document.getElementById("searchInput");
+
+  function toggleLibrary() {
+    if (!sidebar || !overlay) return;
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  window.toggleLibrary = toggleLibrary;
+
+  let storiesData = [];
+
+  fetch("../../../stories.json")
+    .then(res => res.json())
+    .then(data => {
+      storiesData = data;
+      renderStories(data);
+    })
+    .catch(err => console.error("Lỗi load stories.json:", err));
+
+  function renderStories(data) {
+    if (!storyList) return;
+
+    storyList.innerHTML = "";
+
+    const pathParts = window.location.pathname.split("/");
+    const currentSlug = pathParts[2];
+
+    data.forEach((story, index) => {
+      const li = document.createElement("li");
+      li.style.animationDelay = `${Math.min(index * 0.03, 0.3)}s`;
+
+      const a = document.createElement("a");
+      a.href = `/web-doc-truyen/stories/${story.slug}/`;
+      a.textContent = `${story.title} (${story.chapters} chương)`;
+
+      if (story.slug === currentSlug) {
+        a.style.background = "#e0e7ff";
+      }
+
+      li.appendChild(a);
+      storyList.appendChild(li);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      const keyword = this.value.toLowerCase();
+      const filtered = storiesData.filter(story =>
+        story.title.toLowerCase().includes(keyword)
+      );
+      renderStories(filtered);
+    });
+  }
+
+
+  /* =========================
+     SIDEBAR MỤC LỤC CHƯƠNG (PHẢI)
+  ========================== */
+
+  const chapterSidebar = document.getElementById("chapterSidebar");
+  const chapterOverlay = document.getElementById("chapterOverlay");
+  const chapterList = document.getElementById("chapterList");
+
+  function toggleChapterMenu() {
+    if (!chapterSidebar || !chapterOverlay) return;
+    chapterSidebar.classList.toggle("active");
+    chapterOverlay.classList.toggle("active");
+  }
+
+  window.toggleChapterMenu = toggleChapterMenu;
+
+  if (chapterList) {
+    fetch("../index.html")
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+
+        const toc = doc.querySelector(".content ul");
+        if (!toc) return;
+
+        const currentPage = window.location.pathname.split("/").pop();
+
+        toc.querySelectorAll("li").forEach(li => {
+          const a = li.querySelector("a");
+          if (!a) return;
+
+          let href = a.getAttribute("href");
+
+          if (href.startsWith("chapter/")) {
+            href = href.replace("chapter/", "");
+          }
+
+          const newLi = document.createElement("li");
+          const newA = document.createElement("a");
+
+          newA.href = href;
+          newA.textContent = a.textContent;
+
+          if (href === currentPage) {
+            newA.style.background = "#e0e7ff";
+          }
+
+          newLi.appendChild(newA);
+          chapterList.appendChild(newLi);
+        });
+      })
+      .catch(err => console.error("Không load được mục lục:", err));
+  }
+});
+</script>
+</body>
+</html>
